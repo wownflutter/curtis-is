@@ -4212,7 +4212,13 @@
                                     "className": "case-result-detail"
                                   },
                                   "children": [
-                                    "Estimated monthly analyst effort fell from about 95 hours to about 32."
+                                    "Estimated monthly analyst effort fell",
+                                    {
+                                      "tag": "br",
+                                      "props": {},
+                                      "children": []
+                                    },
+                                    "from about 95 hours to about 32."
                                   ]
                                 }
                               ]
