@@ -8544,7 +8544,7 @@
                           "tag": "img",
                           "props": {
                             "className": "fullimage",
-                            "src": "/case-studies/cj-marketplace-ent-store@2x.png",
+                            "src": "/case-studies/cj-marketplace-ent-store.webp",
                             "alt": "screen",
                             "decoding": "async"
                           },
