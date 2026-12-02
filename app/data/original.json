@@ -8590,8 +8590,8 @@
                           "tag": "img",
                           "props": {
                             "className": "fullimage",
-                            "src": "/case-studies/cj-marketplace-ent-detail-trail-accepted@2x.png",
-                            "alt": "Trial Accepted",
+                            "src": "/case-studies/cj-marketplace-ent-detail.webp",
+                            "alt": "Configure Enterprise IoT SIM: form factor, rate plan, quantity and order summary",
                             "decoding": "async"
                           },
                           "children": []
