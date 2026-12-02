@@ -602,7 +602,7 @@ const projectTags: Record<string, string[]> = {
   'work-4': ['Cloud data security','3D asset map','ML-ranked remediation','Guided onboarding'],
   'work-5': ['Computer vision','Portion estimation','Robotic data capture','Medical programs'],
   'work-6': ['Mobile KPI dashboard','Usage alerts','Actionable anomalies','Real-time data'],
-  'work-7': ['In-product store','Add-on pricing','Click-through terms','30-day trials'],
+  'work-7': ['In-product store','Add-on pricing','Click-through terms'],
   'work-8': ['Tablet KPI dashboard','Anomaly alerts','Design-partner MVP','Real-time usage'],
   'work-9': ['Driver income view','Tax-due estimate','Survey-led discovery','Large-target mobile UI'],
   'work-10': ['Real-time GPS tracking','Proactive alerts','Over-the-air updates','Rule-based workflows'],
@@ -652,7 +652,7 @@ const atAGlance:Record<string,AtAGlanceContent> = {
     intro:'I drove the design of the Control Center Marketplace, where enterprise customers buy performance add-ons and service providers earn new revenue.',
     role:'Design lead for discovery, persona-based journeys, site architecture, and the purchase flow, working with Sales, Support, and Marketing.',
     challenge:'Valuable add-ons were not being sold in the platform, and buying them took paperwork and signatures. Service providers wanted a new revenue stream, and customers had slim margins.',
-    outcome:'Click-through terms replaced signed paperwork, and 30-day trials lowered the barrier for customers and service providers. The MVP launched in select markets and established the in-platform commerce model.'
+    outcome:'Click-through terms replaced signed paperwork for customers and service providers. The MVP launched in select markets and established the in-platform commerce model.'
   },
   'work-8': {
     intro:'I took Jasper’s analytics dashboard to tablets, giving NOC, sales, and support teams a larger-screen view of usage and anomalies.',
