@@ -8216,7 +8216,7 @@
             {
               "tag": "img",
               "props": {
-                "src": "/case-studies/cj-marketplace-hero@2x.png",
+                "src": "/case-studies/cj-marketplace-hero.webp",
                 "alt": "Marketplace",
                 "decoding": "async"
               },
