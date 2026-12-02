@@ -8544,7 +8544,7 @@
                           "tag": "img",
                           "props": {
                             "className": "fullimage",
-                            "src": "/case-studies/cj-marketplace-ent-store@2x.png",
+                            "src": "/case-studies/cj-marketplace-ent-store.webp",
                             "alt": "screen",
                             "decoding": "async"
                           },
@@ -8566,7 +8566,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Only essential information is displayed for customers: features, terms, prices, and a review of the Terms and Conditions. Commitment concerns were alleviated by offering every add-on as a 30-day trial, a feature warmly received by both enterprise customers and service providers."
+                        "Only essential information is displayed for customers: features, terms, prices, and a review of the Terms and Conditions."
                       ]
                     },
                     "\n            \n                ",
@@ -8590,8 +8590,8 @@
                           "tag": "img",
                           "props": {
                             "className": "fullimage",
-                            "src": "/case-studies/cj-marketplace-ent-detail-trail-accepted@2x.png",
-                            "alt": "Trial Accepted",
+                            "src": "/case-studies/cj-marketplace-ent-detail.webp",
+                            "alt": "Configure Enterprise IoT SIM: form factor, rate plan, quantity and order summary",
                             "decoding": "async"
                           },
                           "children": []
