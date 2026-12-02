@@ -8406,7 +8406,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "\n                We strategically differentiated support-oriented sales requests from paid add-on features. Each add-on was assigned a price, culminating in the creation of the \"Marketplace\" section within our Control Center SaaS platform."
+                        "\n                We strategically differentiated support-oriented sales requests from paid add-on features. Each add-on was assigned a price, culminating in the creation of the Marketplace, presented to users as the \"Store\", within our Control Center SaaS platform."
                       ]
                     },
                     "\n                \n                ",
@@ -8528,7 +8528,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Marketplace landing page:"
+                        "Adding services in the Store:"
                       ]
                     },
                     "\n                                    \n                                ",
@@ -8545,7 +8545,7 @@
                           "props": {
                             "className": "fullimage",
                             "src": "/case-studies/cj-marketplace-ent-store.webp",
-                            "alt": "screen",
+                            "alt": "Store page for adding security and performance services to an order",
                             "decoding": "async"
                           },
                           "children": []
@@ -8558,7 +8558,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Our Marketplace embraced an open, modern design. We employed legible contemporary fonts and paired them with category-relevant images to showcase each add-on."
+                        "The Store embraced an open, modern design. We employed legible contemporary fonts and paired them with category-relevant icons to present each add-on."
                       ]
                     },
                     "\n                                    \n                ",
@@ -8574,7 +8574,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Some of the Feature details page workflow:"
+                        "The offer details page, where customers configure a SIM order:"
                       ]
                     },
                     "\n                                    \n\n                                                   ",
