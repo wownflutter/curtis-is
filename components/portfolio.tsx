@@ -645,7 +645,7 @@ const projectTags: Record<string, string[]> = {
   'work-4': ['Cloud data security','3D asset map','ML-ranked remediation','Guided onboarding'],
   'work-5': ['Computer vision','Portion estimation','Robotic data capture','Medical programs'],
   'work-6': ['Mobile KPI dashboard','Usage alerts','Actionable anomalies','Real-time data'],
-  'work-7': ['In-product store','Add-on pricing','Click-through terms'],
+  'work-7': ['Discovery & framing','Enterprise purchase flow','AI-assisted resolution','Human-in-the-loop'],
   'work-8': ['Tablet KPI dashboard','Anomaly alerts','Design-partner MVP','Real-time usage'],
   'work-9': ['Driver income view','Tax-due estimate','Survey-led discovery','Large-target mobile UI'],
   'work-10': ['Real-time GPS tracking','Proactive alerts','Over-the-air updates','Rule-based workflows'],
