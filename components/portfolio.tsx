@@ -363,8 +363,8 @@ const projectCaptions: Record<string, {domain:string;name:string;description:str
   },
   "work-7": {
     "domain": "Enterprise IoT",
-    "name": "Cisco Marketplace",
-    "description": "Helping enterprise customers discover and adopt connected-service add-ons."
+    "name": "Marketplace - Purchase Flow and AI Resolution for Features and Add-Ons",
+    "description": "Helping enterprise customers discover, buy, and adopt connected-service add-ons, with AI that fixes problems before they block a purchase."
   },
   "work-8": {
     "domain": "IoT & Tablet",
