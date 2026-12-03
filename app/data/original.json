@@ -8622,7 +8622,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Before Operations can check out, a Billing admin has to add and verify a company card. The flow opens on a guided empty state that explains why the Store is locked and offers one primary action. The card is entered in a side sheet so Billing stays in context, with a live card preview and inline validation as the admin types."
+                        "Before Operations can check out, a Billing admin has to add and verify a company card. The flow opens on a guided empty state that explains that Operations can’t check out until a card is verified and offers one primary action. The card is entered in a side sheet so Billing stays in context, with a live card preview and inline validation as the admin types."
                       ]
                     },
                     "\n",
@@ -8657,7 +8657,7 @@
                             "loop": true,
                             "playsInline": true,
                             "preload": "metadata",
-                            "aria-label": "A Billing admin finds the Store locked, adds a company card, verifies it with a bank code, and sets spend controls"
+                            "aria-label": "Verification is pending, so a Billing admin adds a company card, verifies it with a bank code, and reviews spend controls"
                           },
                           "children": [
                             {
