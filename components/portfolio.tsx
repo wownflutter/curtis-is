@@ -543,6 +543,47 @@ const personaSets:{id:string;theme:'dark'|'light';slides:PersonaSlide[];extra?:n
   {id:'jasper',theme:'light',slides:jasperPersonas,extra:300},
 ];
 
+const workshopPhotos:{src:string;alt:string}[] = [
+  {src:'/case-studies/jasper-mp-designthinking@2x.png',alt:'Affinity map of sticky notes on a whiteboard from the design thinking workshop'},
+  {src:'/case-studies/jasper-mp-process2@2x.png',alt:'Two teammates working at a whiteboard of sticky notes during the design thinking workshop'},
+];
+
+/** Photos that crossfade from one to the next in a loop. Pauses on hover or focus and stays still for reduced motion. */
+function PhotoLoop({photos}:{photos:{src:string;alt:string}[]}) {
+  const [active,setActive]=useState(0);
+  const [paused,setPaused]=useState(false);
+  const [reduced,setReduced]=useState(false);
+  useEffect(()=>{
+    const query=window.matchMedia('(prefers-reduced-motion: reduce)');
+    const update=()=>setReduced(query.matches);
+    update();
+    query.addEventListener('change',update);
+    return ()=>query.removeEventListener('change',update);
+  },[]);
+  useEffect(()=>{
+    if(paused || reduced)return;
+    const timer=window.setTimeout(()=>setActive(current=>(current+1)%photos.length),4500);
+    return ()=>window.clearTimeout(timer);
+  },[active,paused,reduced,photos.length]);
+  const ratio=Math.max(...photos.map(photo=>imageSizes[photo.src].width/imageSizes[photo.src].height));
+  return <section className="photo-loop" aria-roledescription="carousel" aria-label="Workshop photos"
+    onMouseEnter={()=>setPaused(true)} onMouseLeave={()=>setPaused(false)} onFocus={()=>setPaused(true)} onBlur={()=>setPaused(false)}>
+    <div className="photo-loop-frame" style={{aspectRatio:String(ratio)}} aria-live={paused || reduced ? 'polite' : 'off'}>
+      {photos.map((photo,index)=><div key={photo.src} className="photo-loop-slide" data-active={active===index} role="group"
+        aria-roledescription="slide" aria-label={`${index+1} of ${photos.length}`} aria-hidden={active!==index}>
+        <MediaImage attributes={{src:photo.src,alt:photo.alt,decoding:'async'}} />
+      </div>)}
+    </div>
+    <div className="photo-loop-bar">
+      <span>{active+1} / {photos.length}</span>
+      <div>
+        <button type="button" aria-label="Previous photo" onClick={()=>setActive((active+photos.length-1)%photos.length)}>←</button>
+        <button type="button" aria-label="Next photo" onClick={()=>setActive((active+1)%photos.length)}>→</button>
+      </div>
+    </div>
+  </section>;
+}
+
 function PersonaSlideshow({id,slides,theme,extra=0}:{id:string;slides:PersonaSlide[];theme:'dark'|'light';extra?:number}) {
   const [active,setActive]=useState(0);
   const [expanded,setExpanded]=useState<Record<number,boolean>>({});
@@ -702,7 +743,11 @@ function renderChildren(children:ContentNode[], key:string):ReactNode[] {
       child.children.some(node=>typeof node!=='string' && node.tag==='img' && set.slides.some(slide=>slide.src===node.props.src)) ? [index] : []);
     return indices.length===set.slides.length ? [{set,indices}] : [];
   });
+  const photoIndices=children.flatMap((child,index)=>typeof child!=='string' && child.tag==='div' &&
+    child.children.some(node=>typeof node!=='string' && node.tag==='img' && workshopPhotos.some(photo=>photo.src===node.props.src)) ? [index] : []);
+  const photoLoop=photoIndices.length===workshopPhotos.length;
   return children.flatMap((child,index)=>{
+    if(photoLoop && photoIndices.includes(index))return index===photoIndices[0] ? [<PhotoLoop key={`${key}.photos`} photos={workshopPhotos} />] : [];
     const personaGroup=personaGroups.find(group=>group.indices.includes(index));
     if(personaGroup) {
       return index===personaGroup.indices[0] ? [<PersonaSlideshow key={`${key}.personas`} id={personaGroup.set.id} slides={personaGroup.set.slides} theme={personaGroup.set.theme} extra={personaGroup.set.extra} />] : [];
