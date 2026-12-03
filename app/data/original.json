@@ -907,57 +907,6 @@
                       {
                         "tag": "div",
                         "props": {
-                          "id": "work-6",
-                          "className": "work"
-                        },
-                        "children": [
-                          "\n\t\t\t\t\t\t",
-                          {
-                            "tag": "img",
-                            "props": {
-                              "src": "/portfolio/work1-720x540.png",
-                              "alt": "web ui/ux",
-                              "decoding": "async"
-                            },
-                            "children": []
-                          },
-                          "\n\t\t\t\t\t\t",
-                          {
-                            "tag": "div",
-                            "props": {
-                              "className": "work-info"
-                            },
-                            "children": [
-                              "\n\t\t\t\t\t\t\t",
-                              {
-                                "tag": "h6",
-                                "props": {
-                                  "className": "class-blacksubtitles"
-                                },
-                                "children": [
-                                  "Jasper Mobile App for Status & Usage"
-                                ]
-                              },
-                              "\n\t\t\t\t\t\t"
-                            ]
-                          },
-                          "\n\t\t\t\t\t"
-                        ]
-                      },
-                      "\n\t\t\t\t"
-                    ]
-                  },
-                  "\n\n \n                ",
-                  {
-                    "tag": "div",
-                    "props": {
-                      "className": "col-xs-12 col-sm- col-md-6 mix all apps"
-                    },
-                    "children": [
-                      "\n\t\t\t\t\t",
-                      {
-                        "tag": "div",
-                        "props": {
                           "id": "work-7",
                           "className": "work"
                         },
@@ -987,6 +936,57 @@
                                 },
                                 "children": [
                                   "Marketplace - Purchase Flow and AI Resolution"
+                                ]
+                              },
+                              "\n\t\t\t\t\t\t"
+                            ]
+                          },
+                          "\n\t\t\t\t\t"
+                        ]
+                      },
+                      "\n\t\t\t\t"
+                    ]
+                  },
+                  "\n\n \n                ",
+                  {
+                    "tag": "div",
+                    "props": {
+                      "className": "col-xs-12 col-sm- col-md-6 mix all apps"
+                    },
+                    "children": [
+                      "\n\t\t\t\t\t",
+                      {
+                        "tag": "div",
+                        "props": {
+                          "id": "work-6",
+                          "className": "work"
+                        },
+                        "children": [
+                          "\n\t\t\t\t\t\t",
+                          {
+                            "tag": "img",
+                            "props": {
+                              "src": "/portfolio/work1-720x540.png",
+                              "alt": "web ui/ux",
+                              "decoding": "async"
+                            },
+                            "children": []
+                          },
+                          "\n\t\t\t\t\t\t",
+                          {
+                            "tag": "div",
+                            "props": {
+                              "className": "work-info"
+                            },
+                            "children": [
+                              "\n\t\t\t\t\t\t\t",
+                              {
+                                "tag": "h6",
+                                "props": {
+                                  "className": "class-blacksubtitles"
+                                },
+                                "children": [
+                                  "Jasper Mobile App for Status & Usage"
                                 ]
                               },
                               "\n\t\t\t\t\t\t"
