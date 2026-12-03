@@ -907,6 +907,57 @@
                       {
                         "tag": "div",
                         "props": {
+                          "id": "work-7",
+                          "className": "work"
+                        },
+                        "children": [
+                          "\n\t\t\t\t\t\t",
+                          {
+                            "tag": "img",
+                            "props": {
+                              "src": "/portfolio/card-cj-marketplace@2x.png",
+                              "alt": "prototypes",
+                              "decoding": "async"
+                            },
+                            "children": []
+                          },
+                          "\n\t\t\t\t\t\t",
+                          {
+                            "tag": "div",
+                            "props": {
+                              "className": "work-info"
+                            },
+                            "children": [
+                              "\n\t\t\t\t\t\t\t",
+                              {
+                                "tag": "h6",
+                                "props": {
+                                  "className": "class-blacksubtitles"
+                                },
+                                "children": [
+                                  "Marketplace - Purchase Flow and AI Resolution"
+                                ]
+                              },
+                              "\n\t\t\t\t\t\t"
+                            ]
+                          },
+                          "\n\t\t\t\t\t"
+                        ]
+                      },
+                      "\n\t\t\t\t"
+                    ]
+                  },
+                  "\n\n \n                ",
+                  {
+                    "tag": "div",
+                    "props": {
+                      "className": "col-xs-12 col-sm- col-md-6 mix all apps"
+                    },
+                    "children": [
+                      "\n\t\t\t\t\t",
+                      {
+                        "tag": "div",
+                        "props": {
                           "id": "work-6",
                           "className": "work"
                         },
@@ -947,7 +998,7 @@
                       "\n\t\t\t\t"
                     ]
                   },
-                  "\n\n \n                ",
+                  "\n                ",
                   {
                     "tag": "div",
                     "props": {
@@ -958,7 +1009,7 @@
                       {
                         "tag": "div",
                         "props": {
-                          "id": "work-7",
+                          "id": "work-9",
                           "className": "work"
                         },
                         "children": [
@@ -966,7 +1017,7 @@
                           {
                             "tag": "img",
                             "props": {
-                              "src": "/portfolio/card-cj-marketplace@2x.png",
+                              "src": "/portfolio/card-safehd-optimized.png",
                               "alt": "prototypes",
                               "decoding": "async"
                             },
@@ -986,7 +1037,58 @@
                                   "className": "class-blacksubtitles"
                                 },
                                 "children": [
-                                  "Marketplace - Purchase Flow and AI Resolution"
+                                  "Driver's Rideshare Financial Mgmt App"
+                                ]
+                              },
+                              "\n\t\t\t\t\t\t"
+                            ]
+                          },
+                          "\n\t\t\t\t\t"
+                        ]
+                      },
+                      "\n\t\t\t\t"
+                    ]
+                  },
+                  "\n\n                ",
+                  {
+                    "tag": "div",
+                    "props": {
+                      "className": "col-xs-12 col-sm-4 col-md-6 mix all apps"
+                    },
+                    "children": [
+                      "\n\t\t\t\t\t",
+                      {
+                        "tag": "div",
+                        "props": {
+                          "id": "work-10",
+                          "className": "work"
+                        },
+                        "children": [
+                          "\n\t\t\t\t\t\t",
+                          {
+                            "tag": "img",
+                            "props": {
+                              "src": "/portfolio/card-lbs@2x.png",
+                              "alt": "prototypes",
+                              "decoding": "async"
+                            },
+                            "children": []
+                          },
+                          "\n\t\t\t\t\t\t",
+                          {
+                            "tag": "div",
+                            "props": {
+                              "className": "work-info"
+                            },
+                            "children": [
+                              "\n\t\t\t\t\t\t\t",
+                              {
+                                "tag": "h6",
+                                "props": {
+                                  "className": "class-blacksubtitles"
+                                },
+                                "children": [
+                                  "Fleet Tracking (Location-based Services)"
                                 ]
                               },
                               "\n\t\t\t\t\t\t"
@@ -1038,108 +1140,6 @@
                                 },
                                 "children": [
                                   "iPad Mobile Customer Management App"
-                                ]
-                              },
-                              "\n\t\t\t\t\t\t"
-                            ]
-                          },
-                          "\n\t\t\t\t\t"
-                        ]
-                      },
-                      "\n\t\t\t\t"
-                    ]
-                  },
-                  "\n\n                ",
-                  {
-                    "tag": "div",
-                    "props": {
-                      "className": "col-xs-12 col-sm- col-md-6 mix all apps"
-                    },
-                    "children": [
-                      "\n\t\t\t\t\t",
-                      {
-                        "tag": "div",
-                        "props": {
-                          "id": "work-9",
-                          "className": "work"
-                        },
-                        "children": [
-                          "\n\t\t\t\t\t\t",
-                          {
-                            "tag": "img",
-                            "props": {
-                              "src": "/portfolio/card-safehd-optimized.png",
-                              "alt": "prototypes",
-                              "decoding": "async"
-                            },
-                            "children": []
-                          },
-                          "\n\t\t\t\t\t\t",
-                          {
-                            "tag": "div",
-                            "props": {
-                              "className": "work-info"
-                            },
-                            "children": [
-                              "\n\t\t\t\t\t\t\t",
-                              {
-                                "tag": "h6",
-                                "props": {
-                                  "className": "class-blacksubtitles"
-                                },
-                                "children": [
-                                  "Driver's Rideshare Financial Mgmt App"
-                                ]
-                              },
-                              "\n\t\t\t\t\t\t"
-                            ]
-                          },
-                          "\n\t\t\t\t\t"
-                        ]
-                      },
-                      "\n\t\t\t\t"
-                    ]
-                  },
-                  "\n                ",
-                  {
-                    "tag": "div",
-                    "props": {
-                      "className": "col-xs-12 col-sm-4 col-md-6 mix all apps"
-                    },
-                    "children": [
-                      "\n\t\t\t\t\t",
-                      {
-                        "tag": "div",
-                        "props": {
-                          "id": "work-10",
-                          "className": "work"
-                        },
-                        "children": [
-                          "\n\t\t\t\t\t\t",
-                          {
-                            "tag": "img",
-                            "props": {
-                              "src": "/portfolio/card-lbs@2x.png",
-                              "alt": "prototypes",
-                              "decoding": "async"
-                            },
-                            "children": []
-                          },
-                          "\n\t\t\t\t\t\t",
-                          {
-                            "tag": "div",
-                            "props": {
-                              "className": "work-info"
-                            },
-                            "children": [
-                              "\n\t\t\t\t\t\t\t",
-                              {
-                                "tag": "h6",
-                                "props": {
-                                  "className": "class-blacksubtitles"
-                                },
-                                "children": [
-                                  "Fleet Tracking (Location-based Services)"
                                 ]
                               },
                               "\n\t\t\t\t\t\t"
