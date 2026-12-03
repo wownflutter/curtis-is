@@ -8614,7 +8614,7 @@
                         "className": "class-one"
                       },
                       "children": [
-                        "AI resolution: fixing a problem before it blocks a purchase"
+                        "AI resolution: preventing an overage penalty before it happens"
                       ]
                     },
                     "\n",
@@ -8622,7 +8622,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "A spend limit is only useful if it never surprises the people it protects. In the Store, AI watches month-to-date spend against the company’s monthly limit and warns the Billing admin before a purchase is blocked. The alert says what it saw and when the limit will be passed, so Operations is never stopped at checkout."
+                        "A spend limit is only useful if it never surprises the people it protects. In the Store, AI watches month-to-date spend against the company’s monthly limit and warns the Billing admin before the limit is passed, because going over means paying an overage penalty. The alert says what it saw and when the limit will be passed, so the admin can act before the extra charges land."
                       ]
                     },
                     "\n",

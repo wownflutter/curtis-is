@@ -113,7 +113,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     '/case-studies/or-ml-recommendation.mp4':{label:'Decide',title:'Accept a recommendation in one step.'},
     '/case-studies/or-tour.mp4':{label:'Guide',title:'Learn the platform in five steps.'},
     '/case-studies/uh-nlp.mp4':{label:'Ask',title:'Find an asset without typing.'},
-    '/case-studies/cj-ai-resolution.mp4':{label:'Resolve',title:'Fix the problem before it blocks a purchase.'},
+    '/case-studies/cj-ai-resolution.mp4':{label:'Resolve',title:'Head off the overage before it becomes a penalty.'},
   };
   const motionHeading=motionHeadings[source];
   const sequenceChapters=designSystemSequences[source];
@@ -364,7 +364,7 @@ const projectCaptions: Record<string, {domain:string;name:string;description:str
   "work-7": {
     "domain": "Enterprise IoT",
     "name": "Marketplace - Purchase Flow and AI Resolution",
-    "description": "Helping enterprise customers discover, buy, and adopt connected services, with AI that fixes problems before they block a purchase."
+    "description": "Helping enterprise customers discover, buy, and adopt connected services, with AI that heads off overage penalties before they happen."
   },
   "work-8": {
     "domain": "IoT & Tablet",
