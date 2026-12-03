@@ -1298,13 +1298,13 @@
   {
     "slug": "work-7",
     "browserTitle": "Marketplace",
-    "title": "Marketplace - Purchase Flow and AI Resolution for Features and Add-Ons",
+    "title": "Marketplace - Purchase Flow and AI Resolution",
     "hero": "cj-marketplace-hero.webp",
     "heroAlt": "Marketplace",
     "blocks": [
       {
         "type": "heading",
-        "text": "Marketplace - Purchase Flow and AI Resolution for Features and Add-Ons"
+        "text": "Marketplace - Purchase Flow and AI Resolution"
       },
       {
         "type": "heading",

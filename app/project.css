@@ -859,3 +859,6 @@
 #project .photo-loop .motion-playback-track > span[data-stopped="true"] { animation-play-state:paused; }
 @keyframes photo-loop-fill { from { width:var(--from); } to { width:var(--to); } }
 @media (prefers-reduced-motion:reduce) { #project .photo-loop-slide { transition:none; } #project .photo-loop .motion-playback-track > span { animation:none; width:var(--to); } }
+
+/* Balance multi-line case-study titles so the last line is never a short orphan. */
+#project #project-title { text-wrap:balance; }
