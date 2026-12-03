@@ -856,57 +856,6 @@
                       {
                         "tag": "div",
                         "props": {
-                          "id": "work-5",
-                          "className": "work"
-                        },
-                        "children": [
-                          "\n\t\t\t\t\t\t",
-                          {
-                            "tag": "img",
-                            "props": {
-                              "src": "/portfolio/cards-720x540-op@2x.png",
-                              "alt": "web ui/ux",
-                              "decoding": "async"
-                            },
-                            "children": []
-                          },
-                          "\n\t\t\t\t\t\t",
-                          {
-                            "tag": "div",
-                            "props": {
-                              "className": "work-info"
-                            },
-                            "children": [
-                              "\n\t\t\t\t\t\t\t",
-                              {
-                                "tag": "h6",
-                                "props": {
-                                  "className": "class-blacksubtitles"
-                                },
-                                "children": [
-                                  "AI Enabled App Supporting Health and Nutrition Management"
-                                ]
-                              },
-                              "\n\t\t\t\t\t\t"
-                            ]
-                          },
-                          "\n\t\t\t\t\t"
-                        ]
-                      },
-                      "\n\t\t\t\t"
-                    ]
-                  },
-                  "\n\n                \n\t\t\t\t",
-                  {
-                    "tag": "div",
-                    "props": {
-                      "className": "col-xs-12 col-sm- col-md-6 mix all apps"
-                    },
-                    "children": [
-                      "\n\t\t\t\t\t",
-                      {
-                        "tag": "div",
-                        "props": {
                           "id": "work-7",
                           "className": "work"
                         },
@@ -936,6 +885,57 @@
                                 },
                                 "children": [
                                   "Marketplace - Purchase Flow and AI Resolution"
+                                ]
+                              },
+                              "\n\t\t\t\t\t\t"
+                            ]
+                          },
+                          "\n\t\t\t\t\t"
+                        ]
+                      },
+                      "\n\t\t\t\t"
+                    ]
+                  },
+                  "\n\n                \n\t\t\t\t",
+                  {
+                    "tag": "div",
+                    "props": {
+                      "className": "col-xs-12 col-sm- col-md-6 mix all apps"
+                    },
+                    "children": [
+                      "\n\t\t\t\t\t",
+                      {
+                        "tag": "div",
+                        "props": {
+                          "id": "work-5",
+                          "className": "work"
+                        },
+                        "children": [
+                          "\n\t\t\t\t\t\t",
+                          {
+                            "tag": "img",
+                            "props": {
+                              "src": "/portfolio/cards-720x540-op@2x.png",
+                              "alt": "web ui/ux",
+                              "decoding": "async"
+                            },
+                            "children": []
+                          },
+                          "\n\t\t\t\t\t\t",
+                          {
+                            "tag": "div",
+                            "props": {
+                              "className": "work-info"
+                            },
+                            "children": [
+                              "\n\t\t\t\t\t\t\t",
+                              {
+                                "tag": "h6",
+                                "props": {
+                                  "className": "class-blacksubtitles"
+                                },
+                                "children": [
+                                  "AI Enabled App Supporting Health and Nutrition Management"
                                 ]
                               },
                               "\n\t\t\t\t\t\t"
