@@ -692,9 +692,9 @@ const atAGlance:Record<string,AtAGlanceContent> = {
     outcome:'Operators caught anomalies and acted on overages from mobile, without opening the full console. Service providers adopted the dashboard across their accounts.'
   },
   'work-7': {
-    intro:'I drove the design of the Control Center Marketplace, the in-product Store where enterprise customers buy performance add-ons and service providers earn new revenue.',
+    intro:'I drove the design of the Control Center Marketplace, the in-product Store where enterprise customers buy performance services and service providers earn new revenue.',
     role:'Design lead for discovery, persona-based journeys, site architecture, and the purchase flow, working with Sales, Support, and Marketing.',
-    challenge:'Valuable add-ons were not being sold in the platform, and buying them took paperwork and signatures. Service providers wanted a new revenue stream, and customers had slim margins.',
+    challenge:'Valuable services were not being sold in the platform, and buying them took paperwork and signatures. Service providers wanted a new revenue stream, and customers had slim margins.',
     outcome:'Click-through terms replaced signed paperwork for customers and service providers. The MVP launched in select markets and established the in-platform commerce model.'
   },
   'work-8': {
