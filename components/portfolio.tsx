@@ -73,8 +73,8 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const source=videoSource(nodeChildren);
   const isExplorer=source==='/case-studies/explorer-animation.mp4';
   const isRemediation=source==='/case-studies/cont-ai-review.mp4';
-  const isMl=source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4';
-  const showPlayback=(isRemediation || source.startsWith('/case-studies/tr-') || source==='/case-studies/uh-nlp.mp4' || source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4') && source.endsWith('.mp4');
+  const isMl=source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4';
+  const showPlayback=(isRemediation || source.startsWith('/case-studies/tr-') || source==='/case-studies/uh-nlp.mp4' || source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4') && source.endsWith('.mp4');
   const pausedByViewer=useRef(false);
   const [playback,setPlayback]=useState({playing:false,waiting:false,ended:false,time:0,duration:0});
   useEffect(()=>{
@@ -102,6 +102,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     '/case-studies/or-ml-recommendation.mp4':'The ML recommendation opens with the factors behind the ranking. The analyst accepts it, the case is assigned, and the next finding opens.',
     '/case-studies/or-tour.mp4':'A five-step tour introduces discovery, classification, monitoring, and protection, and can be replayed from any page.',
     '/case-studies/uh-nlp.mp4':'A care professional’s spoken asset request connects to inventory location and tracking through an NLP/MCP context layer.',
+    '/case-studies/cj-ai-resolution.mp4':'AI warns that spend is heading past the monthly limit and suggests a temporary raise. The Billing admin accepts it, edits and saves it, or disregards it, and every step is logged.',
   };
   const motionDescription=motionDescriptions[source];
   const motionHeadings:Record<string,{label:string;title:string}>={
@@ -112,13 +113,14 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     '/case-studies/or-ml-recommendation.mp4':{label:'Decide',title:'Accept a recommendation in one step.'},
     '/case-studies/or-tour.mp4':{label:'Guide',title:'Learn the platform in five steps.'},
     '/case-studies/uh-nlp.mp4':{label:'Ask',title:'Find an asset without typing.'},
+    '/case-studies/cj-ai-resolution.mp4':{label:'Resolve',title:'Fix the problem before it blocks a purchase.'},
   };
   const motionHeading=motionHeadings[source];
   const sequenceChapters=designSystemSequences[source];
   const isDesignSystem=Boolean(sequenceChapters);
   const poster=source==='/case-studies/explorer-animation.mp4'
     ? '/case-studies/explorer-animation-poster.webp'
-    : isRemediation ? '/case-studies/cont-ai-review-poster.webp?v=sql-reviewed-1' : source==='/case-studies/or-ml-recommendation.mp4' ? '/case-studies/or-ml-recommendation-poster.webp' : source==='/case-studies/or-tour.mp4' ? '/case-studies/or-tour-poster.webp' : undefined;
+    : isRemediation ? '/case-studies/cont-ai-review-poster.webp?v=sql-reviewed-1' : source==='/case-studies/or-ml-recommendation.mp4' ? '/case-studies/or-ml-recommendation-poster.webp' : source==='/case-studies/or-tour.mp4' ? '/case-studies/or-tour-poster.webp' : source==='/case-studies/cj-ai-resolution.mp4' ? '/case-studies/cj-ai-resolution-poster.webp' : undefined;
   const renderedChildren=(isRemediation || isExplorer || isTrackonomy || isDesignSystem || isMl) ? nodeChildren.map(child=>
     typeof child!=='string' && child.tag==='source'
       ? {...child,props:{...child.props,src:`${source}?v=${isRemediation?'sql-reviewed-1':isExplorer?'10':source==='/case-studies/or-ds.mp4'?'8':'4'}`}}

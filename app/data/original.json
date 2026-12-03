@@ -8614,6 +8614,88 @@
                         "className": "class-one"
                       },
                       "children": [
+                        "AI resolution: fixing a problem before it blocks a purchase"
+                      ]
+                    },
+                    "\n",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "A spend limit is only useful if it never surprises the people it protects. In the Store, AI watches month-to-date spend against the company’s monthly limit and warns the Billing admin before a purchase is blocked. The alert says what it saw and when the limit will be passed, so Operations is never stopped at checkout."
+                      ]
+                    },
+                    "\n",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Alongside the warning, AI proposes one specific, reversible fix, such as raising the limit through the end of the month, with its impact and the alternative it rejected. The Billing admin decides: accept it, edit and save it, or disregard it with a reason. When they edit, AI re-checks the change as they type."
+                      ]
+                    },
+                    "\n",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Every step is recorded in an audit trail, including the AI’s suggestion and the admin’s own edit, and the change can be undone. AI proposes, people decide."
+                      ]
+                    },
+                    "\n",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Here is the sequence, from the first AI warning to a logged decision by the Billing admin: detect, suggest, edit and save, resolved."
+                      ]
+                    },
+                    "\n",
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "project-header toppadding"
+                      },
+                      "children": [
+                        "\n\t",
+                        {
+                          "tag": "video",
+                          "props": {
+                            "className": "img-responsive",
+                            "style": {
+                              "width": "100%",
+                              "height": "auto",
+                              "outline": "none",
+                              "border": "none"
+                            },
+                            "width": 1920,
+                            "height": 1080,
+                            "muted": true,
+                            "loop": true,
+                            "playsInline": true,
+                            "preload": "metadata",
+                            "aria-label": "AI warns that spend will pass the monthly limit and suggests a fix; the Billing admin accepts, edits and saves, or disregards it"
+                          },
+                          "children": [
+                            {
+                              "tag": "source",
+                              "props": {
+                                "src": "/case-studies/cj-ai-resolution.mp4",
+                                "type": "video/mp4"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        "\n"
+                      ]
+                    },
+                    "\n",
+                    {
+                      "tag": "h3",
+                      "props": {
+                        "className": "class-one"
+                      },
+                      "children": [
                         "Marketplace - A scalable, flexible service for platform adoption"
                       ]
                     },
