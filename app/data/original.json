@@ -5976,7 +5976,7 @@
                           "tag": "img",
                           "props": {
                             "className": "fullimage",
-                            "src": "/case-studies/cj-feedback-origin@2x.png",
+                            "src": "/case-studies/cj-feedback-origin-refresh@2x.webp",
                             "alt": "Redesign Feedback",
                             "decoding": "async"
                           },
@@ -5998,7 +5998,7 @@
                           "tag": "img",
                           "props": {
                             "className": "fullimage",
-                            "src": "/case-studies/refresh-rating@2x.png",
+                            "src": "/case-studies/refresh-rating-refresh@2x.webp",
                             "alt": "Redesign Rating",
                             "decoding": "async"
                           },
@@ -6020,7 +6020,7 @@
                           "tag": "img",
                           "props": {
                             "className": "fullimage",
-                            "src": "/case-studies/provided-v-prompted@2x.png",
+                            "src": "/case-studies/provided-v-prompted-refresh@2x.webp",
                             "alt": "Prompted or not",
                             "decoding": "async"
                           },
@@ -6042,7 +6042,7 @@
                           "tag": "img",
                           "props": {
                             "className": "fullimage",
-                            "src": "/case-studies/cj-types-of-feedback@2x.png",
+                            "src": "/case-studies/cj-types-of-feedback-refresh@2x.webp",
                             "alt": "Types of Feedback",
                             "decoding": "async"
                           },
@@ -6072,7 +6072,7 @@
                           "tag": "img",
                           "props": {
                             "className": "fullimage",
-                            "src": "/case-studies/managing-bugs-flow@2x.png",
+                            "src": "/case-studies/managing-bugs-flow-refresh@2x.webp",
                             "alt": "Addressing bugs workflow",
                             "decoding": "async"
                           },
