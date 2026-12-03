@@ -548,7 +548,7 @@ const workshopPhotos:{src:string;alt:string}[] = [
   {src:'/case-studies/jasper-mp-process2@2x.png',alt:'Two teammates working at a whiteboard of sticky notes during the design thinking workshop'},
 ];
 
-/** Photos that crossfade from one to the next in a loop. Pauses on hover or focus and stays still for reduced motion. */
+/** Photos that crossfade from one to the next in a loop, with the same progress bar, Pause button and count as the video demos. */
 function PhotoLoop({photos}:{photos:{src:string;alt:string}[]}) {
   const [active,setActive]=useState(0);
   const [paused,setPaused]=useState(false);
@@ -560,25 +560,25 @@ function PhotoLoop({photos}:{photos:{src:string;alt:string}[]}) {
     query.addEventListener('change',update);
     return ()=>query.removeEventListener('change',update);
   },[]);
-  useEffect(()=>{
-    if(paused || reduced)return;
-    const timer=window.setTimeout(()=>setActive(current=>(current+1)%photos.length),4500);
-    return ()=>window.clearTimeout(timer);
-  },[active,paused,reduced,photos.length]);
+  const stopped=paused || reduced;
+  const count=photos.length;
   const ratio=Math.max(...photos.map(photo=>imageSizes[photo.src].width/imageSizes[photo.src].height));
-  return <section className="photo-loop" aria-roledescription="carousel" aria-label="Workshop photos"
-    onMouseEnter={()=>setPaused(true)} onMouseLeave={()=>setPaused(false)} onFocus={()=>setPaused(true)} onBlur={()=>setPaused(false)}>
-    <div className="photo-loop-frame" style={{aspectRatio:String(ratio)}} aria-live={paused || reduced ? 'polite' : 'off'}>
+  return <section className="photo-loop" aria-roledescription="carousel" aria-label="Workshop photos">
+    <div className="photo-loop-frame" style={{aspectRatio:String(ratio)}}>
       {photos.map((photo,index)=><div key={photo.src} className="photo-loop-slide" data-active={active===index} role="group"
-        aria-roledescription="slide" aria-label={`${index+1} of ${photos.length}`} aria-hidden={active!==index}>
+        aria-roledescription="slide" aria-label={`${index+1} of ${count}`} aria-hidden={active!==index}>
         <MediaImage attributes={{src:photo.src,alt:photo.alt,decoding:'async'}} />
       </div>)}
     </div>
-    <div className="photo-loop-bar">
-      <span>{active+1} / {photos.length}</span>
-      <div>
-        <button type="button" aria-label="Previous photo" onClick={()=>setActive((active+photos.length-1)%photos.length)}>←</button>
-        <button type="button" aria-label="Next photo" onClick={()=>setActive((active+1)%photos.length)}>→</button>
+    <div className="motion-playback motion-video-controls" aria-label="Photo playback controls">
+      <div className="motion-playback-track" role="progressbar" aria-label="Loop progress" aria-valuemin={0} aria-valuemax={count} aria-valuenow={active+1}>
+        <span key={active} className="photo-loop-fill" data-stopped={stopped}
+          style={{'--from':`${active/count*100}%`,'--to':`${(active+1)/count*100}%`} as CSSProperties}
+          onAnimationEnd={()=>setActive(current=>(current+1)%count)} />
+      </div>
+      <div className="motion-playback-meta">
+        <button type="button" onClick={()=>reduced ? setActive(current=>(current+1)%count) : setPaused(current=>!current)}>{reduced?'Next photo':paused?'Play':'Pause'}</button>
+        <span className="motion-playback-time">{active+1} / {count}</span>
       </div>
     </div>
   </section>;
