@@ -986,7 +986,7 @@
                                   "className": "class-blacksubtitles"
                                 },
                                 "children": [
-                                  "Marketplace - Purchase Flow and AI Resolution for Features and Add-Ons"
+                                  "Marketplace - Purchase Flow and AI Resolution"
                                 ]
                               },
                               "\n\t\t\t\t\t\t"
@@ -8202,7 +8202,7 @@
     },
     {
       "slug": "work-7",
-      "title": "Marketplace - Purchase Flow and AI Resolution for Features and Add-Ons",
+      "title": "Marketplace - Purchase Flow and AI Resolution",
       "browserTitle": "Marketplace",
       "tree": [
         "\n",
@@ -8253,7 +8253,7 @@
                         "id": "project-title"
                       },
                       "children": [
-                        "Marketplace - Purchase Flow and AI Resolution for Features and Add-Ons\n\t\t\t"
+                        "Marketplace - Purchase Flow and AI Resolution\n\t\t\t"
                       ]
                     },
                     "\n\t\t"
@@ -8291,7 +8291,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Based on customer interviews and sales feedback, we discovered that our platform was not addressing numerous valuable add-on features. These enhancements offered significant improvements in both device and user performance, creating a new revenue stream for service providers."
+                        "Based on customer interviews and sales feedback, we discovered that our platform was not addressing numerous valuable features. These enhancements offered significant improvements in both device and user performance, creating a new revenue stream for service providers."
                       ]
                     },
                     "\n                \n         ",
@@ -8301,7 +8301,7 @@
                         "className": "class-one"
                       },
                       "children": [
-                        "Our product design team embarked on finding solutions for selling add-ons, focusing on customer needs:"
+                        "Our product design team embarked on finding ways to sell these features, focusing on customer needs:"
                       ]
                     },
                     "\n                \n                ",
@@ -8309,7 +8309,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We initiated interviews with enterprise customers who would benefit from these add-ons. We inquired about the impact of these enhanced features on their work and revenue, the value derived from service provider relationships, transparency in feature roadmaps, employee satisfaction with workflows, specific feature requests, and how they wished to explore new features and products in the competitive IoT market."
+                        "We initiated interviews with enterprise customers who would benefit from these features. We inquired about the impact of these enhanced features on their work and revenue, the value derived from service provider relationships, transparency in feature roadmaps, employee satisfaction with workflows, specific feature requests, and how they wished to explore new features and products in the competitive IoT market."
                       ]
                     },
                     "\n                \n                ",
@@ -8317,7 +8317,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "These questions provided valuable insights into the adoption of a marketplace feature. Our hypothesis: if buying an add-on took a few choices inside the console instead of paperwork and signatures, customers would purchase the features they had been asking for."
+                        "These questions provided valuable insights into the adoption of a marketplace feature. Our hypothesis: if buying a feature took a few choices inside the console instead of paperwork and signatures, customers would purchase the features they had been asking for."
                       ]
                     },
                     "\n                \n                ",
@@ -8406,7 +8406,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "\n                We strategically differentiated support-oriented sales requests from paid add-on features. Each add-on was assigned a price, culminating in the creation of the Marketplace, presented to users as the \"Store\", within our Control Center SaaS platform."
+                        "\n                We strategically differentiated support-oriented sales requests from paid features. Each feature was assigned a price, culminating in the creation of the Marketplace, presented to users as the \"Store\", within our Control Center SaaS platform."
                       ]
                     },
                     "\n                \n                ",
@@ -8422,7 +8422,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Our interviews emphasized the competitiveness of our IoT marketplace. Many service providers were developing or planning similar online shops for their proprietary solutions. Hence, our product design needed to devise a distinctive model for selling high-value add-on features."
+                        "Our interviews emphasized the competitiveness of our IoT marketplace. Many service providers were developing or planning similar online shops for their proprietary solutions. Hence, our product design needed to devise a distinctive model for selling high-value features."
                       ]
                     },
                     "\n                \n\n             ",
@@ -8446,7 +8446,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Our research strongly indicated that the purchase of add-on features needed to be streamlined for a smoother online experience. We collaborated with Sales and Support to explore various solutions. We transformed the once laborious process of extensive paperwork and signatures into a simplified, binding \"Terms and Conditions\" agreement, presented seamlessly in the UI as a mandatory step. This approach aligned with best practices observed in numerous international online software stores. The trade-off: a mandatory click-through step in the purchase flow, in exchange for dropping the paperwork and signatures.\n\t\t  "
+                        "Our research strongly indicated that the purchase of features needed to be streamlined for a smoother online experience. We collaborated with Sales and Support to explore various solutions. We transformed the once laborious process of extensive paperwork and signatures into a simplified, binding \"Terms and Conditions\" agreement, presented seamlessly in the UI as a mandatory step. This approach aligned with best practices observed in numerous international online software stores. The trade-off: a mandatory click-through step in the purchase flow, in exchange for dropping the paperwork and signatures.\n\t\t  "
                       ]
                     },
                     "\n                \n                ",
@@ -8566,7 +8566,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "The Store embraced an open, modern design. We employed legible contemporary fonts and paired them with category-relevant icons to present each add-on."
+                        "The Store embraced an open, modern design. We employed legible contemporary fonts and paired them with category-relevant icons to present each service."
                       ]
                     },
                     "\n                                    \n                ",
@@ -8704,7 +8704,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We continue to monitor the adoption, engagement, and success of the Marketplace. Given the fierce competition, our research underscores the crucial role of user experience in promoting these add-ons within our IoT marketplace."
+                        "We continue to monitor the adoption, engagement, and success of the Marketplace. Given the fierce competition, our research underscores the crucial role of user experience in promoting these features within our IoT marketplace."
                       ]
                     },
                     "\n                \n                                    ",

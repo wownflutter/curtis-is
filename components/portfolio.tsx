@@ -363,8 +363,8 @@ const projectCaptions: Record<string, {domain:string;name:string;description:str
   },
   "work-7": {
     "domain": "Enterprise IoT",
-    "name": "Marketplace - Purchase Flow and AI Resolution for Features and Add-Ons",
-    "description": "Helping enterprise customers discover, buy, and adopt connected-service add-ons, with AI that fixes problems before they block a purchase."
+    "name": "Marketplace - Purchase Flow and AI Resolution",
+    "description": "Helping enterprise customers discover, buy, and adopt connected services, with AI that fixes problems before they block a purchase."
   },
   "work-8": {
     "domain": "IoT & Tablet",
@@ -645,7 +645,7 @@ const projectTags: Record<string, string[]> = {
   'work-4': ['Cloud data security','3D asset map','ML-ranked remediation','Guided onboarding'],
   'work-5': ['Computer vision','Portion estimation','Robotic data capture','Medical programs'],
   'work-6': ['Mobile KPI dashboard','Usage alerts','Actionable anomalies','Real-time data'],
-  'work-7': ['In-product store','Add-on pricing','Click-through terms'],
+  'work-7': ['Discovery & framing','Enterprise purchase flow','AI-assisted resolution','Human-in-the-loop'],
   'work-8': ['Tablet KPI dashboard','Anomaly alerts','Design-partner MVP','Real-time usage'],
   'work-9': ['Driver income view','Tax-due estimate','Survey-led discovery','Large-target mobile UI'],
   'work-10': ['Real-time GPS tracking','Proactive alerts','Over-the-air updates','Rule-based workflows'],
@@ -692,9 +692,9 @@ const atAGlance:Record<string,AtAGlanceContent> = {
     outcome:'Operators caught anomalies and acted on overages from mobile, without opening the full console. Service providers adopted the dashboard across their accounts.'
   },
   'work-7': {
-    intro:'I drove the design of the Control Center Marketplace, the in-product Store where enterprise customers buy performance add-ons and service providers earn new revenue.',
+    intro:'I drove the design of the Control Center Marketplace, the in-product Store where enterprise customers buy performance services and service providers earn new revenue.',
     role:'Design lead for discovery, persona-based journeys, site architecture, and the purchase flow, working with Sales, Support, and Marketing.',
-    challenge:'Valuable add-ons were not being sold in the platform, and buying them took paperwork and signatures. Service providers wanted a new revenue stream, and customers had slim margins.',
+    challenge:'Valuable services were not being sold in the platform, and buying them took paperwork and signatures. Service providers wanted a new revenue stream, and customers had slim margins.',
     outcome:'Click-through terms replaced signed paperwork for customers and service providers. The MVP launched in select markets and established the in-platform commerce model.'
   },
   'work-8': {
