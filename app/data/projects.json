@@ -1355,7 +1355,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Designing the Marketplace workflow was a complex task. Different personas (roles) followed distinct user journeys and pursued diverse goals. Service providers aimed to monetize Cisco Jasper-produced features, while enterprise customers sought to enhance their network or device performance without significant expenditure due to slim margins."
+        "text": "Designing the Marketplace purchase flow was a complex task. Different personas (roles) followed distinct user journeys and pursued diverse goals. Service providers aimed to monetize Cisco Jasper-produced features, while enterprise customers sought to enhance their network or device performance without significant expenditure due to slim margins."
       },
       {
         "type": "paragraph",
@@ -1389,6 +1389,10 @@
       {
         "type": "paragraph",
         "text": "We simplified decision-making by utilizing existing account data and presenting limited choices, often not addressed or managed by the user in other contexts."
+      },
+      {
+        "type": "paragraph",
+        "text": "The purchase flow begins with a Billing admin, who enters the corporate credit card into the system first and verifies it. Once the card is available, team members can use it to make purchases in the Store."
       },
       {
         "type": "paragraph",
