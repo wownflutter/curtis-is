@@ -8643,6 +8643,14 @@
                     },
                     "\n",
                     {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Here is the sequence, from the first AI warning to a logged decision by the Billing admin: detect, suggest, edit and save, resolved."
+                      ]
+                    },
+                    "\n",
+                    {
                       "tag": "div",
                       "props": {
                         "className": "project-header toppadding"
