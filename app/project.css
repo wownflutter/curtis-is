@@ -485,6 +485,7 @@
 #project .dark-mode-usecase :is(p,li) { color:#ececf0; }
 #project .dark-mode-usecase a { color:#f4594e; }
 #project .dark-mode-usecase img.fullimage { display:block; width:100%; height:auto; background:transparent; }
+#project img.fullimage:is([src$="cj-marketplace-ent-store.webp"],[src$="cj-marketplace-ent-detail.webp"]) { box-shadow:none; }
 #project .dark-mode-usecase ul { padding-left:1.8em; }
 
 /* The at-a-glance tooltip is synchronized with the Explorer video. */
