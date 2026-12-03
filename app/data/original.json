@@ -1009,57 +1009,6 @@
                       {
                         "tag": "div",
                         "props": {
-                          "id": "work-8",
-                          "className": "work"
-                        },
-                        "children": [
-                          "\n\t\t\t\t\t\t",
-                          {
-                            "tag": "img",
-                            "props": {
-                              "src": "/portfolio/cards-jw-ipad-app-optimized.png",
-                              "alt": "prototypes",
-                              "decoding": "async"
-                            },
-                            "children": []
-                          },
-                          "\n\t\t\t\t\t\t",
-                          {
-                            "tag": "div",
-                            "props": {
-                              "className": "work-info"
-                            },
-                            "children": [
-                              "\n\t\t\t\t\t\t\t",
-                              {
-                                "tag": "h6",
-                                "props": {
-                                  "className": "class-blacksubtitles"
-                                },
-                                "children": [
-                                  "iPad Mobile Customer Management App"
-                                ]
-                              },
-                              "\n\t\t\t\t\t\t"
-                            ]
-                          },
-                          "\n\t\t\t\t\t"
-                        ]
-                      },
-                      "\n\t\t\t\t"
-                    ]
-                  },
-                  "\n\n                ",
-                  {
-                    "tag": "div",
-                    "props": {
-                      "className": "col-xs-12 col-sm- col-md-6 mix all apps"
-                    },
-                    "children": [
-                      "\n\t\t\t\t\t",
-                      {
-                        "tag": "div",
-                        "props": {
                           "id": "work-9",
                           "className": "work"
                         },
@@ -1100,7 +1049,7 @@
                       "\n\t\t\t\t"
                     ]
                   },
-                  "\n                ",
+                  "\n\n                ",
                   {
                     "tag": "div",
                     "props": {
@@ -1140,6 +1089,57 @@
                                 },
                                 "children": [
                                   "Fleet Tracking (Location-based Services)"
+                                ]
+                              },
+                              "\n\t\t\t\t\t\t"
+                            ]
+                          },
+                          "\n\t\t\t\t\t"
+                        ]
+                      },
+                      "\n\t\t\t\t"
+                    ]
+                  },
+                  "\n                ",
+                  {
+                    "tag": "div",
+                    "props": {
+                      "className": "col-xs-12 col-sm- col-md-6 mix all apps"
+                    },
+                    "children": [
+                      "\n\t\t\t\t\t",
+                      {
+                        "tag": "div",
+                        "props": {
+                          "id": "work-8",
+                          "className": "work"
+                        },
+                        "children": [
+                          "\n\t\t\t\t\t\t",
+                          {
+                            "tag": "img",
+                            "props": {
+                              "src": "/portfolio/cards-jw-ipad-app-optimized.png",
+                              "alt": "prototypes",
+                              "decoding": "async"
+                            },
+                            "children": []
+                          },
+                          "\n\t\t\t\t\t\t",
+                          {
+                            "tag": "div",
+                            "props": {
+                              "className": "work-info"
+                            },
+                            "children": [
+                              "\n\t\t\t\t\t\t\t",
+                              {
+                                "tag": "h6",
+                                "props": {
+                                  "className": "class-blacksubtitles"
+                                },
+                                "children": [
+                                  "iPad Mobile Customer Management App"
                                 ]
                               },
                               "\n\t\t\t\t\t\t"
