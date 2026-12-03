@@ -8574,7 +8574,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Only essential information is displayed for customers: features, terms, prices, and a review of the Terms and Conditions."
+                        "Only essential information is displayed for customers: features, terms, prices, and a review of the Terms and Conditions. The terms were reduced to a single acknowledgment at checkout, so legal requirements did not add steps to the funnel."
                       ]
                     },
                     "\n            \n                ",
@@ -8608,6 +8608,72 @@
                       ]
                     },
                     " \n             \n              \n        ",
+                    {
+                      "tag": "h3",
+                      "props": {
+                        "className": "class-one"
+                      },
+                      "children": [
+                        "Payment: adding and verifying a company card before the first purchase"
+                      ]
+                    },
+                    "\n",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Before Operations can check out, a Billing admin has to add and verify a company card. The flow opens on a guided empty state that explains why the Store is locked and offers one primary action. The card is entered in a side sheet so Billing stays in context, with a live card preview and inline validation as the admin types."
+                      ]
+                    },
+                    "\n",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Ownership is confirmed with a one-time code from the issuing bank, with a $1.00 test charge as a fallback. When the card is verified, AI suggests spend limits for the admin to accept or edit, and Operations is emailed that the Store is ready. The goal was to get from a locked Store to a verified card with limits saved in under three minutes."
+                      ]
+                    },
+                    "\n",
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "project-header toppadding"
+                      },
+                      "children": [
+                        "\n\t",
+                        {
+                          "tag": "video",
+                          "props": {
+                            "className": "img-responsive",
+                            "style": {
+                              "width": "100%",
+                              "height": "auto",
+                              "outline": "none",
+                              "border": "none"
+                            },
+                            "width": 1920,
+                            "height": 1080,
+                            "muted": true,
+                            "loop": true,
+                            "playsInline": true,
+                            "preload": "metadata",
+                            "aria-label": "A Billing admin finds the Store locked, adds a company card, verifies it with a bank code, and sets spend controls"
+                          },
+                          "children": [
+                            {
+                              "tag": "source",
+                              "props": {
+                                "src": "/case-studies/cj-card-activation.mp4",
+                                "type": "video/mp4"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        "\n"
+                      ]
+                    },
+                    "\n",
                     {
                       "tag": "h3",
                       "props": {
