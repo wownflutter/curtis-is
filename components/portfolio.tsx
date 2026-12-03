@@ -694,10 +694,10 @@ const atAGlance:Record<string,AtAGlanceContent> = {
     outcome:'Operators caught anomalies and acted on overages from mobile, without opening the full console. Service providers adopted the dashboard across their accounts.'
   },
   'work-7': {
-    intro:'I drove the design of the Control Center Marketplace, the in-product Store where enterprise customers buy performance services and service providers earn new revenue.',
-    role:'Design lead for discovery, persona-based journeys, site architecture, and the purchase flow, working with Sales, Support, and Marketing.',
-    challenge:'Valuable services were not being sold in the platform, and buying them took paperwork and signatures. Service providers wanted a new revenue stream, and customers had slim margins.',
-    outcome:'Click-through terms replaced signed paperwork for customers and service providers. The MVP launched in select markets and established the in-platform commerce model.'
+    intro:'I drove the design of the Control Center Marketplace purchase flow, where enterprise customers buy performance services in the platform, and of the AI that prevents an overage from becoming a penalty.',
+    role:'Design lead for discovery, persona-based journeys, site architecture, the purchase flow, and AI-assisted overage prevention, working with Sales, Support, and Marketing.',
+    challenge:'Valuable services were not being sold in the platform, and buying them took paperwork and signatures. When a trend toward a spending overage is detected, we recognize it and propose a fix.',
+    outcome:'Click-through terms replaced signed paperwork for customers and service providers. The MVP launched in select markets and established the in-platform commerce model, and the AI overage resolution shipped with it.'
   },
   'work-8': {
     intro:'I took Jasper’s analytics dashboard to tablets, giving NOC, sales, and support teams a larger-screen view of usage and anomalies.',
