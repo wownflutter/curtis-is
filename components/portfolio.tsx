@@ -103,7 +103,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     '/case-studies/or-tour.mp4':'A five-step tour introduces discovery, classification, monitoring, and protection, and can be replayed from any page.',
     '/case-studies/uh-nlp.mp4':'A care professional’s spoken asset request connects to inventory location and tracking through an NLP/MCP context layer.',
     '/case-studies/cj-card-activation.mp4':'With verification pending, a Billing admin adds a company card, verifies it with a code from the bank, and reviews AI-suggested spend limits.',
-    '/case-studies/cj-ai-resolution.mp4':'AI warns that spend is heading past the monthly limit and suggests a temporary raise. The Billing admin accepts it, edits and saves it, or disregards it, and every step is logged.',
+    '/case-studies/cj-ai-resolution.mp4':'AI warns that spend is heading past the monthly limit and suggests a temporary raise. The Billing admin accepts it, edits and saves it, or dismisses it, and every step is logged.',
   };
   const motionDescription=motionDescriptions[source];
   const motionHeadings:Record<string,{label:string;title:string}>={
