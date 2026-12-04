@@ -8611,14 +8611,20 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Resulting feature metrics for the purchase flow:"
+                        {
+                          "tag": "strong",
+                          "props": {},
+                          "children": [
+                            "Resulting feature metrics for the purchase flow:"
+                          ]
+                        }
                       ]
                     },
                     "\n                ",
                     {
                       "tag": "div",
                       "props": {
-                        "className": "trackonomy-results-metrics",
+                        "className": "trackonomy-results-metrics trackonomy-results-metrics-triple",
                         "aria-label": "Resulting feature metrics"
                       },
                       "children": [
@@ -8868,7 +8874,13 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Resulting feature metrics for adoption:"
+                        {
+                          "tag": "strong",
+                          "props": {},
+                          "children": [
+                            "Resulting feature metrics for adoption:"
+                          ]
+                        }
                       ]
                     },
                     "\n                ",
@@ -8943,7 +8955,13 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Resulting feature metrics for efficiency:"
+                        {
+                          "tag": "strong",
+                          "props": {},
+                          "children": [
+                            "Resulting feature metrics for efficiency:"
+                          ]
+                        }
                       ]
                     },
                     "\n                ",
