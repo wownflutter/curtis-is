@@ -8607,6 +8607,96 @@
                         "\n"
                       ]
                     },
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Scenario results for the purchase flow:"
+                      ]
+                    },
+                    "\n                ",
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "trackonomy-results-metrics",
+                        "aria-label": "Scenario results"
+                      },
+                      "children": [
+                        {
+                          "tag": "div",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-number"
+                              },
+                              "children": [
+                                "81% / 95%"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-label"
+                              },
+                              "children": [
+                                "Purchase completion, first-time customers / returning customers"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-number"
+                              },
+                              "children": [
+                                "8:15 / 4:28"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-label"
+                              },
+                              "children": [
+                                "Purchase time in minutes, first-time customers / returning customers"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-number"
+                              },
+                              "children": [
+                                "89.8%"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-label"
+                              },
+                              "children": [
+                                "Estimated reduction in purchase effort, from 44 minutes in the sales-assisted flow to about 4½ minutes in the self-service flow"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "\n                ",
                     " \n             \n              \n        ",
                     {
                       "tag": "h3",
@@ -8773,12 +8863,153 @@
                         "We continue to monitor the adoption, engagement, and success of the Marketplace. Given the fierce competition, our research underscores the crucial role of user experience in promoting these features within our IoT marketplace."
                       ]
                     },
+                    "\n                ",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Scenario results for adoption:"
+                      ]
+                    },
+                    "\n                ",
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "trackonomy-results-metrics",
+                        "aria-label": "Scenario results"
+                      },
+                      "children": [
+                        {
+                          "tag": "div",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-number"
+                              },
+                              "children": [
+                                "40–60%"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-label"
+                              },
+                              "children": [
+                                "Self-service account adoption within 90 days; no final figure selected"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-number"
+                              },
+                              "children": [
+                                "81%"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-label"
+                              },
+                              "children": [
+                                "Self-service order share; the other 19% require negotiation"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "\n                ",
                     "\n                \n                                    ",
                     {
                       "tag": "p",
                       "props": {},
                       "children": [
                         "The Marketplace represents a novel avenue for revenue growth, paralleling our customers' expansion and efficiency opportunities. We stand as their business partner in this endeavor."
+                      ]
+                    },
+                    "\n                ",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Scenario results for efficiency:"
+                      ]
+                    },
+                    "\n                ",
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "trackonomy-results-metrics",
+                        "aria-label": "Scenario results"
+                      },
+                      "children": [
+                        {
+                          "tag": "div",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-number"
+                              },
+                              "children": [
+                                "25 → 5 min"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-label"
+                              },
+                              "children": [
+                                "Staff effort per order, an 80% reduction"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-number"
+                              },
+                              "children": [
+                                "~540 hrs"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-label"
+                              },
+                              "children": [
+                                "Staff time freed per month at 1,620 self-service orders, replacing our earlier 333-hour estimate"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "\n                ",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "The two most useful measures still to come are successful SIM and service activation after purchase, and customer connectivity savings. They establish whether customers actually receive usable connectivity and better value, not just an easier transaction."
                       ]
                     },
                     "\n                                    \n                                    \n                                    \n                                    \n                                    \n                                    \n                                    \n\t\t"
