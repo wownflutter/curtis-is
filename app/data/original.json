@@ -8910,7 +8910,7 @@
                                 "className": "trackonomy-result-label"
                               },
                               "children": [
-                                "Self-service account adoption within 90 days"
+                                "Of orders started in self-service within 90 days, evidence of account adoption"
                               ]
                             }
                           ]
@@ -8934,7 +8934,7 @@
                                 "className": "trackonomy-result-label"
                               },
                               "children": [
-                                "Self-service order share; the other 17% require negotiation"
+                                "Of orders started in self-service completed successfully, rising over 90 days. 17% of customers still chose to negotiate, often global telecoms seeking better pricing"
                               ]
                             }
                           ]
@@ -9006,7 +9006,7 @@
                                 "className": "trackonomy-result-number"
                               },
                               "children": [
-                                "~553 hrs"
+                                "~420 hrs"
                               ]
                             },
                             {
@@ -9015,7 +9015,7 @@
                                 "className": "trackonomy-result-label"
                               },
                               "children": [
-                                "Staff time freed per month at 1,660 self-service orders"
+                                "Staff time freed per month at about 1,890 orders a month"
                               ]
                             }
                           ]
