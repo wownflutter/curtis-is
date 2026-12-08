@@ -711,7 +711,7 @@ const atAGlance:Record<string,AtAGlanceContent> = {
     intro:'I designed the multi-tenant platform that gave logistics and healthcare operators real-time intelligence from raw sensor data.',
     role:'As Trackonomy’s first product designer, I led field research with Delta and Koch teams, designed the asset map and mobile Find My Asset experience, and led the shared design system.',
     challenge:'Logistics and healthcare teams had no single view of asset location and condition. They needed to use Bluetooth and RFID signals to see which assets required attention and find the right item on site.',
-    outcome:'A shared platform helped logistics teams spot at-risk assets in transit and hospital staff find tagged medical equipment. Operators could also ask for an asset’s location or status by voice.'
+    outcome:'A shared platform let logistics teams track assets in transit, including sensitive or at-risk items, and hospital staff find tagged medical equipment on site. Operators could query asset location and condition in natural language.'
   },
   'work-2': {
     intro:'I led NorthStar’s experience strategy to help security teams move from fragmented risk signals to coordinated investigation and response.',
