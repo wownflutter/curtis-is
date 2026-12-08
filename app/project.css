@@ -708,8 +708,16 @@
 #project .motion-video-controls .motion-playback-track{height:3px;background:#d8dfde;}
 #project .motion-video-controls .motion-playback-track>span{background:#566e70;}
 #project .motion-video-controls .motion-playback-meta{justify-content:flex-start;gap:14px;margin:12px 0 0;}
+#project .motion-video-controls-interactive .motion-playback-meta{flex-wrap:wrap;margin-top:4px;}
+#project .motion-playback-seek{
+  appearance:none;display:block;width:100%;height:24px;margin:0;cursor:pointer;
+  background:linear-gradient(to right,#566e70 var(--seek-progress),#d8dfde var(--seek-progress)) center/100% 3px no-repeat;
+}
+#project .motion-playback-seek:disabled{cursor:default;}
+#project .motion-playback-seek::-webkit-slider-thumb{appearance:none;width:14px;height:14px;border:0;border-radius:50%;background:#246f73;}
+#project .motion-playback-seek::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:50%;background:#246f73;}
 #project .motion-video-controls button{border:1px solid #879795;border-radius:4px;padding:7px 14px;background:transparent;color:#246f73;font:inherit;cursor:pointer;}
-#project .motion-video-controls button:focus-visible{outline:2px solid #287c7a;outline-offset:3px;}
+#project .motion-video-controls :is(button,.motion-playback-seek):focus-visible{outline:2px solid #287c7a;outline-offset:3px;}
 
 #project .motion-video-controls{padding-bottom:30px;}
 #project .motion-prototype-dark .motion-video-controls{color:#c4c4c4;}

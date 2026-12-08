@@ -1,5 +1,5 @@
 'use client';
-/* oxlint-disable jsx-a11y/no-static-element-interactions, jsx-a11y/click-events-have-key-events, jsx-a11y/no-noninteractive-element-interactions, jsx-a11y/media-has-caption, next/no-img-element -- delegated events preserve the original nested markup; the embedded animation videos contain no audio track. */
+/* oxlint-disable jsx-a11y/no-static-element-interactions, jsx-a11y/click-events-have-key-events, jsx-a11y/no-noninteractive-element-interactions, jsx-a11y/media-has-caption, next/no-img-element -- delegated events preserve the original nested markup. */
 
 import { createElement, Fragment, useEffect, useLayoutEffect, useRef, useState, type ReactNode, type MouseEvent, type CSSProperties } from 'react';
 import { flushSync } from 'react-dom';
@@ -71,11 +71,13 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const glanceRef=useRef<HTMLSpanElement>(null);
   const sequenceRef=useRef<HTMLSpanElement>(null);
   const source=videoSource(nodeChildren);
+  const hasSoundControl=source==='/case-studies/tr-st.mp4';
   const isExplorer=source==='/case-studies/explorer-animation.mp4';
   const isRemediation=source==='/case-studies/cont-ai-review.mp4';
   const isMl=source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4';
   const showPlayback=(isRemediation || source.startsWith('/case-studies/tr-') || source==='/case-studies/uh-nlp.mp4' || source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4') && source.endsWith('.mp4');
   const pausedByViewer=useRef(false);
+  const [soundOn,setSoundOn]=useState(true);
   const [playback,setPlayback]=useState({playing:false,waiting:false,ended:false,time:0,duration:0});
   useEffect(()=>{
     const player=ref.current;
@@ -132,6 +134,8 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   useEffect(()=>{
     const video=ref.current;
     if(!video)return;
+    const scrollPlaybackVolume=.2;
+    if(hasSoundControl)video.volume=scrollPlaybackVolume;
     const glance=glanceRef.current;
     const sequence=sequenceRef.current;
     let syncFrame=0;
@@ -148,15 +152,17 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
         preloader.disconnect();
       }
     },{rootMargin:(isRemediation || isTrackonomy || isDesignSystem)?'1800px 0px':'1000px 0px',threshold:0});
+    const visibleRatio=hasSoundControl || isMl ? .5 : isRemediation ? .35 : 0;
     const player=new IntersectionObserver(entries=>{
-      const visible=entries.some(entry=>entry.isIntersecting && ((!isRemediation && !isMl) || entry.intersectionRatio>=(isMl?.5:.35)));
+      const visible=entries.some(entry=>entry.isIntersecting && entry.intersectionRatio>=visibleRatio);
       if(visible && !pausedByViewer.current && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        if(hasSoundControl && !video.muted && video.volume>scrollPlaybackVolume)return;
         warm();
         void video.play().catch(()=>{});
       } else {
         video.pause();
       }
-    },{threshold:isRemediation?[0,.35]:isMl?[0,.5]:0.05});
+    },{threshold:visibleRatio?[0,visibleRatio]:0.05});
     preloader.observe(video);
     player.observe(video);
     const syncPlayback=()=>{
@@ -194,15 +200,29 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
       cancelAnimationFrame(syncFrame);
       video.pause();
     };
-  },[source,isRemediation,isTrackonomy,isDesignSystem,sequenceChapters]);
+  },[source,hasSoundControl,isRemediation,isMl,isTrackonomy,isDesignSystem,sequenceChapters]);
 
-  const video=<video {...attributes} ref={ref} autoPlay={false} preload="metadata" poster={poster}>
+  const video=<video {...attributes} ref={ref} autoPlay={false} preload="metadata" poster={poster}
+    muted={hasSoundControl ? !soundOn : attributes.muted===true}>
     {renderChildren(renderedChildren,keyName)}
   </video>;
-  const playbackControls=showPlayback?<div className="motion-playback motion-video-controls" aria-label="Video playback controls">
-    <div className="motion-playback-track" role="progressbar" aria-label="Video progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(playback.duration?playback.time/playback.duration*100:0)}>
-      <span style={{width:`${playback.duration?playback.time/playback.duration*100:0}%`}} />
-    </div>
+  const progress=playback.duration ? playback.time/playback.duration*100 : 0;
+  const playbackControls=showPlayback?<div className={`motion-playback motion-video-controls${hasSoundControl?' motion-video-controls-interactive':''}`} aria-label="Video playback controls">
+    {hasSoundControl?
+      <input className="motion-playback-seek" type="range" aria-label="Seek video"
+        aria-valuetext={`${formatTime(playback.time)} of ${formatTime(playback.duration)}`}
+        min={0} max={playback.duration} step={1} value={Math.floor(playback.time)} disabled={!playback.duration}
+        style={{'--seek-progress':`${progress}%`} as CSSProperties}
+        onChange={event=>{
+          const player=ref.current;
+          if(!player)return;
+          const time=event.currentTarget.valueAsNumber;
+          player.currentTime=time;
+          setPlayback(previous=>({...previous,time}));
+        }} />:
+      <div className="motion-playback-track" role="progressbar" aria-label="Video progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress)}>
+        <span style={{width:`${progress}%`}} />
+      </div>}
     <div className="motion-playback-meta">
       <button type="button" onClick={()=>{
         const player=ref.current;
@@ -210,6 +230,9 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
         if(player.paused){pausedByViewer.current=false;if(player.ended)player.currentTime=0;void player.play().catch(()=>{});}
         else{pausedByViewer.current=true;player.pause();}
       }}>{playback.playing?'Pause':playback.ended?'Replay':'Play'}</button>
+      {hasSoundControl&&<button type="button" aria-pressed={soundOn} onClick={()=>setSoundOn(on=>!on)}>
+        Sound <span aria-hidden="true">{soundOn?'on':'off'}</span>
+      </button>}
       <span className="motion-playback-time">{formatTime(playback.time)} / {formatTime(playback.duration)}</span>
       {playback.waiting&&<span role="status">Buffering</span>}
     </div>
