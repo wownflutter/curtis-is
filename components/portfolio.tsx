@@ -245,14 +245,14 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
         if(player.paused){pausedByViewer.current=false;if(player.ended)player.currentTime=0;void player.play().catch(()=>{});}
         else{pausedByViewer.current=true;player.pause();}
       }}>{playback.playing?'Pause':playback.ended?'Replay':'Play'}</button>
-      {hasSoundControl&&<button type="button" aria-pressed={soundOn} onClick={()=>{
+      {hasSoundControl&&<button type="button" onClick={()=>{
         const player=ref.current;
         if(!player)return;
         autoplayAttempt.current++;
         player.muted=!player.muted;
         setSoundOn(!player.muted);
       }}>
-        Sound <span aria-hidden="true">{soundOn?'on':'off'}</span>
+        {soundOn?'Turn sound off':'Turn sound on'}
       </button>}
       <span className="motion-playback-time">{formatTime(playback.time)} / {formatTime(playback.duration)}</span>
       {playback.waiting&&<span role="status">Buffering</span>}
