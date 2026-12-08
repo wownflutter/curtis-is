@@ -77,6 +77,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const isMl=source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4';
   const showPlayback=(isRemediation || source.startsWith('/case-studies/tr-') || source==='/case-studies/uh-nlp.mp4' || source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4') && source.endsWith('.mp4');
   const pausedByViewer=useRef(false);
+  const autoplayAttempt=useRef(0);
   const [soundOn,setSoundOn]=useState(true);
   const [playback,setPlayback]=useState({playing:false,waiting:false,ended:false,time:0,duration:0});
   useEffect(()=>{
@@ -153,15 +154,27 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
       }
     },{rootMargin:(isRemediation || isTrackonomy || isDesignSystem)?'1800px 0px':'1000px 0px',threshold:0});
     const visibleRatio=hasSoundControl || isMl ? .5 : isRemediation ? .35 : 0;
+    const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+    const muteForAutoplay=()=>{
+      video.muted=true;
+      setSoundOn(false);
+    };
     const player=new IntersectionObserver(entries=>{
       const visible=entries.some(entry=>entry.isIntersecting && entry.intersectionRatio>=visibleRatio);
-      if(visible && !pausedByViewer.current && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        if(hasSoundControl && !video.muted && video.volume>scrollPlaybackVolume)return;
-        warm();
-        void video.play().catch(()=>{});
-      } else {
+      const attempt=++autoplayAttempt.current;
+      if(!visible || pausedByViewer.current || reducedMotion.matches) {
         video.pause();
+        return;
       }
+      warm();
+      if(hasSoundControl && !video.muted && video.volume>scrollPlaybackVolume)muteForAutoplay();
+      void video.play().catch(error=>{
+        if(hasSoundControl && error?.name==='NotAllowedError' && attempt===autoplayAttempt.current &&
+          !video.muted && video.paused && !reducedMotion.matches) {
+          muteForAutoplay();
+          return video.play().catch(()=>{});
+        }
+      });
     },{threshold:visibleRatio?[0,visibleRatio]:0.05});
     preloader.observe(video);
     player.observe(video);
@@ -192,6 +205,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     video.addEventListener('pause',syncPlayback);
     syncPlayback();
     return ()=>{
+      autoplayAttempt.current++;
       preloader.disconnect();
       player.disconnect();
       video.removeEventListener('play',startPlaybackSync);
@@ -227,10 +241,17 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
       <button type="button" onClick={()=>{
         const player=ref.current;
         if(!player)return;
+        autoplayAttempt.current++;
         if(player.paused){pausedByViewer.current=false;if(player.ended)player.currentTime=0;void player.play().catch(()=>{});}
         else{pausedByViewer.current=true;player.pause();}
       }}>{playback.playing?'Pause':playback.ended?'Replay':'Play'}</button>
-      {hasSoundControl&&<button type="button" aria-pressed={soundOn} onClick={()=>setSoundOn(on=>!on)}>
+      {hasSoundControl&&<button type="button" aria-pressed={soundOn} onClick={()=>{
+        const player=ref.current;
+        if(!player)return;
+        autoplayAttempt.current++;
+        player.muted=!player.muted;
+        setSoundOn(!player.muted);
+      }}>
         Sound <span aria-hidden="true">{soundOn?'on':'off'}</span>
       </button>}
       <span className="motion-playback-time">{formatTime(playback.time)} / {formatTime(playback.duration)}</span>
