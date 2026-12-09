@@ -380,7 +380,7 @@ const projectCaptions: Record<string, {domain:string;name:string;description:str
   "work-1": {
     "domain": "IoT & Asset Intelligence",
     "name": "Trackonomy",
-    "description": "Sensor insights and agent-driven operations for logistics, fleet management, healthcare, and industry."
+    "description": "An asset telemetry platform for logistics and healthcare, with automated alerts and natural-language queries."
   },
   "work-2": {
     "domain": "Cybersecurity & AI",
