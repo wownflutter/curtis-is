@@ -137,7 +137,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     : isExplorer?'10'
     : source==='/case-studies/or-ds.mp4'?'8'
     : isFindMyAsset?'6'
-    : isInsightsDemo?'8':'4';
+    : isInsightsDemo?'9':'4';
   const renderedChildren=(isRemediation || isExplorer || isTrackonomy || isDesignSystem || isMl) ? nodeChildren.map(child=>
     typeof child!=='string' && child.tag==='source'
       ? {...child,props:{...child.props,src:`${source}?v=${sourceVersion}`}}
