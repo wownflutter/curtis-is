@@ -2803,7 +2803,15 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Everything so far lived on the web platform. Find My Asset, the mobile companion app, brought location intelligence to the people searching on site. Bluetooth first guided users toward the general area of a tagged asset, then shifted into a high-precision mode when they were within 200 feet."
+                        "Everything so far lived on the web platform."
+                      ]
+                    },
+                    "\n                ",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Find My Asset, the mobile companion app, brought location intelligence to the people searching on site. Bluetooth first guided users toward the general area of a tagged asset, then shifted into a high-precision mode when they were within 200 feet."
                       ]
                     },
                     "\n                \n            ",
