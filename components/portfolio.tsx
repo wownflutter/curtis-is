@@ -708,7 +708,7 @@ type AtAGlanceContent={intro:string;role:string;challenge:string;outcome:string}
 
 const atAGlance:Record<string,AtAGlanceContent> = {
   'work-1': {
-    intro:'I designed the multi-tenant platform that gave logistics and healthcare operators real-time intelligence from raw sensor data.',
+    intro:'I designed the platform logistics and healthcare teams used to track assets in real time, locate tagged equipment on site, and respond to alerts.',
     role:'As Trackonomy’s first product designer, I led field research with Delta and Koch teams, designed the asset map and mobile Find My Asset experience, and led the shared design system.',
     challenge:'Logistics and healthcare teams had no single view of asset location and condition. They needed to use Bluetooth and RFID signals to see which assets required attention and find the right item on site.',
     outcome:'A shared platform let logistics teams track assets in transit, including sensitive or at-risk items, and hospital staff find tagged medical equipment on site. Operators could query asset location and condition in natural language.'
