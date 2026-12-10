@@ -1873,7 +1873,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Bluetooth, Wi-Fi, and RFID connectivity supports deployment across personal, consumer, and industrial settings, turning location and condition data into real-time insight."
+                        "Bluetooth, Wi-Fi, and RFID connectivity supports deployment across industrial, logistics, and healthcare applications, turning location and condition data into real-time insight."
                       ]
                     },
                     "\n",
@@ -2584,7 +2584,7 @@
                           "tag": "p",
                           "props": {},
                           "children": [
-                            "Trackonomy designed its sensor tags as adhesive strips that came in pairs. Tearing a pair apart activated both sensors. Operators could filter the asset list by tape type (Gold, Platinum, or Diamond) while keeping it in view."
+                            "The Diamond Smart Tape chip in that search comes from how the product treated its hardware. Trackonomy designed its sensor tags as adhesive strips that came in pairs. Tearing a pair apart activated both sensors. Operators could filter the asset list by tape type (Gold, Platinum, or Diamond) while keeping it in view."
                           ]
                         },
                         {
@@ -2781,153 +2781,6 @@
                     },
                     "\n                \n",
                     "              \n                \n            ",
-                    {
-                      "tag": "h3",
-                      "props": {
-                        "className": "class-one"
-                      },
-                      "children": [
-                        "Evidence of immediate value"
-                      ]
-                    },
-                    {
-                      "tag": "div",
-                      "props": {
-                        "className": "trackonomy-results-metrics",
-                        "aria-label": "Measured results"
-                      },
-                      "children": [
-                        {
-                          "tag": "div",
-                          "props": {},
-                          "children": [
-                            {
-                              "tag": "span",
-                              "props": {
-                                "className": "trackonomy-result-number"
-                              },
-                              "children": [
-                                "63%"
-                              ]
-                            },
-                            {
-                              "tag": "span",
-                              "props": {
-                                "className": "trackonomy-result-label"
-                              },
-                              "children": [
-                                "Increase in engagement with the pre-populated notification workflow, compared with the previous experience, 30 days after launch"
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "tag": "div",
-                          "props": {},
-                          "children": [
-                            {
-                              "tag": "span",
-                              "props": {
-                                "className": "trackonomy-result-number"
-                              },
-                              "children": [
-                                "24%"
-                              ]
-                            },
-                            {
-                              "tag": "span",
-                              "props": {
-                                "className": "trackonomy-result-label"
-                              },
-                              "children": [
-                                "Of cargo-handling requests made using voice commands within 30 days"
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "tag": "div",
-                          "props": {},
-                          "children": [
-                            {
-                              "tag": "span",
-                              "props": {
-                                "className": "trackonomy-result-number"
-                              },
-                              "children": [
-                                "< 1 hr"
-                              ]
-                            },
-                            {
-                              "tag": "span",
-                              "props": {
-                                "className": "trackonomy-result-label"
-                              },
-                              "children": [
-                                "Time to first value, down from about two days"
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "tag": "div",
-                          "props": {},
-                          "children": [
-                            {
-                              "tag": "span",
-                              "props": {
-                                "className": "trackonomy-result-number"
-                              },
-                              "children": [
-                                "39%"
-                              ]
-                            },
-                            {
-                              "tag": "span",
-                              "props": {
-                                "className": "trackonomy-result-label"
-                              },
-                              "children": [
-                                "Average reduction in time to resolve support tickets, year over year"
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    "\n",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "After the redesign, new users received their first alert in under an hour, measured from login through platform instrumentation. Before, setup took about two days, which is my own estimate from memory."
-                      ]
-                    },
-                    "\n            ",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "Contextual search powered by MCP and LLMs helped support teams find answers faster, contributing to a 39 percent average drop in ticket resolution time, year over year."
-                      ]
-                    },
-                    "\n      \n            ",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "Thirty days after launch, engagement with the pre-populated notification workflow increased by 63 percent compared with the previous experience."
-                      ]
-                    },
-                    "\n                \n            ",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "We combined Google Analytics with contextual interviews to understand adoption, completion, and the quality of the resulting workflows."
-                      ]
-                    },
-                    "\n            ",
                     "               \n                \n            ",
                     {
                       "tag": "h3",
@@ -3142,6 +2995,153 @@
                         "className": "class-one"
                       },
                       "children": [
+                        "Evidence of immediate value"
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "props": {
+                        "className": "trackonomy-results-metrics",
+                        "aria-label": "Measured results"
+                      },
+                      "children": [
+                        {
+                          "tag": "div",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-number"
+                              },
+                              "children": [
+                                "63%"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-label"
+                              },
+                              "children": [
+                                "Increase in engagement with the pre-populated notification workflow, compared with the previous experience, 30 days after launch"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-number"
+                              },
+                              "children": [
+                                "24%"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-label"
+                              },
+                              "children": [
+                                "Of cargo-handling requests made using voice commands within 30 days"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-number"
+                              },
+                              "children": [
+                                "< 1 hr"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-label"
+                              },
+                              "children": [
+                                "Time to first value, down from about two days"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "props": {},
+                          "children": [
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-number"
+                              },
+                              "children": [
+                                "39%"
+                              ]
+                            },
+                            {
+                              "tag": "span",
+                              "props": {
+                                "className": "trackonomy-result-label"
+                              },
+                              "children": [
+                                "Average reduction in time to resolve support tickets, year over year"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "\n",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "After the redesign, new users received their first alert in under an hour, measured from login through platform instrumentation. Before, setup took about two days, which is my own estimate from memory."
+                      ]
+                    },
+                    "\n            ",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Contextual search powered by MCP and LLMs helped support teams find answers faster, contributing to a 39 percent average drop in ticket resolution time, year over year."
+                      ]
+                    },
+                    "\n      \n            ",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Thirty days after launch, engagement with the pre-populated notification workflow increased by 63 percent compared with the previous experience."
+                      ]
+                    },
+                    "\n                \n            ",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "We combined Google Analytics with contextual interviews to understand adoption, completion, and the quality of the resulting workflows."
+                      ]
+                    },
+                    "\n            ",
+                    {
+                      "tag": "h3",
+                      "props": {
+                        "className": "class-one"
+                      },
+                      "children": [
                         "Building a product design practice inside an engineering-led startup"
                       ]
                     },
@@ -3150,7 +3150,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Design iterations and customer conversations happened several times each week. Our startup cadence let us test and revise live software faster than many customer organizations could move internally."
+                        "Behind those results was a design practice that had to be built inside an engineering-led startup. Design iterations and customer conversations happened several times each week. Our startup cadence let us test and revise live software faster than many customer organizations could move internally."
                       ]
                     },
                     "\n                \n                ",
