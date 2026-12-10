@@ -2642,7 +2642,7 @@
                               "tag": "img",
                               "props": {
                                 "className": "fullimage",
-                                "src": "/case-studies/tr-sensor-details@2x.png",
+                                "src": "/case-studies/tr-sensor-details@2x.webp",
                                 "alt": "Asset details with telemetry trends and connected sensors",
                                 "decoding": "async"
                               },
