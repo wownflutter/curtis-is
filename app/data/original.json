@@ -3124,7 +3124,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "The redesigned experience, supported by an upgraded backend, got new users to their first alert in under an hour, measured from login through platform instrumentation. We combined our application analytics with contextual interviews to understand adoption, completion, and the quality of the resulting workflows."
+                        "The redesigned experience, supported by an upgraded backend, got new users to their first alert in under an hour, measured from login by the backend's platform instrumentation. We combined our application analytics with contextual interviews to understand adoption, completion, and the quality of the resulting workflows."
                       ]
                     },
                     "\n            ",
