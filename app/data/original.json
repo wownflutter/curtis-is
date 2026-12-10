@@ -3116,7 +3116,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "After the redesign, new users received their first alert in under an hour, measured from login through platform instrumentation. Before, setup took about two days."
+                        "After the redesign, new users received their first alert in under an hour, measured from login through platform instrumentation. We combined our application analytics with contextual interviews to understand adoption, completion, and the quality of the resulting workflows."
                       ]
                     },
                     "\n            ",
@@ -3125,22 +3125,6 @@
                       "props": {},
                       "children": [
                         "Contextual search powered by MCP and LLMs helped support teams find answers faster, contributing to a 39 percent average drop in ticket resolution time, year over year."
-                      ]
-                    },
-                    "\n      \n            ",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "Thirty days after launch, engagement with the pre-populated notification workflow increased by 63 percent compared with the previous experience."
-                      ]
-                    },
-                    "\n                \n            ",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "We combined our application analytics with contextual interviews to understand adoption, completion, and the quality of the resulting workflows."
                       ]
                     },
                     "\n            ",
