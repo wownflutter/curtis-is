@@ -722,7 +722,7 @@ const atAGlance:Record<string,AtAGlanceContent> = {
   'work-1': {
     intro:'I designed the platform logistics and healthcare teams used to track assets in real time, locate them on site, and respond to alerts.',
     role:'As Trackonomy’s first product designer, I led field research with Delta and Koch teams, designed the asset map and mobile Find My Asset experience, and led the shared design system.',
-    challenge:'Logistics and healthcare teams had no single view of where their assets were or what condition they were in. They needed Bluetooth and RFID signals to show what required attention and to find the right one on site.',
+    challenge:'Logistics and healthcare teams had no single view of where their assets were or what condition they were in. They needed Bluetooth and RFID signals that returned vital condition status, flagged what required attention, and pinpointed the right one on site.',
     outcome:'A shared platform let logistics teams track assets, including those sensitive or at-risk, and hospital staff find tagged medical equipment on site. Operators could ask about location and condition in natural language.'
   },
   'work-2': {
