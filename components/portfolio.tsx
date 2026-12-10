@@ -72,6 +72,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const sequenceRef=useRef<HTMLSpanElement>(null);
   const source=videoSource(nodeChildren);
   const hasSoundControl=source==='/case-studies/tr-st.mp4';
+  const hasSeekControl=hasSoundControl || source==='/case-studies/tr-fma-animation.mp4';
   const isExplorer=source==='/case-studies/explorer-animation.mp4';
   const isRemediation=source==='/case-studies/cont-ai-review.mp4';
   const isMl=source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4';
@@ -221,8 +222,8 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     {renderChildren(renderedChildren,keyName)}
   </video>;
   const progress=playback.duration ? playback.time/playback.duration*100 : 0;
-  const playbackControls=showPlayback?<div className={`motion-playback motion-video-controls${hasSoundControl?' motion-video-controls-interactive':''}`} aria-label="Video playback controls">
-    {hasSoundControl?
+  const playbackControls=showPlayback?<div className={`motion-playback motion-video-controls${hasSeekControl?' motion-video-controls-interactive':''}`} aria-label="Video playback controls">
+    {hasSeekControl?
       <input className="motion-playback-seek" type="range" aria-label="Seek video"
         aria-valuetext={`${formatTime(playback.time)} of ${formatTime(playback.duration)}`}
         min={0} max={playback.duration} step={1} value={Math.floor(playback.time)} disabled={!playback.duration}
