@@ -3042,7 +3042,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We continued measuring usage and improving the healthcare taxonomy, then extended the same interaction model to industrial customers. The interface remained explicit about what the system understood and what action it would take. The trade-off: a little more on screen during a hands-busy task, in exchange for knowing what the system understood before it acted."
+                        "We continued measuring usage and improving the healthcare taxonomy, then extended the same interaction model to industrial customers. The interface stayed explicit about what the system understood and what action it would take. That cost a little extra space on screen during a hands-busy task, and in return people knew what the system had understood before it acted."
                       ]
                     },
                     "\n\n ",
@@ -3068,7 +3068,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Logistics customers ultimately showed the strongest adoption, especially among cargo handlers who used voice input to move through requests more quickly. This reinforced the larger product principle: a capability developed in one environment could create value in another when it was built on the same asset and workflow model."
+                        "Logistics customers ultimately showed the strongest adoption, especially cargo handlers, who used voice input to move through requests more quickly. This reinforced a larger product principle. A capability developed in one environment could create value in another when it was built on the same asset and workflow model."
                       ]
                     },
                     "\n                \n",
