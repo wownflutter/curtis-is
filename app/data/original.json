@@ -2511,7 +2511,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "The web platform adapted dashboards, asset lists, and details to each role and tenant. The interface emphasized exceptions and decisions instead of presenting an undifferentiated stream of device data."
+                        "The web platform adapted dashboards, asset lists, and details to each role and tenant. Counts, map positions, and alerts reflected live sensor data, and alerts reached web and mobile at the same time. The interface emphasized exceptions and decisions instead of presenting an undifferentiated stream of device data."
                       ]
                     },
                     "\n                \n            \n\n    ",
@@ -2900,7 +2900,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Reduced time to first value, from login to the first alert received, to under an hour, measured through platform instrumentation. Before the redesign, reaching the same point took about two days, by my recollection of how long setup used to take."
+                        "After the redesign, new users received their first alert in under an hour, measured from login through platform instrumentation. Before, setup took about two days, which is my own estimate from memory."
                       ]
                     },
                     "\n            ",
@@ -3057,15 +3057,7 @@
                           "tag": "li",
                           "props": {},
                           "children": [
-                            "Within 30 days, voice commands accounted for 24 percent of total requests made by cargo-handling personnel."
-                          ]
-                        },
-                        "\n",
-                        {
-                          "tag": "li",
-                          "props": {},
-                          "children": [
-                            "Usage was measured separately from settings, profile administration, and asset-detail requests."
+                            "Voice usage was measured separately from settings, profile administration, and asset-detail requests."
                           ]
                         },
                         "\n"
