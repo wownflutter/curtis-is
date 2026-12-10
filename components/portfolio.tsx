@@ -74,7 +74,8 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const hasSoundControl=source==='/case-studies/tr-st.mp4';
   const isFindMyAsset=source==='/case-studies/tr-fma-animation.mp4';
   const isVoiceDemo=source==='/case-studies/uh-nlp.mp4';
-  const hasSeekControl=hasSoundControl || isFindMyAsset || isVoiceDemo;
+  const isInsightsDemo=source==='/case-studies/tr-insights-animation.mp4';
+  const hasSeekControl=hasSoundControl || isFindMyAsset || isVoiceDemo || isInsightsDemo;
   const isExplorer=source==='/case-studies/explorer-animation.mp4';
   const isRemediation=source==='/case-studies/cont-ai-review.mp4';
   const isMl=source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4';
@@ -136,7 +137,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     : isExplorer?'10'
     : source==='/case-studies/or-ds.mp4'?'8'
     : isFindMyAsset?'6'
-    : source==='/case-studies/tr-insights-animation.mp4'?'5':'4';
+    : isInsightsDemo?'7':'4';
   const renderedChildren=(isRemediation || isExplorer || isTrackonomy || isDesignSystem || isMl) ? nodeChildren.map(child=>
     typeof child!=='string' && child.tag==='source'
       ? {...child,props:{...child.props,src:`${source}?v=${sourceVersion}`}}
@@ -227,7 +228,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     };
   },[source,hasSoundControl,isRemediation,isMl,isTrackonomy,isDesignSystem,sequenceChapters]);
 
-  const video=<video {...attributes} ref={ref} autoPlay={false} preload="metadata" poster={poster}
+  const video=<video {...attributes} data-framed={isInsightsDemo?'true':undefined} ref={ref} autoPlay={false} preload="metadata" poster={poster}
     muted={hasSoundControl ? !soundOn : attributes.muted===true}>
     {renderChildren(renderedChildren,keyName)}
   </video>;
