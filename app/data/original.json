@@ -2117,7 +2117,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "I introduced lean interviews, recorded by Gong, with operations leaders and frontline roles, including cargo handlers, warehouse managers, nurses, and procurement teams. Across industries, the focus was the asset itself. People needed to know its status, how it was managed, and whether its condition was changing, such as light and dark, temperature, or location trends. What differed by role was how each person used our synthesized asset telemetry to reach a solution, whether a cargo handler locating a shipment or a nurse finding equipment. That circle, from asset signal to role-specific action, was the value in every category. In healthcare, the same research showed how asset information fit into time-sensitive floor operations."
+                        "I introduced lean interviews, recorded by Gong, with operations leaders and frontline roles, including cargo handlers, warehouse managers, nurses, and procurement teams. Across industries, the focus was the asset itself. People needed to know its status, how it was managed, how its condition was trending, such as light and dark, temperature, or location, and when an anomaly needed attention. What differed by role was how each person used our synthesized asset telemetry to reach a solution, whether a cargo handler locating a shipment or a nurse finding equipment. That circle, from asset signal to role-specific action, was the value in every category. In healthcare, the same research showed how asset information fit into time-sensitive floor operations."
                       ]
                     },
                     "\n \n\n",
