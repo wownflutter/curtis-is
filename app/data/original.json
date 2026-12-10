@@ -2434,7 +2434,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Design and engineering reviewed components together from Figma through Storybook and functioning software. Live implementation reviews helped us improve labels, accessibility, module boundaries, and reuse before patterns spread across the platform."
+                        "Design and engineering reviewed components together from Figma through Storybook (code) and functioning software. Live implementation reviews helped us improve labels, accessibility, module boundaries, and reuse before patterns spread across the platform."
                       ]
                     },
                     "   \n                \n                ",
