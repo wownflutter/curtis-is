@@ -2181,7 +2181,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We mapped the journeys of each primary role and tested their friction points. Disconnected software, unreliable APIs, communication gaps, and siloed visibility appeared across both logistics and healthcare. Those patterns became requirements for a common multi-tenant product."
+                        "We mapped the journeys of each primary role and tested their friction points. Disconnected software, unreliable APIs, communication gaps, and siloed visibility appeared across both logistics and healthcare. Those patterns became solution requirements for a common multi-tenant product."
                       ]
                     },
                     "\n\n                \n\n                \n                ",
@@ -2434,7 +2434,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Design and engineering reviewed components together from Figma through Storybook and functioning software. Live implementation reviews helped us improve labels, accessibility, module boundaries, and reuse before patterns spread across the platform."
+                        "Design and engineering reviewed components together from Figma through Storybook (code) and functioning software. Live implementation reviews helped us improve labels, accessibility, module boundaries, and reuse before patterns spread across the platform."
                       ]
                     },
                     "   \n                \n                ",
@@ -2519,7 +2519,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "The web platform adapted dashboards, asset lists, and details to each role and tenant. Counts, map positions, and alerts reflected live sensor data, and alerts reached web and mobile at the same time. The interface emphasized exceptions and decisions instead of presenting an undifferentiated stream of device data."
+                        "The web platform presented each role with a custom dashboard, asset list and detail view. Counts, map positions, and alerts reflected live sensor data, and alerts reached web and mobile at the same time. The interface emphasized exceptions and decisions instead of presenting an undifferentiated stream of device data."
                       ]
                     },
                     "\n                \n            \n\n    ",
