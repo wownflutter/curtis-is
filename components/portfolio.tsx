@@ -104,7 +104,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     '/case-studies/cont-ai-review.mp4':'Review the evidence, refine the suggested code, and approve a pull request for code review.',
     '/case-studies/tr-activity-stream.mp4':'AI detects an anomaly, opens a support ticket, and drafts a message for the triage and support team.',
     '/case-studies/tr-fma-animation.mp4':'Location guidance narrows to a precise search, supported by sound and haptic feedback.',
-    '/case-studies/tr-insights-animation.mp4':'A search scopes the shipment map to a hub, and a tooltip summarizes that hub’s shipments by risk level.',
+    '/case-studies/tr-insights-animation.mp4':'A search scopes the shipment map to a hub, and a tooltip summarizes that hub’s shipments by risk level. Escalation counts are illustrative.',
     '/case-studies/or-ml-recommendation.mp4':'The ML recommendation opens with the factors behind the ranking. The analyst accepts it, the case is assigned, and the next finding opens.',
     '/case-studies/or-tour.mp4':'A five-step tour introduces discovery, classification, monitoring, and protection, and can be replayed from any page.',
     '/case-studies/uh-nlp.mp4':<>
@@ -135,7 +135,8 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const sourceVersion=isRemediation?'sql-reviewed-1'
     : isExplorer?'10'
     : source==='/case-studies/or-ds.mp4'?'8'
-    : isFindMyAsset?'6':'4';
+    : isFindMyAsset?'6'
+    : source==='/case-studies/tr-insights-animation.mp4'?'5':'4';
   const renderedChildren=(isRemediation || isExplorer || isTrackonomy || isDesignSystem || isMl) ? nodeChildren.map(child=>
     typeof child!=='string' && child.tag==='source'
       ? {...child,props:{...child.props,src:`${source}?v=${sourceVersion}`}}
