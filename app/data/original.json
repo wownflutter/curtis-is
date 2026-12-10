@@ -2519,7 +2519,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "The web platform adapted dashboards, asset lists, and details to each role and tenant. Counts, map positions, and alerts reflected live sensor data, and alerts reached web and mobile at the same time. The interface emphasized exceptions and decisions instead of presenting an undifferentiated stream of device data."
+                        "The web platform presented each role with a custom dashboard, asset list and detail view. Counts, map positions, and alerts reflected live sensor data, and alerts reached web and mobile at the same time. The interface emphasized exceptions and decisions instead of presenting an undifferentiated stream of device data."
                       ]
                     },
                     "\n                \n            \n\n    ",
