@@ -721,7 +721,7 @@ type AtAGlanceContent={intro:string;role:string;challenge:string;outcome:string}
 const atAGlance:Record<string,AtAGlanceContent> = {
   'work-1': {
     intro:'I designed the platform logistics and healthcare teams used to track assets in real time, locate them on site, and respond to alerts.',
-    role:'As Trackonomy’s first product designer, I led field research with Delta, Koch, and UHealth teams and designed the asset map, AI-assisted triage, natural-language search, and the mobile Find My Asset experience. I also led the shared design system and later scaled the design team.',
+    role:'As Trackonomy’s first product designer, I led field research with teams at Delta, Koch, UHealth, and other customers and designed the asset map, AI-assisted triage, natural-language search, and the mobile Find My Asset experience. I also led the shared design system and later scaled the design team.',
     challenge:'Logistics and healthcare teams had no single view of where their assets were or in what condition, because their software was disconnected and siloed. They needed Bluetooth and RFID signals to report condition, flag what needed attention, and pinpoint the right asset on site.',
     outcome:'A shared platform let logistics teams track assets, including those sensitive or at-risk, and hospital staff find tagged medical equipment on site. AI flagged emerging trends before they became alerts, operators could ask about location and condition in natural language, and support teams resolved tickets 39 percent faster year over year.'
   },
