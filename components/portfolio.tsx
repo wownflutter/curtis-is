@@ -73,11 +73,12 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const source=videoSource(nodeChildren);
   const hasSoundControl=source==='/case-studies/tr-st.mp4';
   const isFindMyAsset=source==='/case-studies/tr-fma-animation.mp4';
-  const hasSeekControl=hasSoundControl || isFindMyAsset;
+  const isVoiceDemo=source==='/case-studies/uh-nlp.mp4';
+  const hasSeekControl=hasSoundControl || isFindMyAsset || isVoiceDemo;
   const isExplorer=source==='/case-studies/explorer-animation.mp4';
   const isRemediation=source==='/case-studies/cont-ai-review.mp4';
   const isMl=source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4';
-  const showPlayback=(isRemediation || source.startsWith('/case-studies/tr-') || source==='/case-studies/uh-nlp.mp4' || source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4') && source.endsWith('.mp4');
+  const showPlayback=(isRemediation || source.startsWith('/case-studies/tr-') || isVoiceDemo || source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4') && source.endsWith('.mp4');
   const pausedByViewer=useRef(false);
   const autoplayAttempt=useRef(0);
   const [soundOn,setSoundOn]=useState(true);
