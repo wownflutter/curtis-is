@@ -2717,7 +2717,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We prototyped and tested alert language, ownership, follow-up actions, and activity history. Machine learning suggested a response inside the real-time activity stream, while the interface showed that the recommendation was being generated. Users could review and commit the response, which automatically carried the support ticket, asset identifier, and intended recipients into the case record. The trade-off: one extra human-in-the-loop confirmation for every response, in exchange for people staying in control of what the system sent."
+                        "We prototyped and tested alert language, ownership, follow-up actions, and activity history. Machine learning suggested a response inside the real-time activity stream, while the interface showed that the recommendation was being generated. Users could review and commit the response, which automatically carried the support ticket, asset identifier, and intended recipients into the case record. The trade-off was one extra human-in-the-loop confirmation for every response, in exchange for people staying in control of what the system sent."
                       ]
                     },
                     "\n               \n\n\n",
