@@ -72,10 +72,14 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const sequenceRef=useRef<HTMLSpanElement>(null);
   const source=videoSource(nodeChildren);
   const hasSoundControl=source==='/case-studies/tr-st.mp4';
+  const isFindMyAsset=source==='/case-studies/tr-fma-animation.mp4';
+  const isVoiceDemo=source==='/case-studies/uh-nlp.mp4';
+  const isInsightsDemo=source==='/case-studies/tr-insights-animation.mp4';
+  const hasSeekControl=hasSoundControl || isFindMyAsset || isVoiceDemo || isInsightsDemo;
   const isExplorer=source==='/case-studies/explorer-animation.mp4';
   const isRemediation=source==='/case-studies/cont-ai-review.mp4';
   const isMl=source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4';
-  const showPlayback=(isRemediation || source.startsWith('/case-studies/tr-') || source==='/case-studies/uh-nlp.mp4' || source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4') && source.endsWith('.mp4');
+  const showPlayback=(isRemediation || source.startsWith('/case-studies/tr-') || isVoiceDemo || source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4') && source.endsWith('.mp4');
   const pausedByViewer=useRef(false);
   const autoplayAttempt=useRef(0);
   const [soundOn,setSoundOn]=useState(true);
@@ -97,14 +101,17 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const formatTime=(seconds:number)=>`${Math.floor(seconds/60)}:${String(Math.floor(seconds%60)).padStart(2,'0')}`;
 
   const isTrackonomy=source.startsWith('/case-studies/tr-') && source.endsWith('.mp4');
-  const motionDescriptions:Record<string,string>={
+  const motionDescriptions:Record<string,ReactNode>={
     '/case-studies/cont-ai-review.mp4':'Review the evidence, refine the suggested code, and approve a pull request for code review.',
     '/case-studies/tr-activity-stream.mp4':'AI detects an anomaly, opens a support ticket, and drafts a message for the triage and support team.',
     '/case-studies/tr-fma-animation.mp4':'Location guidance narrows to a precise search, supported by sound and haptic feedback.',
-    '/case-studies/tr-insights-animation.mp4':'A search scopes the shipment map to a hub, and a tooltip summarizes that hub’s shipments by risk level.',
+    '/case-studies/tr-insights-animation.mp4':'A search scopes the shipment map to a hub, and a tooltip summarizes that hub’s shipments by risk level. Escalation counts are illustrative.',
     '/case-studies/or-ml-recommendation.mp4':'The ML recommendation opens with the factors behind the ranking. The analyst accepts it, the case is assigned, and the next finding opens.',
     '/case-studies/or-tour.mp4':'A five-step tour introduces discovery, classification, monitoring, and protection, and can be replayed from any page.',
-    '/case-studies/uh-nlp.mp4':'A care professional’s spoken asset request connects to inventory location and tracking through an NLP/MCP context layer.',
+    '/case-studies/uh-nlp.mp4':<>
+      After enrollment, care professionals can unlock the phone with facial recognition and resume their session with role-based permissions.
+      They can ask for an asset’s location or status by voice. <strong>Find again</strong> surfaces assets they may need based on their role, preferences, and past searches.
+    </>,
     '/case-studies/cj-card-activation.mp4':'With verification pending, a Billing admin adds a company card, verifies it with a code from the bank, and reviews AI-suggested spend limits.',
     '/case-studies/cj-ai-resolution.mp4':'AI warns that spend is heading past the monthly limit and suggests a temporary raise. The Billing admin accepts it, edits and saves it, or dismisses it, and every step is logged.',
   };
@@ -126,9 +133,14 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const poster=source==='/case-studies/explorer-animation.mp4'
     ? '/case-studies/explorer-animation-poster.webp'
     : isRemediation ? '/case-studies/cont-ai-review-poster.webp?v=sql-reviewed-1' : source==='/case-studies/or-ml-recommendation.mp4' ? '/case-studies/or-ml-recommendation-poster.webp' : source==='/case-studies/or-tour.mp4' ? '/case-studies/or-tour-poster.webp' : source==='/case-studies/cj-ai-resolution.mp4' ? '/case-studies/cj-ai-resolution-poster.webp' : source==='/case-studies/cj-card-activation.mp4' ? '/case-studies/cj-card-activation-poster.webp' : undefined;
+  const sourceVersion=isRemediation?'sql-reviewed-1'
+    : isExplorer?'10'
+    : source==='/case-studies/or-ds.mp4'?'8'
+    : isFindMyAsset?'6'
+    : isInsightsDemo?'7':'4';
   const renderedChildren=(isRemediation || isExplorer || isTrackonomy || isDesignSystem || isMl) ? nodeChildren.map(child=>
     typeof child!=='string' && child.tag==='source'
-      ? {...child,props:{...child.props,src:`${source}?v=${isRemediation?'sql-reviewed-1':isExplorer?'10':source==='/case-studies/or-ds.mp4'?'8':'4'}`}}
+      ? {...child,props:{...child.props,src:`${source}?v=${sourceVersion}`}}
       : child
   ) : nodeChildren;
 
@@ -216,13 +228,13 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     };
   },[source,hasSoundControl,isRemediation,isMl,isTrackonomy,isDesignSystem,sequenceChapters]);
 
-  const video=<video {...attributes} ref={ref} autoPlay={false} preload="metadata" poster={poster}
+  const video=<video {...attributes} data-framed={isInsightsDemo?'true':undefined} ref={ref} autoPlay={false} preload="metadata" poster={poster}
     muted={hasSoundControl ? !soundOn : attributes.muted===true}>
     {renderChildren(renderedChildren,keyName)}
   </video>;
   const progress=playback.duration ? playback.time/playback.duration*100 : 0;
-  const playbackControls=showPlayback?<div className={`motion-playback motion-video-controls${hasSoundControl?' motion-video-controls-interactive':''}`} aria-label="Video playback controls">
-    {hasSoundControl?
+  const playbackControls=showPlayback?<div className={`motion-playback motion-video-controls${hasSeekControl?' motion-video-controls-interactive':''}`} aria-label="Video playback controls">
+    {hasSeekControl?
       <input className="motion-playback-seek" type="range" aria-label="Seek video"
         aria-valuetext={`${formatTime(playback.time)} of ${formatTime(playback.duration)}`}
         min={0} max={playback.duration} step={1} value={Math.floor(playback.time)} disabled={!playback.duration}
@@ -353,7 +365,7 @@ function buildSignalHome(node:ContentNode,projectBase:''|'/signal'):ContentNode 
   if(node.props.id==='work-container') {
     const trackonomyIndex=children.findIndex(child=>nestedWorkId(child)==='work-1');
     const contrastIndex=children.findIndex(child=>nestedWorkId(child)==='work-2');
-    if(trackonomyIndex>=0 && contrastIndex>=0 && contrastIndex>trackonomyIndex) {
+    if(trackonomyIndex>=0 && contrastIndex>=0 && trackonomyIndex>contrastIndex) {
       [children[trackonomyIndex],children[contrastIndex]]=[children[contrastIndex],children[trackonomyIndex]];
     }
   }
@@ -380,7 +392,7 @@ const projectCaptions: Record<string, {domain:string;name:string;description:str
   "work-1": {
     "domain": "IoT & Asset Intelligence",
     "name": "Trackonomy",
-    "description": "Sensor insights and agent-driven operations for logistics, fleet management, healthcare, and industry."
+    "description": "An asset telemetry platform for logistics and healthcare, with automated alerts and natural-language queries."
   },
   "work-2": {
     "domain": "Cybersecurity & AI",
@@ -686,7 +698,7 @@ function PersonaSlideshow({id,slides,theme,extra=0}:{id:string;slides:PersonaSli
 /** Give label paragraphs preceding lists one shared style. */
 /** Capability tags under a case-study title. Plain labels naming what the page delivers; not links or filters. */
 const projectTags: Record<string, string[]> = {
-  'work-1': ['Multi-tenant platform','AI-assisted triage','Natural-language search','Voice input'],
+  'work-1': ['Multi-tenant platform','AI-assisted triage','Natural-language search','Voice input/NLP'],
   'work-3': ['Multi-tenant SaaS platform','Role-based navigation','Predictive recommendations','Design system'],
   'work-4': ['Cloud data security','3D asset map','ML-ranked remediation','Guided onboarding'],
   'work-5': ['Computer vision','Portion estimation','Robotic data capture','Medical programs'],
@@ -708,10 +720,10 @@ type AtAGlanceContent={intro:string;role:string;challenge:string;outcome:string}
 
 const atAGlance:Record<string,AtAGlanceContent> = {
   'work-1': {
-    intro:'I designed the multi-tenant platform that gave logistics and healthcare operators real-time intelligence from raw sensor data.',
+    intro:'I designed the platform logistics and healthcare teams used to track assets in real time, locate them on site, and respond to alerts.',
     role:'As Trackonomy’s first product designer, I led field research with Delta and Koch teams, designed the asset map and mobile Find My Asset experience, and led the shared design system.',
     challenge:'Logistics and healthcare teams had no single view of asset location and condition. They needed to use Bluetooth and RFID signals to see which assets required attention and find the right item on site.',
-    outcome:'A shared platform helped logistics teams spot at-risk assets in transit and hospital staff find tagged medical equipment. Operators could also ask for an asset’s location or status by voice.'
+    outcome:'A shared platform let logistics teams track assets in transit, including sensitive or at-risk items, and hospital staff find tagged medical equipment on site. Operators could query asset location and condition in natural language.'
   },
   'work-2': {
     intro:'I led NorthStar’s experience strategy to help security teams move from fragmented risk signals to coordinated investigation and response.',
