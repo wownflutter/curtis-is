@@ -2707,7 +2707,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Research showed that the hardest part was not receiving an alert. It was recognizing which pattern the alert belonged to and coordinating the response. Late assets, incorrect locations, labeling errors, missing equipment, and communication failures repeatedly created the same operational cases. That finding shaped our approach to triage. Pattern recognition could identify which case an alert belonged to and suggest the response."
+                        "Research showed that the hardest part was not receiving an alert but recognizing which pattern it belonged to and coordinating the response. Late assets, incorrect locations, labeling errors, missing equipment, and communication failures repeatedly created the same operational cases. That finding shaped our approach to triage. Pattern recognition could identify which case an alert belonged to and suggest the response."
                       ]
                     },
                     "\n                \n",
