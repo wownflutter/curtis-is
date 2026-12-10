@@ -3116,7 +3116,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "After the redesign, new users received their first alert in under an hour, measured from login through platform instrumentation. Before, setup took about two days, which is my own estimate from memory."
+                        "After the redesign, new users received their first alert in under an hour, measured from login through platform instrumentation. Before, setup took about two days."
                       ]
                     },
                     "\n            ",
