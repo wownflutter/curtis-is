@@ -2117,7 +2117,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We introduced lean interviews with operations leaders and frontline roles, including cargo handlers, warehouse managers, nurses, and procurement teams. Across categories, people shared the same need, which was to turn telemetry into role-specific decisions without fragmenting the product by industry. In healthcare, the same research showed how asset information fit into time-sensitive floor operations."
+                        "I introduced lean interviews, recorded by Gong, with operations leaders and frontline roles, including cargo handlers, warehouse managers, nurses, and procurement teams. In healthcare, the research showed how asset information fit into time-sensitive floor operations."
                       ]
                     },
                     "\n \n\n",
@@ -2143,6 +2143,22 @@
                       ]
                     },
                     "       \n                \n                \n                \n             ",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "Across industries, the focus was the asset itself. People needed to know its status, how it was managed, how its condition was trending, such as light and dark, temperature, or location, and when an anomaly needed attention. What differed by role was how each person used our synthesized asset telemetry to reach a solution, whether a cargo handler locating a shipment or a nurse finding equipment."
+                      ]
+                    },
+                    "\n\n",
+                    {
+                      "tag": "p",
+                      "props": {},
+                      "children": [
+                        "That circle of value held in every category, and AI and machine learning made it predictive. The system caught a trend early, before it triggered an asset condition alert, and proposed a solution with a predictive forecast."
+                      ]
+                    },
+                    "\n\n",
                     {
                       "tag": "p",
                       "props": {},
@@ -2709,7 +2725,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We prototyped and tested alert language, ownership, follow-up actions, and activity history. Machine learning suggested a response inside the real-time activity stream. Users could review and commit the response, which automatically carried the support ticket, asset identifier, and intended recipients into the case record. The value was in the pairing. AI recommended the response automatically, and a human-in-the-loop check kept people in control of what the system sent."
+                        "We prototyped and tested alert language, ownership, follow-up actions, and activity history. Machine learning suggested a response inside the real-time activity stream, along with a forecast of predictive trends based on that proposed triage solution. Users could review and commit the response, which automatically carried the support ticket, asset identifier, and intended recipients into the case record. The value was in the pairing. AI recommended the response automatically, and a human-in-the-loop check kept people in control of what the system sent."
                       ]
                     },
                     "\n               \n\n\n",
