@@ -75,7 +75,8 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const isFindMyAsset=source==='/case-studies/tr-fma-animation.mp4';
   const isVoiceDemo=source==='/case-studies/uh-nlp.mp4';
   const isInsightsDemo=source==='/case-studies/tr-insights-animation.mp4';
-  const hasSeekControl=hasSoundControl || isFindMyAsset || isVoiceDemo || isInsightsDemo;
+  const isRespondDemo=source==='/case-studies/tr-activity-stream.mp4';
+  const hasSeekControl=hasSoundControl || isFindMyAsset || isVoiceDemo || isInsightsDemo || isRespondDemo;
   const isExplorer=source==='/case-studies/explorer-animation.mp4';
   const isRemediation=source==='/case-studies/cont-ai-review.mp4';
   const isMl=source==='/case-studies/or-ml-recommendation.mp4' || source==='/case-studies/or-tour.mp4' || source==='/case-studies/cj-ai-resolution.mp4' || source==='/case-studies/cj-card-activation.mp4';
