@@ -2117,18 +2117,10 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We introduced lean interviews with operations leaders and frontline roles, including cargo handlers, warehouse managers, nurses, and procurement teams. Across categories, people shared the same need: turn telemetry into role-specific decisions without fragmenting the product by industry."
+                        "We introduced lean interviews with operations leaders and frontline roles, including cargo handlers, warehouse managers, nurses, and procurement teams. Across categories, people shared the same need, which was to turn telemetry into role-specific decisions without fragmenting the product by industry. In healthcare, the same research showed how asset information fit into time-sensitive floor operations."
                       ]
                     },
                     "\n \n\n",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "Healthcare research helped us understand how asset intelligence appeared inside time-sensitive floor workflows."
-                      ]
-                    },
-                    "\n                \n",
                     {
                       "tag": "div",
                       "props": {
@@ -2155,7 +2147,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Our hypothesis ran against how the company had worked, one customer request at a time: a single asset and workflow model, configured by role and tenant, could serve logistics and healthcare alike."
+                        "Our hypothesis ran against how the company had worked, one customer request at a time. We believed a single asset and workflow model, configured by role and tenant, could serve logistics and healthcare alike."
                       ]
                     },
                     "\n\n",
@@ -2418,7 +2410,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "The system needed to be modular enough for tenant configuration, clear enough for industrial users, and durable enough for rapid engineering delivery. Shared components, predictable taxonomy, and role-based views helped each customer see what mattered without creating a different interface for every market. The trade-off: no bespoke interface for any single industry, in exchange for components that engineering could reuse at startup speed."
+                        "The system needed to be built modular enough for tenant configuration, clear enough for industrial users, and durable enough for rapid engineering delivery. Shared components, predictable taxonomy, and role-based views helped each customer see what mattered without creating a different interface for every market."
                       ]
                     },
                     "  \n\n             ",
@@ -2699,7 +2691,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Research showed that the hardest part was not receiving an alert. It was recognizing which pattern the alert belonged to and coordinating the response. Late assets, incorrect locations, labeling errors, missing equipment, and communication failures repeatedly created the same operational cases."
+                        "Research showed that the hardest part was not receiving an alert. It was recognizing which pattern the alert belonged to and coordinating the response. Late assets, incorrect locations, labeling errors, missing equipment, and communication failures repeatedly created the same operational cases. That finding shaped our approach to triage. Pattern recognition could identify which case an alert belonged to and suggest the response."
                       ]
                     },
                     "\n                \n",
@@ -2717,7 +2709,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We prototyped and tested alert language, ownership, follow-up actions, and activity history. Machine learning suggested a response inside the real-time activity stream. Users could review and commit the response, which automatically carried the support ticket, asset identifier, and intended recipients into the case record. The value was in the pairing: AI recommended the response automatically, and a human-in-the-loop check kept people in control of what the system sent."
+                        "We prototyped and tested alert language, ownership, follow-up actions, and activity history. Machine learning suggested a response inside the real-time activity stream. Users could review and commit the response, which automatically carried the support ticket, asset identifier, and intended recipients into the case record. The value was in the pairing. AI recommended the response automatically, and a human-in-the-loop check kept people in control of what the system sent."
                       ]
                     },
                     "\n               \n\n\n",
@@ -2795,7 +2787,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Find My Asset brought location intelligence to the people searching on the ground. Bluetooth first guided users toward the general area of a tagged asset, then shifted into a high-precision mode when they were within 200 feet."
+                        "Everything so far lived on the web platform. Find My Asset, the mobile companion app, brought location intelligence to the people searching on site. Bluetooth first guided users toward the general area of a tagged asset, then shifted into a high-precision mode when they were within 200 feet."
                       ]
                     },
                     "\n                \n            ",
@@ -3150,7 +3142,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Behind those results was a design practice that had to be built inside an engineering-led startup. Design iterations and customer conversations happened several times each week. Our startup cadence let us test and revise live software faster than many customer organizations could move internally."
+                        "Behind those results was a design practice that had to be built from scratch. Design iterations and customer conversations happened several times each week. Our startup cadence let us test and revise live software faster than many customer organizations could move internally."
                       ]
                     },
                     "\n                \n                ",
@@ -3192,7 +3184,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We established performance baselines, combined qualitative and quantitative findings, and used the synthesis to prioritize the roadmap."
+                        "We established performance baselines, such as time to find an asset, combined qualitative and quantitative findings, and used the synthesis to prioritize the roadmap."
                       ]
                     },
                     "\n                \n                ",
@@ -3200,7 +3192,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "The product expanded across air freight, healthcare, trucking, and fleet operations. Trackonomy also sold its sensor services and platform to government customers. The industries changed, but the experience model remained consistent: collect telemetry from Trackonomy’s protected sensor, translate it into asset intelligence, and help people take the next useful action."
+                        "The product expanded across air freight, healthcare, trucking, and fleet operations. Trackonomy also sold its sensor services and platform to government customers. The industries changed, but the experience model remained consistent. Trackonomy collected telemetry from its protected sensor, translated it into asset intelligence, and helped people take the next useful action."
                       ]
                     },
                     "\n            ",
