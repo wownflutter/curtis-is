@@ -100,14 +100,17 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const formatTime=(seconds:number)=>`${Math.floor(seconds/60)}:${String(Math.floor(seconds%60)).padStart(2,'0')}`;
 
   const isTrackonomy=source.startsWith('/case-studies/tr-') && source.endsWith('.mp4');
-  const motionDescriptions:Record<string,string>={
+  const motionDescriptions:Record<string,ReactNode>={
     '/case-studies/cont-ai-review.mp4':'Review the evidence, refine the suggested code, and approve a pull request for code review.',
     '/case-studies/tr-activity-stream.mp4':'AI detects an anomaly, opens a support ticket, and drafts a message for the triage and support team.',
     '/case-studies/tr-fma-animation.mp4':'Location guidance narrows to a precise search, supported by sound and haptic feedback.',
     '/case-studies/tr-insights-animation.mp4':'A search scopes the shipment map to a hub, and a tooltip summarizes that hub’s shipments by risk level.',
     '/case-studies/or-ml-recommendation.mp4':'The ML recommendation opens with the factors behind the ranking. The analyst accepts it, the case is assigned, and the next finding opens.',
     '/case-studies/or-tour.mp4':'A five-step tour introduces discovery, classification, monitoring, and protection, and can be replayed from any page.',
-    '/case-studies/uh-nlp.mp4':'A care professional’s spoken asset request connects to inventory location and tracking through an NLP/MCP context layer.',
+    '/case-studies/uh-nlp.mp4':<>
+      After enrollment, care professionals can unlock the phone with facial recognition and resume their session with role-based permissions.
+      They can ask for an asset’s location or status by voice. <strong>Find again</strong> surfaces assets they may need based on their role, preferences, and past searches.
+    </>,
     '/case-studies/cj-card-activation.mp4':'With verification pending, a Billing admin adds a company card, verifies it with a code from the bank, and reviews AI-suggested spend limits.',
     '/case-studies/cj-ai-resolution.mp4':'AI warns that spend is heading past the monthly limit and suggests a temporary raise. The Billing admin accepts it, edits and saves it, or dismisses it, and every step is logged.',
   };
