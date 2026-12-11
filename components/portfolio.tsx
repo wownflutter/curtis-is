@@ -701,7 +701,7 @@ function PersonaSlideshow({id,slides,theme,extra=0}:{id:string;slides:PersonaSli
 /** Give label paragraphs preceding lists one shared style. */
 /** Capability tags under a case-study title. Plain labels naming what the page delivers; not links or filters. */
 const projectTags: Record<string, string[]> = {
-  'work-1': ['Multi-tenant platform','AI-assisted triage','Natural-language search','Voice input/NLP'],
+  'work-1': ['Multi-tenant web and mobile','AI-assisted alert triage','Natural-language asset search','Voice-driven mobile queries'],
   'work-3': ['Multi-tenant SaaS platform','Role-based navigation','Predictive recommendations','Design system'],
   'work-4': ['Cloud data security','3D asset map','ML-ranked remediation','Guided onboarding'],
   'work-5': ['Computer vision','Portion estimation','Robotic data capture','Medical programs'],
