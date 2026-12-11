@@ -122,6 +122,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     '/case-studies/tr-activity-stream.mp4':{label:'Respond',title:'Turn an anomaly into coordinated action.'},
     '/case-studies/tr-fma-animation.mp4':{label:'Find',title:'From nearby to precisely located.'},
     '/case-studies/tr-insights-animation.mp4':{label:'Insights',title:'From a search to risk in context.'},
+    '/case-studies/tr-st.mp4':{label:'Campaign',title:'Smarttape sensors campaign'},
     '/case-studies/or-ml-recommendation.mp4':{label:'Decide',title:'Accept a recommendation in one step.'},
     '/case-studies/or-tour.mp4':{label:'Guide',title:'Learn the platform in five steps.'},
     '/case-studies/uh-nlp.mp4':{label:'Ask',title:'Find an asset without typing.'},
@@ -272,11 +273,11 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
       {playback.waiting&&<span role="status">Buffering</span>}
     </div>
   </div>:null;
-  if(motionDescription)return <figure className={`motion-prototype-stage${isRemediation?' motion-prototype-dark remediation-motion':''}`}>
+  if(motionDescription||motionHeading)return <figure className={`motion-prototype-stage${isRemediation?' motion-prototype-dark remediation-motion':''}`}>
     <figcaption className="motion-prototype-caption">
       <span className="motion-caption-eyebrow"><Play aria-hidden="true" fill="currentColor" />{motionHeading.label} / Motion demo</span>
       <strong className="motion-caption-title">{motionHeading.title}</strong>
-      <span className="motion-caption-description">{motionDescription}</span>
+      {motionDescription&&<span className="motion-caption-description">{motionDescription}</span>}
     </figcaption>
     {video}
     {playbackControls}
