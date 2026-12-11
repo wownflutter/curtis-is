@@ -2606,7 +2606,7 @@
                               "tag": "img",
                               "props": {
                                 "className": "fullimage",
-                                "src": "/case-studies/tr-asset-list-filtering@2x.png",
+                                "src": "/case-studies/tr-asset-list-filtering@2x.webp",
                                 "alt": "Asset List Filtered",
                                 "decoding": "async"
                               },
@@ -2684,7 +2684,7 @@
                           "tag": "img",
                           "props": {
                             "className": "fullimage",
-                            "src": "/case-studies/tr-escalation-rules@2x.png",
+                            "src": "/case-studies/tr-escalation-rules@2x.webp",
                             "alt": "Rules and escalations configuration",
                             "decoding": "async"
                           },
