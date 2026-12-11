@@ -132,7 +132,7 @@
       },
       {
         "type": "image",
-        "source": "tr-insights-dash2x.png",
+        "source": "tr-insights-dash2x.webp",
         "alt": "Dashboard"
       },
       {
@@ -141,7 +141,7 @@
       },
       {
         "type": "image",
-        "source": "tr-asset-list-filtering@2x.png",
+        "source": "tr-asset-list-filtering@2x.webp",
         "alt": "Asset List Filtered"
       },
       {
@@ -163,7 +163,7 @@
       },
       {
         "type": "image",
-        "source": "tr-escalation-rules@2x.png",
+        "source": "tr-escalation-rules@2x.webp",
         "alt": "Asset Details"
       },
       {
