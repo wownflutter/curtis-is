@@ -2668,7 +2668,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Configurable rules turned changes in location or condition into meaningful alerts. Administrators set the trigger, such as a temperature reading above a limit, choose how long it must persist and where it applies, then pick who is notified and how."
+                        "Configurable rules turned changes in location or condition into meaningful alerts. Administrators set the threshold, such as a temperature limit, choose how long it must persist and where it applies, then pick who is notified and how."
                       ]
                     },
                     "\n                \n                \n                    ",
