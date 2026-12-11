@@ -3011,7 +3011,7 @@
                         "className": "class-one"
                       },
                       "children": [
-                        "Evidence of immediate value"
+                        "Impact"
                       ]
                     },
                     {
@@ -3984,6 +3984,16 @@
                         },
                         "\n",
                         {
+                          "tag": "h3",
+                          "props": {
+                            "className": "class-one"
+                          },
+                          "children": [
+                            "Impact"
+                          ]
+                        },
+                        "\n",
+                        {
                           "tag": "div",
                           "props": {
                             "className": "case-results-metrics case-results-metrics-single",
@@ -4151,6 +4161,16 @@
                             "\n"
                           ]
                         },
+                        {
+                          "tag": "h3",
+                          "props": {
+                            "className": "class-one"
+                          },
+                          "children": [
+                            "Impact"
+                          ]
+                        },
+                        "\n",
                         {
                           "tag": "div",
                           "props": {
@@ -4325,6 +4345,16 @@
                             "\n"
                           ]
                         },
+                        {
+                          "tag": "h3",
+                          "props": {
+                            "className": "class-one"
+                          },
+                          "children": [
+                            "Impact"
+                          ]
+                        },
+                        "\n",
                         {
                           "tag": "div",
                           "props": {
@@ -4575,6 +4605,16 @@
                           ]
                         },
                         {
+                          "tag": "h3",
+                          "props": {
+                            "className": "class-one"
+                          },
+                          "children": [
+                            "Impact"
+                          ]
+                        },
+                        "\n",
+                        {
                           "tag": "div",
                           "props": {
                             "className": "case-results-metrics case-results-metrics-single",
@@ -4630,7 +4670,7 @@
                                 "id": "case-results-title"
                               },
                               "children": [
-                                "The work gave customers and teams a clearer way forward."
+                                "Impact"
                               ]
                             },
                             {
@@ -5604,10 +5644,12 @@
                     },
                     "\n\n",
                     {
-                      "tag": "p",
-                      "props": {},
+                      "tag": "h3",
+                      "props": {
+                        "className": "class-one"
+                      },
                       "children": [
-                        "Metrics collected after 30 days post-launch:"
+                        "Impact"
                       ]
                     },
                     "\n                ",
@@ -5783,16 +5825,12 @@
                     },
                     "  \n                \n",
                     {
-                      "tag": "p",
-                      "props": {},
+                      "tag": "h3",
+                      "props": {
+                        "className": "class-one"
+                      },
                       "children": [
-                        {
-                          "tag": "strong",
-                          "props": {},
-                          "children": [
-                            "Metrics collected after 30 days post launch:"
-                          ]
-                        }
+                        "Impact"
                       ]
                     },
                     "\n                ",
@@ -6088,6 +6126,16 @@
                       ]
                     },
                     "\n            ",
+                    {
+                      "tag": "h3",
+                      "props": {
+                        "className": "class-one"
+                      },
+                      "children": [
+                        "Impact"
+                      ]
+                    },
+                    "\n",
                     {
                       "tag": "div",
                       "props": {
@@ -6755,6 +6803,16 @@
                     },
                     "\n            ",
                     {
+                      "tag": "h3",
+                      "props": {
+                        "className": "class-one"
+                      },
+                      "children": [
+                        "Impact"
+                      ]
+                    },
+                    "\n",
+                    {
                       "tag": "div",
                       "props": {
                         "className": "trackonomy-results-metrics trackonomy-results-metrics-triple",
@@ -7036,6 +7094,16 @@
                       ]
                     },
                     "\n            ",
+                    {
+                      "tag": "h3",
+                      "props": {
+                        "className": "class-one"
+                      },
+                      "children": [
+                        "Impact"
+                      ]
+                    },
+                    "\n",
                     {
                       "tag": "div",
                       "props": {
@@ -8582,16 +8650,12 @@
                       ]
                     },
                     {
-                      "tag": "p",
-                      "props": {},
+                      "tag": "h3",
+                      "props": {
+                        "className": "class-one"
+                      },
                       "children": [
-                        {
-                          "tag": "strong",
-                          "props": {},
-                          "children": [
-                            "Resulting feature metrics for the purchase flow:"
-                          ]
-                        }
+                        "Impact"
                       ]
                     },
                     "\n                ",
@@ -8845,16 +8909,12 @@
                     },
                     "\n                ",
                     {
-                      "tag": "p",
-                      "props": {},
+                      "tag": "h3",
+                      "props": {
+                        "className": "class-one"
+                      },
                       "children": [
-                        {
-                          "tag": "strong",
-                          "props": {},
-                          "children": [
-                            "Resulting feature metrics for adoption:"
-                          ]
-                        }
+                        "Impact"
                       ]
                     },
                     "\n                ",
@@ -8926,16 +8986,12 @@
                     },
                     "\n                ",
                     {
-                      "tag": "p",
-                      "props": {},
+                      "tag": "h3",
+                      "props": {
+                        "className": "class-one"
+                      },
                       "children": [
-                        {
-                          "tag": "strong",
-                          "props": {},
-                          "children": [
-                            "Resulting feature metrics for efficiency:"
-                          ]
-                        }
+                        "Impact"
                       ]
                     },
                     "\n                ",
