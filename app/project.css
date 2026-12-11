@@ -874,3 +874,8 @@
 #project #project-title { text-wrap:balance; }
 /* Hairline frame so the white app screen doesn't blend into the page. */
 #project video[data-framed]{border:1px solid #e1e4e8 !important;box-sizing:border-box;}
+
+/* Trackonomy PDF links read as links. */
+#project a[href*="Customer Journey Map.pdf"], #project a[href*="TMX Information Architecture.pdf"] { color:#1a60d6; text-decoration:underline; text-underline-offset:3px; }
+#project a[href*="Customer Journey Map.pdf"]:hover, #project a[href*="TMX Information Architecture.pdf"]:hover,
+#project a[href*="Customer Journey Map.pdf"]:focus-visible, #project a[href*="TMX Information Architecture.pdf"]:focus-visible { color:#124aa8; }
