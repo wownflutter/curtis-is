@@ -138,7 +138,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
   const sourceVersion=isRemediation?'sql-reviewed-1'
     : isExplorer?'10'
     : source==='/case-studies/or-ds.mp4'?'8'
-    : isFindMyAsset?'7'
+    : isFindMyAsset?'8'
     : isRespondDemo?'6'
     : isVoiceDemo?'3'
     : isInsightsDemo?'14':'4';
