@@ -2668,7 +2668,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Configurable rules converted changes in location or condition into meaningful alerts. Progressive disclosure let administrators define broad policies, inherit behavior from parent groups, and adjust exceptions without losing the relationship between a rule and the assets it governed."
+                        "Configurable rules turned changes in location or condition into meaningful alerts. Administrators set the trigger, such as a temperature reading above a limit, choose how long it must persist and where it applies, then pick who is notified and how."
                       ]
                     },
                     "\n                \n                \n                    ",
