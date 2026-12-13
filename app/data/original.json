@@ -1819,7 +1819,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Trackonomy created an IP-protected adhesive sensor that reported location, light and darkness, temperature, and vibration. The multi-tenant platform used that telemetry to give teams one place to view their inventory, track assets in real time, and check each asset’s condition. Alerts flagged issues that needed attention, and AI-assisted triage suggested how to respond."
+                        "Trackonomy created an IP-protected adhesive sensor that reported location, light and darkness, temperature, and vibration. The multi-tenant platform used that telemetry to provide an asset inventory, real-time tracking, and asset condition management tools. Alerts flagged issues that needed attention, and AI-assisted triage suggested how to respond."
                       ]
                     },
                     "\n                \n ",
@@ -1845,27 +1845,19 @@
                     },
                     "  \n\n",
                     {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "As the first product designer, I led the experience strategy for the multi-tenant web and mobile products that converted raw device signals into asset intelligence. I later scaled the design team as customer demand expanded across logistics, fleet, healthcare, and other operational environments."
-                      ]
-                    },
-                    "\n                \n           ",
-                    {
                       "tag": "h3",
                       "props": {
                         "className": "class-one"
                       },
                       "children": [
-                        "One versatile sensor. Real-time insight across environments."
+                        "How the sensors worked across environments"
                       ]
                     },
                     {
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Bluetooth, Wi-Fi, and RFID connectivity supports deployment across industrial, logistics, and healthcare applications, turning location and condition data into real-time insight."
+                        "The sensor platform supported Bluetooth, Wi-Fi, and RFID."
                       ]
                     },
                     "\n",
@@ -2017,17 +2009,9 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "For healthcare applications, the sensors tracked high-value medical equipment and even staff members. The platform provided real-time equipment tracking, supported better utilization and sent notifications when equipment became available for redeployment. During the global distribution of COVID medications, the Trackonomy sensors also helped monitor shipments with time, location and temperature requirements that were critical for the vaccines as they travelled globally."
+                        "Hospitals used the sensors to track high-value medical assets and staff. The platform notified teams when tagged assets were available for redeployment. During the global COVID vaccine rollout, Trackonomy sensors monitored shipment timing, location, and temperature."
                       ]
                     },
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "Across logistics and healthcare, sitewide search and agentic workflows turned that location and condition data into something people could act on. NLP-supported search let people find assets by asking in natural language. When an anomaly needed attention, agents triggered alerts and automatically notified the right team members. Role-based access governed what each person could see and do, and an audit trail recorded the activity."
-                      ]
-                    },
-                    "\n",
                     "\n                \n                \n",
                     {
                       "tag": "div",
@@ -2101,18 +2085,10 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Before a product design function existed, engineering teams shaped the experience from individual customer requests. The company had powerful technical capabilities, but no consistent discovery practice or shared interaction model."
+                        "Before Trackonomy had a design team, engineers built around individual customer requests. I introduced short, recorded interviews with operations leaders and frontline staff, including cargo handlers, warehouse managers, nurses, and procurement teams."
                       ]
                     },
                     "\n                \n\n\n            ",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "I introduced lean interviews, recorded by Gong, with operations leaders and frontline roles, including cargo handlers, warehouse managers, nurses, and procurement teams. In healthcare, the research showed how asset information fit into time-sensitive floor operations."
-                      ]
-                    },
-                    "\n \n\n",
                     {
                       "tag": "div",
                       "props": {
@@ -2136,30 +2112,6 @@
                     },
                     "       \n                \n                \n                \n             ",
                     {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "Across industries, the focus was the asset itself. People needed to know its status, how it was managed, how its condition was trending, such as light and dark, temperature, or location, and when an anomaly needed attention. What differed by role was how each person used our synthesized asset telemetry to reach a solution, whether a cargo handler locating a shipment or a nurse finding equipment."
-                      ]
-                    },
-                    "\n\n",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "That circle of value held in every category, and AI and machine learning made it predictive. The system caught a trend early, before it triggered an asset condition alert, and proposed a solution with a predictive forecast."
-                      ]
-                    },
-                    "\n\n",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "Our hypothesis ran against how the company had worked, one customer request at a time. We believed a single asset and workflow model, configured by role and tenant, could serve logistics and healthcare alike."
-                      ]
-                    },
-                    "\n\n",
-                    {
                       "tag": "h3",
                       "props": {
                         "className": "class-one"
@@ -2173,58 +2125,14 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We mapped the journeys of each primary role and tested their friction points. Disconnected software, unreliable APIs, communication gaps, and siloed visibility appeared across both logistics and healthcare. Those patterns became solution requirements for a common multi-tenant product."
+                        "Mapping each role’s workflow revealed similar problems with unreliable integrations and handoffs. We turned those findings into three sets of requirements."
                       ]
                     },
                     "\n\n                \n\n                \n                ",
                     {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "The shared product capabilities that emerged from research included:"
-                      ]
-                    },
-                    "\n                \n                \n                                ",
-                    {
                       "tag": "ul",
                       "props": {},
                       "children": [
-                        "\n",
-                        {
-                          "tag": "li",
-                          "props": {
-                            "style": {
-                              "border": "none"
-                            }
-                          },
-                          "children": [
-                            "Global asset visibility"
-                          ]
-                        },
-                        "\n",
-                        {
-                          "tag": "li",
-                          "props": {
-                            "style": {
-                              "border": "none"
-                            }
-                          },
-                          "children": [
-                            "Anomaly detection and predictive insight"
-                          ]
-                        },
-                        "\n",
-                        {
-                          "tag": "li",
-                          "props": {
-                            "style": {
-                              "border": "none"
-                            }
-                          },
-                          "children": [
-                            "Synchronized web and mobile alerts"
-                          ]
-                        },
                         "\n",
                         {
                           "tag": "li",
@@ -2246,7 +2154,7 @@
                             }
                           },
                           "children": [
-                            "Automation rules and escalations"
+                            "Anomaly detection, predictive insights, and synchronized alerts with configurable escalation rules"
                           ]
                         },
                         "\n",
@@ -2258,21 +2166,10 @@
                             }
                           },
                           "children": [
-                            "Role-based access and account management"
+                            "Role-based access, account management, and case management"
                           ]
                         },
-                        "\n",
-                        {
-                          "tag": "li",
-                          "props": {
-                            "style": {
-                              "border": "none"
-                            }
-                          },
-                          "children": [
-                            "Case management and operational support"
-                          ]
-                        }
+                        "\n"
                       ]
                     },
                     "\n                \n",
@@ -2280,7 +2177,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Air cargo focused on locating valuable assets, monitoring their condition, and resolving exceptions quickly. Healthcare applied the same telemetry and asset model to equipment and location-aware operational workflows. These were not separate products. They were different configurations of the same system."
+                        "Air cargo teams used the platform to monitor shipments in transit and resolve exceptions. In hospitals, the same asset model supported on-site searches for tagged assets and administrative maintenance workflows."
                       ]
                     },
                     "\n                \n                ",
@@ -2410,7 +2307,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Research, competitive analysis, and accessibility requirements shaped a design system that could support healthcare, air cargo, and fleet management without changing the core product model."
+                        "Research, competitive analysis, and accessibility requirements shaped a modular design system for healthcare, air cargo, and fleet management. Reusable components supported role-based views for each customer. A shared ontology kept asset types, relationships, and terminology consistent across those views."
                       ]
                     },
                     "  \n\n             ",
@@ -2418,26 +2315,10 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "The system needed to be built modular enough for tenant configuration, clear enough for industrial users, and durable enough for rapid engineering delivery. Shared components, predictable taxonomy, and role-based views helped each customer see what mattered without creating a different interface for every market."
-                      ]
-                    },
-                    "  \n\n             ",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "Design and engineering reviewed components together from Figma through Storybook (code) and functioning software. Live implementation reviews helped us improve labels, accessibility, module boundaries, and reuse before patterns spread across the platform."
+                        "Designers and engineers reviewed components in Figma, Storybook, and the working product. Those reviews helped us refine labels, improve accessibility, and decide which components to reuse before rolling them out across the platform."
                       ]
                     },
                     "   \n                \n                ",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "The design system moving from Figma into functioning software:"
-                      ]
-                    },
-                    "\n\n\n",
                     {
                       "tag": "div",
                       "props": {
@@ -2511,7 +2392,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "The web platform presented each role with a custom dashboard, asset list and detail view. Counts, map positions, and alerts reflected live sensor data, and alerts reached web and mobile at the same time. The interface emphasized exceptions and decisions instead of presenting an undifferentiated stream of device data."
+                        "Each role had a tailored dashboard, asset list, and detail view. Live sensor readings updated asset counts and map positions, while alerts reached the web and mobile apps at the same time. Role-based permissions controlled what people could see and do, and an audit trail recorded their actions."
                       ]
                     },
                     "\n                \n            \n\n    ",
@@ -2584,7 +2465,7 @@
                           "tag": "p",
                           "props": {},
                           "children": [
-                            "The Diamond Smart Tape chip in that search comes from the role of the sensor being deployed. Trackonomy had several colored tape sensors, each with unique capabilities contributing to its network, and designed the tags as adhesive strips that came in pairs. Tearing a pair apart activated both sensors. Operators could filter the asset list by tape type (Gold, Platinum, or Diamond) while keeping it in view."
+                            "A natural-language query creates filters that narrow the shipment map to a hub. A tooltip breaks down that hub’s shipments by risk level. In the product, selecting a priority exception filters the map to the matching assets."
                           ]
                         },
                         {
@@ -2620,7 +2501,7 @@
                           "tag": "p",
                           "props": {},
                           "children": [
-                            "Asset details combined location, telemetry trends, connected sensors, and network relationships in one view. This was the point where raw sensor readings became understandable synthesized asset intelligence."
+                            "The asset detail view combined location, telemetry trends, connected sensors, and network relationships."
                           ]
                         },
                         {
@@ -2652,7 +2533,7 @@
                         "className": "class-one"
                       },
                       "children": [
-                        "Rules and escalations surfaced what required action"
+                        "Configuring alerts and escalations"
                       ]
                     },
                     "                \n                \n",
@@ -2660,7 +2541,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Configurable rules turned changes in location or condition into meaningful alerts. Administrators set the threshold, such as a temperature limit, choose how long it must persist and where it applies, then pick who is notified and how."
+                        "Administrators set thresholds such as temperature limits and decided how long a condition had to persist before triggering an alert. They also configured where each rule applied, which support teams received the alert, and how it was delivered."
                       ]
                     },
                     "\n                \n                \n                    ",
@@ -2717,7 +2598,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We prototyped and tested alert language, ownership, follow-up actions, and activity history. Machine learning suggested a response inside the real-time activity stream, along with a forecast of predictive trends based on that proposed triage solution. Users could review and commit the response, which automatically carried the support ticket, asset identifier, and intended recipients into the case record. The value was in the pairing. AI recommended the response automatically, and a human-in-the-loop check kept people in control of what the system sent."
+                        "We tested alert wording, case ownership, follow-up actions, and activity history. The activity stream showed an AI-suggested response and a forecast of its likely effect. Operators could review the draft before sending it. The platform saved the ticket, asset ID, and recipients in the case record."
                       ]
                     },
                     "\n               \n\n\n",
@@ -2795,26 +2676,10 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Everything so far lived on the web platform."
+                        "We built Find My Asset for cargo handlers searching large facilities. The mobile app used Bluetooth to guide them toward a tagged asset’s general area, then switched to high-precision guidance within 200 feet. Healthcare teams and other customers later adopted the same workflow."
                       ]
                     },
                     "\n                ",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "Find My Asset, the mobile companion app, brought location intelligence to the people searching on site. Bluetooth first guided users toward the general area of a tagged asset, then shifted into a high-precision mode when they were within 200 feet."
-                      ]
-                    },
-                    "\n                \n            ",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "The mobile experience began with air cargo, where teams needed to find equipment and shipments across large facilities. Healthcare and other asset-tracking customers later adopted the same finding model in their own environments."
-                      ]
-                    },
-                    "\n                \n              \n\n",
                     {
                       "tag": "div",
                       "props": {
