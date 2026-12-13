@@ -2752,7 +2752,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Healthcare research showed that many floor workflows happened while staff were moving, multitasking, or wearing gloves. We tested voice input as another way to search, update, and act without forcing every request through a keyboard."
+                        "Hospital staff often needed to look up assets while moving, multitasking, or wearing gloves. We tested whether floor nurses could use spoken requests to find assets and update records while they worked."
                       ]
                     },
                     "\n                \n                ",
@@ -2760,7 +2760,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Floor nurses responded well to voice-assisted interaction during one-handed and hands-busy tasks. The experience used prior requests and role-specific language to improve how new commands were understood."
+                        "The system used past requests and role-specific language to interpret new commands and train models. We made room on screen for the interpreted request and the proposed action so users could check both before the system acted."
                       ]
                     },
                     "\n                \n                ",
@@ -2768,15 +2768,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We continued measuring usage and improving the healthcare taxonomy, then extended the same interaction model to industrial customers. The interface stayed explicit about what the system understood and what action it would take. That cost a little extra space on screen during a hands-busy task, and in return people knew what the system had understood before it acted."
-                      ]
-                    },
-                    "\n\n ",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "Logistics customers ultimately showed the strongest adoption, especially cargo handlers, who used voice input to move through requests more quickly. We measured voice usage separately from settings, profile administration, and asset-detail requests. This reinforced the principle that a capability developed in one environment could create value in another when it was built on the same asset and workflow model."
+                        "We refined the healthcare vocabulary based on usage data, then extended voice input to industrial customers. Cargo handlers showed the strongest adoption. We measured voice usage separately from settings, profile administration, and asset-detail requests."
                       ]
                     },
                     "\n                \n",
@@ -2981,7 +2973,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "The redesigned experience, supported by an upgraded backend, got new users to their first alert in under an hour from login. Platform instrumentation helped orchestrate that backend to accelerate alerts for first-time users. We combined our application analytics with contextual interviews to understand adoption, completion, and the quality of the resulting workflows."
+                        "The redesigned experience, supported by an upgraded backend, delivered new users to their first alert in under an hour from login. Platform instrumentation helped orchestrate that backend to accelerate alerts for first-time users. We combined our application analytics with contextual interviews to understand adoption, completion, and the quality of the resulting workflows."
                       ]
                     },
                     "\n            ",
@@ -3007,7 +2999,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We performed high-velocity iterations based on all of our design partner interviews and instrumented platform and app analytics. Our startup cadence let us test and revise live software faster than many customer organizations could move internally."
+                        "We used design partner interviews (Gong) and analytics from the web and mobile apps to decide what to test in each release. We reviewed information architecture with logistics partners, using earlier research to guide critiques and catch operational edge cases."
                       ]
                     },
                     "\n                \n                ",
@@ -3015,15 +3007,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We shared information architecture flows with logistics partners and used earlier research as the starting point for critique. This made customers active design partners and helped the team surface operational edge cases earlier."
-                      ]
-                    },
-                    "\n                \n                ",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "Engineering capacity required clear prioritization. The design team joined product and field application engineering meetings so customer feedback, technical constraints, and experience quality could inform the same roadmap."
+                        "Design joined product and field engineering meetings so customer feedback and technical constraints could inform our unified roadmap."
                       ]
                     },
                     "\n \n                ",
@@ -3041,7 +3025,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Web and mobile software reached design partners early. For mobile testing, we hid tagged assets inside customer facilities and asked field users to locate them with Find My Asset. Observing the search in context revealed issues that would never appear in a conference-room review."
+                        "Design partners tested web and mobile builds early."
                       ]
                     },
                     "\n\n                ",
@@ -3049,7 +3033,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "We set usability baselines, such as time on task for finding an asset, triangulated them with qualitative observations from field sessions, and used the synthesis to prioritize the roadmap."
+                        "For Find My Asset, we hid tagged assets inside customer facilities and asked field users to locate them. We kept observing searches in the field and used what we learned to refine the experience. Over time, teams made the new search workflow part of their day-to-day work."
                       ]
                     },
                     "\n                \n                ",
@@ -3057,7 +3041,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "The product expanded across air freight, healthcare, trucking, fleet operations, and government customers. The hypothesis held. One asset and workflow model, configured by role and tenant, carried the product into each new industry without a rebuild."
+                        "The same product went on to serve air freight, healthcare, trucking, fleet operations, and government customers."
                       ]
                     },
                     "\n            ",
