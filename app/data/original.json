@@ -1822,14 +1822,6 @@
                         "Trackonomy created an IP-protected adhesive sensor that reported location, light and darkness, temperature, and vibration. The multi-tenant platform used that telemetry to give teams one place to view their inventory, track assets in real time, and check each asset’s condition. Alerts flagged issues that needed attention, and AI-assisted triage suggested how to respond."
                       ]
                     },
-                    "\n\n                \n",
-                    {
-                      "tag": "p",
-                      "props": {},
-                      "children": [
-                        "A common telemetry model supported many operational environments."
-                      ]
-                    },
                     "\n                \n ",
                     {
                       "tag": "div",
