@@ -768,8 +768,8 @@
 #project .motion-step-rail span { color:#546568; font-size:13px; line-height:1.35; }
 #project .motion-step-visual { min-width:0; height:clamp(300px,54vw,456px); }
 #project .motion-step-visual video { width:100%; object-fit:cover; object-position:center; }
-#project .ask-demo-stage { container:ask-demo / inline-size; }
-@container ask-demo (min-width:720px) {
+#project .motion-step-demo { container:motion-step-demo / inline-size; }
+@container motion-step-demo (min-width:720px) {
   #project .motion-step-stage { grid-template-columns:minmax(190px,27%) minmax(0,1fr) minmax(190px,27%); }
 }
 
