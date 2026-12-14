@@ -2085,7 +2085,7 @@
                       "tag": "p",
                       "props": {},
                       "children": [
-                        "Before Trackonomy had a design team, engineers built around individual customer requests. I introduced short, recorded interviews with operations leaders and frontline staff, including cargo handlers, warehouse managers, nurses, and procurement teams."
+                        "Before Trackonomy had a design team, engineers built features in response to individual customer requests from the field. When I joined, I established the design practice and introduced field research. Affinity mapping was one of several methods we used to identify recurring problems across customers. We then designed workflow patterns we could reuse in logistics and healthcare. That cut design and engineering rework and reduced the number of variations we had to maintain in production."
                       ]
                     },
                     "\n                \n\n\n            ",
