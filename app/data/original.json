@@ -2199,13 +2199,15 @@
                     "\n                \n                ",
                     {
                       "tag": "p",
-                      "props": {},
+                      "props": {
+                        "className": "trackonomy-pdf-reference"
+                      },
                       "children": [
                         {
-                          "tag": "strong",
+                          "tag": "span",
                           "props": {},
                           "children": [
-                            "Logistics Customer Journey Map:"
+                            "Logistics Customer Journey Map"
                           ]
                         },
                         " ",
@@ -2214,7 +2216,8 @@
                           "props": {
                             "href": "/case-studies/Customer Journey Map.pdf",
                             "target": "_blank",
-                            "rel": "noopener noreferrer"
+                            "rel": "noopener noreferrer",
+                            "aria-label": "View PDF for Logistics Customer Journey Map (opens in a new tab)"
                           },
                           "children": [
                             "View PDF"
@@ -2247,13 +2250,15 @@
                     "\n\n                \n",
                     {
                       "tag": "p",
-                      "props": {},
+                      "props": {
+                        "className": "trackonomy-pdf-reference"
+                      },
                       "children": [
                         {
-                          "tag": "strong",
+                          "tag": "span",
                           "props": {},
                           "children": [
-                            "Healthcare Information Architecture:"
+                            "Healthcare Information Architecture"
                           ]
                         },
                         " ",
@@ -2262,7 +2267,8 @@
                           "props": {
                             "href": "/case-studies/TMX Information Architecture.pdf",
                             "target": "_blank",
-                            "rel": "noopener noreferrer"
+                            "rel": "noopener noreferrer",
+                            "aria-label": "View PDF for Healthcare Information Architecture (opens in a new tab)"
                           },
                           "children": [
                             "View PDF"
