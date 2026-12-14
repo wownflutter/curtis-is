@@ -2212,15 +2212,33 @@
                         },
                         " ",
                         {
-                          "tag": "a",
+                          "tag": "span",
                           "props": {
-                            "href": "/case-studies/Customer Journey Map.pdf",
-                            "target": "_blank",
-                            "rel": "noopener noreferrer",
-                            "aria-label": "View PDF for Logistics Customer Journey Map (opens in a new tab)"
+                            "className": "trackonomy-pdf-link"
                           },
                           "children": [
-                            "View PDF"
+                            {
+                              "tag": "span",
+                              "props": {
+                                "aria-hidden": true
+                              },
+                              "children": [
+                                "-"
+                              ]
+                            },
+                            " ",
+                            {
+                              "tag": "a",
+                              "props": {
+                                "href": "/case-studies/Customer Journey Map.pdf",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "aria-label": "View PDF for Logistics Customer Journey Map (opens in a new tab)"
+                              },
+                              "children": [
+                                "View PDF"
+                              ]
+                            }
                           ]
                         }
                       ]
@@ -2263,15 +2281,33 @@
                         },
                         " ",
                         {
-                          "tag": "a",
+                          "tag": "span",
                           "props": {
-                            "href": "/case-studies/TMX Information Architecture.pdf",
-                            "target": "_blank",
-                            "rel": "noopener noreferrer",
-                            "aria-label": "View PDF for Healthcare Information Architecture (opens in a new tab)"
+                            "className": "trackonomy-pdf-link"
                           },
                           "children": [
-                            "View PDF"
+                            {
+                              "tag": "span",
+                              "props": {
+                                "aria-hidden": true
+                              },
+                              "children": [
+                                "-"
+                              ]
+                            },
+                            " ",
+                            {
+                              "tag": "a",
+                              "props": {
+                                "href": "/case-studies/TMX Information Architecture.pdf",
+                                "target": "_blank",
+                                "rel": "noopener noreferrer",
+                                "aria-label": "View PDF for Healthcare Information Architecture (opens in a new tab)"
+                              },
+                              "children": [
+                                "View PDF"
+                              ]
+                            }
                           ]
                         }
                       ]

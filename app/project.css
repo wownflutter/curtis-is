@@ -934,16 +934,18 @@
   display:flex;
   flex-wrap:wrap;
   align-items:baseline;
-  gap:4px 8px;
+  gap:4px 6px;
   color:#62676d;
 }
-#project .trackonomy-pdf-reference > a {
-  color:#536981;
+#project .trackonomy-pdf-link {
   white-space:nowrap;
+}
+#project .trackonomy-pdf-link > a {
+  color:#536981;
   text-decoration:none;
   text-decoration-thickness:1px;
   text-underline-offset:.27em;
 }
-#project .trackonomy-pdf-reference > a:is(:hover,:focus-visible) {
+#project .trackonomy-pdf-link > a:is(:hover,:focus-visible) {
   text-decoration-line:underline;
 }
