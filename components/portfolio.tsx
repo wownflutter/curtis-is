@@ -305,7 +305,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
       {playback.waiting&&<span role="status">Buffering</span>}
     </div>
   </div>:null;
-  if(motionDescription||motionHeading)return <figure className={`motion-prototype-stage${isRemediation?' motion-prototype-dark remediation-motion':''}`}>
+  if(motionDescription||motionHeading)return <figure className={`motion-prototype-stage${isRemediation?' motion-prototype-dark remediation-motion':''}${isVoiceDemo?' ask-demo-stage':''}`}>
     <figcaption className="motion-prototype-caption">
       <span className="motion-caption-eyebrow"><Play aria-hidden="true" fill="currentColor" />{motionHeading.label} / Motion demo</span>
       <strong className="motion-caption-title">{motionHeading.title}</strong>
