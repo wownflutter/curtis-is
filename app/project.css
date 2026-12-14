@@ -725,6 +725,56 @@
 #project .motion-prototype-dark .motion-playback-track>span{background:#dedede;}
 #project .motion-prototype-dark .motion-video-controls button{border-color:#777;color:#85bedb;}
 
+#project .find-my-asset-stage {
+  display:grid;
+  grid-template-columns:minmax(190px,27%) minmax(0,1fr);
+  align-items:start;
+  gap:clamp(12px,2vw,24px);
+  padding:clamp(12px,2.2vw,24px);
+  border:1px solid #e9eeee;
+  background:#fdfdfd;
+}
+#project .find-my-asset-steps {
+  display:grid;
+  gap:12px;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+#project .find-my-asset-steps > li { margin:0; padding:0; }
+#project .find-my-asset-steps button {
+  display:grid;
+  gap:3px;
+  width:100%;
+  min-height:52px;
+  padding:5px 7px 5px 12px;
+  border:0;
+  border-inline-start:2px solid #d6dedf;
+  background:transparent;
+  color:#1c2a2d;
+  font:inherit;
+  text-align:start;
+  cursor:pointer;
+}
+#project .find-my-asset-steps button:disabled { cursor:default; }
+#project .find-my-asset-steps button:not(:disabled):hover { background:#eef5f4; }
+#project .find-my-asset-steps button:focus-visible { outline:2px solid #287c7a; outline-offset:3px; }
+#project .find-my-asset-steps button[aria-current="step"] {
+  border-inline-start:3px solid #216a70;
+  padding-inline-start:11px;
+}
+#project .find-my-asset-steps strong { font-size:clamp(14px,2vw,17px); font-weight:600; line-height:1.25; }
+#project .find-my-asset-steps button[aria-current="step"] strong { color:#216a70; font-weight:700; }
+#project .find-my-asset-steps span { color:#546568; font-size:13px; line-height:1.35; }
+#project .find-my-asset-visual { min-width:0; height:clamp(300px,54vw,456px); }
+#project .find-my-asset-visual video { width:100%; object-fit:cover; object-position:center; }
+@media (max-width:560px) {
+  #project .find-my-asset-stage { grid-template-columns:minmax(0,1fr); }
+  #project .find-my-asset-steps { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  #project .find-my-asset-steps button { min-height:65px; }
+  #project .find-my-asset-visual { height:clamp(260px,72vw,365px); }
+}
+
 #project .screen-story{margin:48px 0 0;padding:0;}
 #project .screen-story>p{margin:0 0 20px;padding:0;}
 #project .screen-story .screen-story-media{margin:0;padding:0;}
