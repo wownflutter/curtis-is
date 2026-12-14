@@ -930,7 +930,20 @@
 /* Hairline frame so the white app screen doesn't blend into the page. */
 #project video[data-framed]{border:1px solid #e1e4e8 !important;box-sizing:border-box;}
 
-/* Trackonomy PDF links read as links. */
-#project a[href*="Customer Journey Map.pdf"], #project a[href*="TMX Information Architecture.pdf"] { color:#1a60d6; text-decoration:underline; text-underline-offset:3px; }
-#project a[href*="Customer Journey Map.pdf"]:hover, #project a[href*="TMX Information Architecture.pdf"]:hover,
-#project a[href*="Customer Journey Map.pdf"]:focus-visible, #project a[href*="TMX Information Architecture.pdf"]:focus-visible { color:#124aa8; }
+#project .trackonomy-refresh .trackonomy-pdf-reference {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:4px 8px;
+  color:#62676d;
+}
+#project .trackonomy-pdf-reference > a {
+  color:#536981;
+  white-space:nowrap;
+  text-decoration:none;
+  text-decoration-thickness:1px;
+  text-underline-offset:.27em;
+}
+#project .trackonomy-pdf-reference > a:is(:hover,:focus-visible) {
+  text-decoration-line:underline;
+}
