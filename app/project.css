@@ -725,7 +725,7 @@
 #project .motion-prototype-dark .motion-playback-track>span{background:#dedede;}
 #project .motion-prototype-dark .motion-video-controls button{border-color:#777;color:#85bedb;}
 
-#project .find-my-asset-stage {
+#project .motion-step-stage {
   display:grid;
   grid-template-columns:minmax(190px,27%) minmax(0,1fr);
   align-items:start;
@@ -734,15 +734,15 @@
   border:1px solid #e9eeee;
   background:#fdfdfd;
 }
-#project .find-my-asset-steps {
+#project .motion-step-rail {
   display:grid;
   gap:12px;
   margin:0;
   padding:0;
   list-style:none;
 }
-#project .find-my-asset-steps > li { margin:0; padding:0; }
-#project .find-my-asset-steps button {
+#project .motion-step-rail > li { margin:0; padding:0; }
+#project .motion-step-rail button {
   display:grid;
   gap:3px;
   width:100%;
@@ -756,23 +756,23 @@
   text-align:start;
   cursor:pointer;
 }
-#project .find-my-asset-steps button:disabled { cursor:default; }
-#project .find-my-asset-steps button:not(:disabled):hover { background:#eef5f4; }
-#project .find-my-asset-steps button:focus-visible { outline:2px solid #287c7a; outline-offset:3px; }
-#project .find-my-asset-steps button[aria-current="step"] {
+#project .motion-step-rail button:disabled { cursor:default; }
+#project .motion-step-rail button:not(:disabled):hover { background:#eef5f4; }
+#project .motion-step-rail button:focus-visible { outline:2px solid #287c7a; outline-offset:3px; }
+#project .motion-step-rail button[aria-current="step"] {
   border-inline-start:3px solid #216a70;
   padding-inline-start:11px;
 }
-#project .find-my-asset-steps strong { font-size:clamp(14px,2vw,17px); font-weight:600; line-height:1.25; }
-#project .find-my-asset-steps button[aria-current="step"] strong { color:#216a70; font-weight:700; }
-#project .find-my-asset-steps span { color:#546568; font-size:13px; line-height:1.35; }
-#project .find-my-asset-visual { min-width:0; height:clamp(300px,54vw,456px); }
-#project .find-my-asset-visual video { width:100%; object-fit:cover; object-position:center; }
+#project .motion-step-rail strong { font-size:clamp(14px,2vw,17px); font-weight:600; line-height:1.25; }
+#project .motion-step-rail button[aria-current="step"] strong { color:#216a70; font-weight:700; }
+#project .motion-step-rail span { color:#546568; font-size:13px; line-height:1.35; }
+#project .motion-step-visual { min-width:0; height:clamp(300px,54vw,456px); }
+#project .motion-step-visual video { width:100%; object-fit:cover; object-position:center; }
 @media (max-width:560px) {
-  #project .find-my-asset-stage { grid-template-columns:minmax(0,1fr); }
-  #project .find-my-asset-steps { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
-  #project .find-my-asset-steps button { min-height:65px; }
-  #project .find-my-asset-visual { height:clamp(260px,72vw,365px); }
+  #project .motion-step-stage { grid-template-columns:minmax(0,1fr); }
+  #project .motion-step-rail { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  #project .motion-step-rail button { min-height:65px; }
+  #project .motion-step-visual { height:clamp(260px,72vw,365px); }
 }
 
 #project .screen-story{margin:48px 0 0;padding:0;}

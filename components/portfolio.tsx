@@ -66,18 +66,36 @@ const designSystemSequences:Record<string,number[]>={
   '/case-studies/or-ds.mp4':[0,3],
 };
 
-const findMyAssetSteps = [
-  {start: 0, title: 'Check the map', description: 'See the shipment’s last known location'},
-  {start: 4, title: 'Follow area guidance', description: 'Head to customs area 5E'},
-  {start: 8.6, title: 'Pinpoint the asset', description: 'Use Bluetooth proximity rings'},
-  {start: 20.8, title: 'Verify the asset', description: 'Scan the tape’s QR code'},
-];
+const motionStepRails: Partial<Record<string, {
+  label: string;
+  steps: {start: number; title: string; description: string}[];
+}>> = {
+  '/case-studies/tr-fma-animation.mp4': {
+    label: 'Find My Asset video steps',
+    steps: [
+      {start: 0, title: 'Check the map', description: 'See the shipment’s last known location'},
+      {start: 4, title: 'Follow area guidance', description: 'Head to customs area 5E'},
+      {start: 8.6, title: 'Pinpoint the asset', description: 'Use Bluetooth proximity rings'},
+      {start: 20.8, title: 'Verify the asset', description: 'Scan the tape’s QR code'},
+    ],
+  },
+  '/case-studies/uh-nlp.mp4': {
+    label: 'Ask video steps',
+    steps: [
+      {start: 0, title: 'Sign in', description: 'Use Face ID'},
+      {start: 5.4, title: 'Select your role', description: 'Say “Floor nurse”'},
+      {start: 12.8, title: 'Ask by voice', description: 'Request a Kangaroo pump'},
+      {start: 19.9, title: 'Review the location', description: 'See the floor plan and asset summary'},
+    ],
+  },
+};
 
 function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,unknown>;nodeChildren:ContentNode[];keyName:string}) {
   const ref=useRef<HTMLVideoElement>(null);
   const glanceRef=useRef<HTMLSpanElement>(null);
   const sequenceRef=useRef<HTMLSpanElement>(null);
   const source=videoSource(nodeChildren);
+  const stepRail = motionStepRails[source];
   const hasSoundControl=source==='/case-studies/tr-st.mp4';
   const isFindMyAsset=source==='/case-studies/tr-fma-animation.mp4';
   const isVoiceDemo=source==='/case-studies/uh-nlp.mp4';
@@ -249,20 +267,18 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
 
   const videoStyle = attributes.style as CSSProperties | undefined;
   const video=<video {...attributes} data-framed={isInsightsDemo?'true':undefined} ref={ref} autoPlay={false} preload="metadata" poster={poster}
-    style={isFindMyAsset ? {...videoStyle, height: '100%'} : videoStyle}
+    style={stepRail ? {...videoStyle, height: '100%'} : videoStyle}
     muted={hasSoundControl ? !soundOn : attributes.muted===true}>
     {renderChildren(renderedChildren,keyName)}
   </video>;
-  const activeFindStep = isFindMyAsset
-    ? findMyAssetSteps.findLastIndex(step => playback.time + 0.02 >= step.start)
-    : -1;
+  const activeStep = stepRail?.steps.findLastIndex(step => playback.time + 0.02 >= step.start) ?? -1;
   const progress=playback.duration ? playback.time/playback.duration*100 : 0;
   const playbackControls=showPlayback?<div className={`motion-playback motion-video-controls${hasSeekControl?' motion-video-controls-interactive':''}`} aria-label="Video playback controls">
     {hasSeekControl?
       <input className="motion-playback-seek" type="range" aria-label="Seek video"
         aria-valuetext={`${formatTime(playback.time)} of ${formatTime(playback.duration)}`}
-        min={0} max={playback.duration} step={isFindMyAsset ? 0.1 : 1}
-        value={isFindMyAsset ? playback.time : Math.floor(playback.time)} disabled={!playback.duration}
+        min={0} max={playback.duration} step={stepRail ? 0.1 : 1}
+        value={stepRail ? playback.time : Math.floor(playback.time)} disabled={!playback.duration}
         style={{'--seek-progress':`${progress}%`} as CSSProperties}
         onChange={event => seekTo(event.currentTarget.valueAsNumber)} />:
       <div className="motion-playback-track" role="progressbar" aria-label="Video progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress)}>
@@ -295,15 +311,15 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
       <strong className="motion-caption-title">{motionHeading.title}</strong>
       {motionDescription&&<span className="motion-caption-description">{motionDescription}</span>}
     </figcaption>
-    {isFindMyAsset ? (
-      <div className="find-my-asset-stage">
-        <nav aria-label="Find My Asset video steps">
-          <ol className="find-my-asset-steps">
-            {findMyAssetSteps.map((step, index) => (
+    {stepRail ? (
+      <div className="motion-step-stage">
+        <nav aria-label={stepRail.label}>
+          <ol className="motion-step-rail">
+            {stepRail.steps.map((step, index) => (
               <li key={step.start}>
                 <button
                   type="button"
-                  aria-current={index === activeFindStep ? 'step' : undefined}
+                  aria-current={index === activeStep ? 'step' : undefined}
                   disabled={!playback.duration}
                   onClick={() => seekTo(step.start)}
                 >
@@ -314,7 +330,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
             ))}
           </ol>
         </nav>
-        <div className="find-my-asset-visual">{video}</div>
+        <div className="motion-step-visual">{video}</div>
       </div>
     ) : video}
     {playbackControls}
