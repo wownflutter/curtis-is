@@ -2507,7 +2507,7 @@
                           "tag": "p",
                           "props": {},
                           "children": [
-                            "A natural-language query creates filters that narrow the shipment map to a hub. A tooltip breaks down that hub’s shipments by risk level. In the product, selecting a priority exception filters the map to the matching assets."
+                            "A natural-language query applies filters to focus the shipment map on a specific hub. A tooltip shows how many shipments fall into each risk level. Operators can click a count to review the underlying shipment details."
                           ]
                         },
                         {
