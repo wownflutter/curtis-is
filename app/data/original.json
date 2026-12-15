@@ -2504,13 +2504,6 @@
                       },
                       "children": [
                         {
-                          "tag": "p",
-                          "props": {},
-                          "children": [
-                            "A natural-language query applies filters to focus the shipment map on a specific hub. A tooltip shows how many shipments fall into each risk level. Operators can click a count to review the underlying shipment details."
-                          ]
-                        },
-                        {
                           "tag": "div",
                           "props": {
                             "className": "screen-story-media"

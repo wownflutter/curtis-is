@@ -131,7 +131,7 @@ function MediaVideo({attributes,nodeChildren,keyName}:{attributes:Record<string,
     '/case-studies/cont-ai-review.mp4':'Review the evidence, refine the suggested code, and approve a pull request for code review.',
     '/case-studies/tr-activity-stream.mp4':'AI detects an anomaly, opens a support ticket, and drafts a message for the triage and support team.',
     '/case-studies/tr-fma-animation.mp4':'Location guidance narrows to a precise search, supported by sound and haptic feedback.',
-    '/case-studies/tr-insights-animation.mp4':"Gold, Platinum, and Diamond identified different Smart Tape sensor types in the asset filters. The adhesive strips came in pairs. Tearing a pair apart activated both sensors.",
+    '/case-studies/tr-insights-animation.mp4':<>Gold, Platinum, and Diamond identified different Smart Tape sensor types in the asset filters. The adhesive strips came in pairs. Tearing a pair apart activated both sensors.<span className="motion-caption-more">A natural-language query applies filters to focus the shipment map on a specific hub. A tooltip shows how many shipments fall into each risk level. Operators can click a count to review the underlying shipment details.</span></>,
     '/case-studies/or-ml-recommendation.mp4':'The ML recommendation opens with the factors behind the ranking. The analyst accepts it, the case is assigned, and the next finding opens.',
     '/case-studies/or-tour.mp4':'A five-step tour introduces discovery, classification, monitoring, and protection, and can be replayed from any page.',
     '/case-studies/uh-nlp.mp4':<>
