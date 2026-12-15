@@ -950,3 +950,10 @@
 #project .trackonomy-pdf-link > a:is(:hover,:focus-visible) {
   text-decoration-line:underline;
 }
+
+#project .asset-ring-wrap{position:relative;line-height:0;}
+#project .asset-ring-pulse{position:absolute;left:57.08%;top:68.92%;width:4.167%;aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;}
+#project .asset-ring-pulse i{position:absolute;inset:0;border-radius:50%;border:1px solid #2f6fe4;background:rgba(47,111,228,.08);opacity:0;animation:asset-ring-pulse 4.2s linear infinite;}
+#project .asset-ring-pulse i:nth-child(2){animation-delay:1.4s;}
+#project .asset-ring-pulse i:nth-child(3){animation-delay:2.8s;}
+@keyframes asset-ring-pulse{0%{transform:scale(1);opacity:.32;}100%{transform:scale(2.1);opacity:0;}}

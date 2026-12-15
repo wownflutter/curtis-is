@@ -1012,6 +1012,7 @@ function render(node:ContentNode, key:string):ReactNode {
   if (tag === 'img' && props.src === '/case-studies/jasper-legacy@2x.png') {
     return <JasperLegacySnapshot key={key} attributes={props} />;
   }
+  if (tag === 'img' && props.src === '/case-studies/tr-sensor-details@2x.webp') { const {key:_unusedKey,...attributes}=props; return <div key={key} className="asset-ring-wrap"><MediaImage attributes={attributes} /><span className="asset-ring-pulse" aria-hidden="true"><i /><i /><i /></span></div>; }
   if (tag === 'img') { const {key:_unusedKey,...attributes}=props; return <MediaImage key={key} attributes={attributes} />; }
   if (tag === 'video') { const {key:_unusedKey,...attributes}=props; return <MediaVideo key={key} keyName={key} attributes={attributes} nodeChildren={node.children} />; }
   if (id==='project-title' && /^h[1-6]$/.test(tag)) {
