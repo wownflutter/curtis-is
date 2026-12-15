@@ -1807,7 +1807,7 @@
                 "className": "container row"
               },
               "children": [
-                    "\n            ",
+                "\n            ",
                 {
                   "tag": "div",
                   "props": {
@@ -3011,7 +3011,7 @@
                         "The redesigned experience, supported by an upgraded backend, delivered new users to their first alert in under an hour from login."
                       ]
                     },
-                    "\n            ",
+                    "\n",
                     {
                       "tag": "p",
                       "props": {},
@@ -4830,7 +4830,7 @@
                 "className": "container row"
               },
               "children": [
-                    "\n            ",
+                "\n            ",
                 {
                   "tag": "div",
                   "props": {
@@ -6220,7 +6220,7 @@
                 "className": "container row"
               },
               "children": [
-                    "\n            ",
+                "\n            ",
                 {
                   "tag": "div",
                   "props": {
@@ -7127,7 +7127,7 @@
                 "className": "container row"
               },
               "children": [
-                    "\n            ",
+                "\n            ",
                 {
                   "tag": "div",
                   "props": {
@@ -7978,7 +7978,7 @@
                 "className": "container row"
               },
               "children": [
-                    "\n            ",
+                "\n            ",
                 {
                   "tag": "div",
                   "props": {
@@ -8195,7 +8195,7 @@
                 "className": "container row"
               },
               "children": [
-                    "\n            ",
+                "\n            ",
                 {
                   "tag": "div",
                   "props": {
@@ -9026,7 +9026,7 @@
                 "className": "container row"
               },
               "children": [
-                    "\n            ",
+                "\n            ",
                 {
                   "tag": "div",
                   "props": {
@@ -9222,7 +9222,7 @@
                 "className": "container row"
               },
               "children": [
-                    "\n            ",
+                "\n            ",
                 {
                   "tag": "div",
                   "props": {
@@ -9548,7 +9548,7 @@
                 "className": "container row"
               },
               "children": [
-                    "\n            ",
+                "\n            ",
                 {
                   "tag": "div",
                   "props": {
