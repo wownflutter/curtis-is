@@ -955,4 +955,4 @@
 #project .asset-ring-pulse{position:absolute;left:57.08%;top:68.92%;width:4.167%;aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;}
 #project .asset-ring-pulse i{position:absolute;inset:0;border-radius:50%;border:1px solid #2f6fe4;background:rgba(47,111,228,.2);opacity:0;animation:asset-ring-pulse 5.74s linear infinite;}
 #project .asset-ring-pulse i:nth-child(2){animation-delay:2.87s;}
-@keyframes asset-ring-pulse{0%{transform:scale(1);opacity:0;}3.5%{transform:scale(1.12);opacity:.38;}58.9%{transform:scale(3);opacity:0;}100%{transform:scale(3);opacity:0;}}
+@keyframes asset-ring-pulse{0%{transform:scale(1);opacity:0;}3.5%{transform:scale(1.12);opacity:.41;}58.9%{transform:scale(3);opacity:0;}100%{transform:scale(3);opacity:0;}}
