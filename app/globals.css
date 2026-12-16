@@ -310,28 +310,8 @@
   .signal-concept #team .career-proof-strip { gap:16px; }
 }
 @media(max-width:600px) {
-  /* Mobile hero: keep the pyramid and upturned faces in the top half, and give the headline a calm, darkened band to sit on. */
-  .signal-concept #header {
-    background-attachment:scroll;
-    background-position:32% 30%;
-    background-size:auto 118%;
-  }
-  .signal-concept #header::before {
-    background:linear-gradient(180deg,rgba(8,10,14,.18) 0%,rgba(8,10,14,.05) 28%,rgba(8,10,14,.62) 58%,rgba(8,10,14,.9) 100%);
-  }
-  .signal-concept #intro {
-    top:calc(100svh - max(36px,env(safe-area-inset-bottom)));
-    transform:translate(-50%,-100%);
-    width:calc(100% - 48px);
-  }
-  .signal-concept #intro h1 {
-    font-size:clamp(28px,8vw,34px);
-    line-height:1.18;
-    text-align:left;
-    text-wrap:balance;
-    margin-bottom:12px;
-  }
-  .signal-concept #intro #explore { text-align:left; }
+  .signal-concept #header { background-attachment:scroll; }
+  .signal-concept #intro h1 { font-size:clamp(32px,9.5vw,38px); line-height:1.2; }
   .signal-concept #team { padding-top:64px; }
   .signal-concept #team .process-introduction {
     gap:18px;
