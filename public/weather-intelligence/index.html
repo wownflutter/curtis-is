@@ -29,7 +29,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 .tour-step[aria-current=step]:hover{border-left-color:#2368d6}
 .tour-viewport{position:relative;min-width:0;overflow:hidden;aspect-ratio:1366/1000;background:#fff;box-shadow:0 5px 17px #1b28301e;isolation:isolate}
 .tour-image{position:absolute;inset:0 0 auto;width:100%;height:auto;max-width:none;display:block;will-change:transform;user-select:none;pointer-events:none}
-.tour-image.reveal{animation:tour-screen-in .22s ease-out both}
+.tour-hover-image{position:absolute;inset:0 0 auto;width:100%;height:auto;max-width:none;opacity:0;transition:opacity .18s ease-out;pointer-events:none;user-select:none;will-change:opacity,transform;z-index:2}.tour-image.reveal{animation:tour-screen-in .22s ease-out both}
 @keyframes tour-screen-in{from{opacity:.6}to{opacity:1}}
 .tour-cursor,.tour-pulse{position:absolute;top:0;left:0;pointer-events:none;z-index:3;will-change:transform;opacity:0}
 .tour-cursor{width:20px;height:26px;filter:drop-shadow(0px 1px 1px #0005);transform-origin:2px 2px}
@@ -48,7 +48,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 .tour-transport .play[aria-pressed=true] .play-icon{width:9px;height:11px;background:linear-gradient(to right,currentColor 0 33%,transparent 33% 66%,currentColor 66% 100%);clip-path:none}
 .play-icon{width:9px;height:11px;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
 @media(max-width:740px){.tour-theatre{grid-template-columns:1fr;gap:13px;padding:14px}.motion-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}.tour-step{padding:2px 5px 3px 8px}.tour-step strong{font-size:15px;margin-bottom:2px}.tour-step span{font-size:12px}.tour-caption p{font-size:14px}.tour-cursor{width:17px;height:22px}.tour-transport{gap:8px}.tour-transport button{min-width:104px;padding:8px 10px}.tour-transport .replay{min-width:0}}
-@media(prefers-reduced-motion:reduce){.tour-image.reveal{animation:none}.tour-step{transition:none}}
+@media(prefers-reduced-motion:reduce){.tour-image.reveal{animation:none}.tour-step,.tour-hover-image{transition:none}}
 .sources{border-top:1px solid var(--rule);padding-top:20px;margin-top:36px;font-size:13px;line-height:1.65;color:#526269}.sources p{font-size:13px}.sources a{font-weight:500}
 @media(max-width:700px){.case{width:calc(100% - 40px);padding:42px 0 56px}h1{font-size:28px}.tags{margin-bottom:42px}.glance{padding:0;margin-bottom:44px}.glance .intro{font-size:19px;margin-bottom:28px}.glance dl,.subjects{grid-template-columns:1fr;gap:26px}.metrics{grid-template-columns:1fr;gap:22px}.metric strong{font-size:46px}.hero img{min-height:150px;object-fit:cover;object-position:56% center}}
 
@@ -107,24 +107,26 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     <nav class="motion-steps" aria-label="Walkthrough steps">
       <button type="button" class="tour-step" aria-current="step" data-step="0"><strong>Briefing</strong><span>Identify the freeze risk</span></button>
       <button type="button" class="tour-step" data-step="1"><strong>Risk map</strong><span>Find affected blocks</span></button>
-      <button type="button" class="tour-step" data-step="2"><strong>Forecast detail</strong><span>Review the threshold</span></button>
-      <button type="button" class="tour-step" data-step="3"><strong>Forecast evidence</strong><span>Understand the recommendation</span></button>
+      <button type="button" class="tour-step" data-step="2"><strong>Block detail</strong><span>Inspect the selected orchard</span></button>
+      <button type="button" class="tour-step" data-step="3"><strong>Forecast detail</strong><span>Review the threshold</span></button>
+      <button type="button" class="tour-step" data-step="4"><strong>Forecast evidence</strong><span>Understand the recommendation</span></button>
     </nav>
     <div class="tour-viewport">
       <img class="tour-image" src="assets/semios-overview.png" width="1366" height="1000" alt="Semios overview with severe frost briefing">
+      <img class="tour-hover-image" src="assets/semios-overview-hover.png" width="1366" height="1000" alt="" aria-hidden="true">
       <div class="tour-pulse" aria-hidden="true"></div>
       <div class="tour-cursor" aria-hidden="true"></div>
     </div>
   </div>
   <div class="tour-caption">
-    <h3 class="step-title">Recognize the risk.</h3><span class="tour-count">1 of 4</span>
+    <h3 class="step-title">Recognize the risk.</h3><span class="tour-count">1 of 5</span>
     <p class="step-description">The AI briefing brings the upcoming hard-freeze window and vulnerable orchard blocks into focus.</p>
   </div>
   <div class="tour-transport tour-controls">
     <button class="play" type="button" aria-pressed="false"><span class="play-icon" aria-hidden="true"></span><span class="play-label">Play</span></button>
     <button class="replay" type="button" aria-label="Restart walkthrough">Restart</button>
-    <progress class="tour-progress" value="0" max="26700" aria-label="Walkthrough playback progress"></progress>
-    <span class="tour-time" aria-hidden="true">0:00 / 0:27</span>
+    <progress class="tour-progress" value="0" max="36600" aria-label="Walkthrough playback progress"></progress>
+    <span class="tour-time" aria-hidden="true">0:00 / 0:37</span>
   </div>
 </div>
 <h2>Weather intelligence - A scalable, flexible service for connected operations</h2>
@@ -143,7 +145,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 </div>
 <p class="note">Illustrative validation targets. No claimed agricultural savings, outage reductions or measured product results.</p>
 </section>
-<footer class="sources"><p>Tools: Figma, AI-assisted prototyping and front-end development.</p><p><a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4277-1155" target="_blank" rel="noopener noreferrer">Semios designs</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4355-1155" target="_blank" rel="noopener noreferrer">Utility design exploration</a></p></footer>
+<footer class="sources"><p>Tools: Figma, AI-assisted prototyping and front-end development.</p><p><a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4277-1155" target="_blank" rel="noopener noreferrer">Semios designs</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4355-1155" target="_blank" rel="noopener noreferrer">Utility design exploration</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4375-184" target="_blank" rel="noopener noreferrer">Walkthrough tooltip states</a></p></footer>
 </article>
 </main>
 <script>
@@ -151,26 +153,39 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   const root = document.querySelector('#semios-motion');
   if (!root) return;
   const steps = [
-    { file:'semios-overview', height:1000, duration:5600, title:'Recognize the risk.',
-      desc:'The AI briefing highlights the coming hard freeze and vulnerable orchard blocks. The operator asks which blocks will fall below the crop threshold.',
-      alt:'Semios overview with severe frost briefing',
-      points:[[0,142,73,0],[500,142,73,0],[1500,340,267,0],[2500,340,267,0],[3400,751,263,0],[3900,751,263,0],[4900,850,155,0],[5600,850,155,0]], click:5050 },
-    { file:'semios-risk', height:1347, duration:7600, title:'Find the affected blocks.',
-      desc:'The query narrows the map to 14 vulnerable blocks. Examine the geographic exposure and select Exeter Mandarin Block 12 for detailed forecasting.',
-      alt:'Semios risk map and docked natural language results',
-      points:[[0,850,155,0],[450,850,155,0],[1450,256,246,0],[2300,256,246,0],[3300,692,489,0],[4100,692,489,0],[4800,552,691,145],[5300,552,691,145],[6500,260,321,0],[7600,260,321,0]], click:7000 },
-    { file:'semios-forecast', height:963, duration:6300, title:'Inspect the threshold.',
-      desc:'The forecast compares a 62% damage probability with the 50% action threshold, including the expected time below 28°F. Inspect why the forecast is elevated.',
-      alt:'Semios forecast detail showing damage probability and action threshold',
-      points:[[0,260,321,0],[450,260,321,0],[1450,220,278,0],[2250,220,278,0],[3400,516,413,0],[4200,516,413,0],[5500,816,592,0],[6300,816,592,0]], click:5750 },
-    { file:'semios-explanation', height:1122, duration:7200, title:'Understand the recommendation.',
-      desc:'The explanation connects the forecast to frost drivers, ensemble confidence and in-field observations. The operator uses the evidence to judge the recommendation.',
-      alt:'Semios forecast explanation panel',
-      points:[[0,816,592,0],[450,816,592,0],[1500,752,113,0],[2400,752,113,0],[3500,806,371,0],[4200,806,371,0],[5250,779,538,0],[5850,779,538,0],[6750,753,623,77],[7200,753,623,77]] }
+    { rail:0,file:'semios-overview',hover:'semios-overview-hover',hoverWindow:[2750,4650],height:1000,duration:6900,title:'Recognize the risk.',
+      desc:'The AI briefing highlights the coming hard freeze; check the model run and freshness, then open the risk map.',
+      alt:'Semios overview with hard-freeze briefing and model update',
+      hoverAlt:'Tooltip: Model run and freshness. 12Z is the UTC model cycle; data was updated six minutes ago.',
+      points:[[0,142,73,0],[450,142,73,0],[1350,340,267,0],[1950,340,267,0],[2750,791,116,0],[4650,791,116,0],[6100,230,394,0],[6900,230,394,0]],click:6380 },
+    { rail:1,file:'semios-risk-dismissed-clean',hover:'semios-risk-dismissed',hoverWindow:[1450,2800],height:1347,duration:4300,title:'Find the affected blocks.',
+      desc:'The full map shows the geographic extent of the freeze. Hover a point to inspect it, then expand the answer to see the matching blocks.',
+      alt:'Freeze-risk map with the query result rail dismissed',
+      hoverAlt:'Map tooltip: Exeter Mandarin Block 12, 24 degrees Fahrenheit low Thursday at 5 AM, high risk, 38 acres.',
+      points:[[0,230,394,0],[350,230,394,0],[1450,583,345,0],[2800,583,345,0],[3600,600,191,0],[4300,600,191,0]],click:3850 },
+    { rail:1,file:'semios-risk-clean',hover:'semios-risk',hoverWindow:[2350,3750],height:1347,duration:5500,title:'Compare the matching blocks.',
+      desc:'The answer rail narrows the territory to 14 vulnerable blocks. Hover the map point, then select Exeter Mandarin Block 12.',
+      alt:'Semios freeze risk map with a docked answer rail and filtered orchard results',
+      hoverAlt:'Map tooltip: Exeter Mandarin Block 12, 24 degrees Fahrenheit low Thursday at 5 AM, high risk, 38 acres.',
+      points:[[0,600,191,0],[350,600,191,0],[1250,256,246,0],[1650,256,246,0],[2350,583,345,0],[3750,583,345,0],[4850,260,321,0],[5500,260,321,0]],click:5050 },
+    { rail:2,file:'semios-risk-detail',height:1347,duration:5400,title:'Inspect the selected orchard block.',
+      desc:'The selected block opens its impact window and local frost forecast in the same rail. Inspect the damage threshold, then choose Open forecast.',
+      alt:'Selected Exeter Mandarin Block 12 with local forecast and impact details in the docked rail',
+      points:[[0,260,321,0],[400,260,321,0],[1500,233,434,0],[2600,233,434,0],[3500,301,548,55],[4100,301,548,55],[4750,325,646,100],[5400,325,646,100]],click:4950 },
+    { rail:3,file:'semios-forecast-clean',hover:'semios-forecast',hoverWindow:[2950,4750],height:963,duration:6500,title:'Inspect the threshold.',
+      desc:'The forecast compares a 62% damage probability with the 50% action threshold. Hover the peak, then inspect why the forecast is elevated.',
+      alt:'Semios forecast detail with ensemble uncertainty and action threshold',
+      hoverAlt:'Chart tooltip: Peak damage probability of 62 percent, Thursday at 5 AM.',
+      points:[[0,325,546,0],[350,325,546,0],[1400,220,278,0],[2050,220,278,0],[2950,516,413,0],[4750,516,413,0],[5700,816,592,0],[6500,816,592,0]],click:6000 },
+    { rail:4,file:'semios-explanation',hover:'semios-explanation-hover',hoverWindow:[4650,6500],height:1122,duration:8000,title:'Understand the recommendation.',
+      desc:'Inspect the drivers and ensemble confidence. The tooltip distinguishes model-member agreement from the probability of crop damage.',
+      alt:'Semios forecast explanation panel with key drivers, model confidence and data sources',
+      hoverAlt:'Ensemble confidence tooltip: 43 of 52 members project below 28°F; this is not the probability of crop damage.',
+      points:[[0,816,592,0],[350,816,592,0],[1400,752,113,0],[2250,752,113,0],[3250,806,371,0],[3750,806,371,0],[4650,779,538,0],[6500,779,538,0],[7450,753,623,77],[8000,753,623,77]] }
   ];
   let total=0;
-  steps.forEach(step=>{step.offset=total;total+=step.duration;const preload=new Image();preload.src='assets/'+step.file+'.png'});
-  const image=root.querySelector('.tour-image'), viewport=root.querySelector('.tour-viewport'), cursor=root.querySelector('.tour-cursor'), pulse=root.querySelector('.tour-pulse');
+  const preloads=[];steps.forEach(step=>{step.offset=total;total+=step.duration;for(const file of [step.file,step.hover].filter(Boolean)){const preload=new Image();preload.src='assets/'+file+'.png';preloads.push(preload)}});
+  const image=root.querySelector('.tour-image'),hoverImage=root.querySelector('.tour-hover-image'), viewport=root.querySelector('.tour-viewport'), cursor=root.querySelector('.tour-cursor'), pulse=root.querySelector('.tour-pulse');
   const buttons=[...root.querySelectorAll('.tour-step')], title=root.querySelector('.step-title'), desc=root.querySelector('.step-description'), count=root.querySelector('.tour-count');
   const play=root.querySelector('.play'), replay=root.querySelector('.replay'), label=root.querySelector('.play-label'), progress=root.querySelector('.tour-progress'), clock=root.querySelector('.tour-time');
   const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -183,9 +198,13 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     index=i;const step=steps[i];
     image.classList.remove('reveal');
     image.src='assets/'+step.file+'.png';image.alt=step.alt;image.height=step.height;
+    hoverImage.style.transition='none';hoverImage.style.opacity='0';hoverImage.height=step.height;
+    if(step.hover){hoverImage.src='assets/'+step.hover+'.png';hoverImage.alt=step.hoverAlt||''}
+    else hoverImage.removeAttribute('src');
+    hoverImage.setAttribute('aria-hidden','true');void hoverImage.offsetWidth;hoverImage.style.transition='';
     if(!reduce.matches){void image.offsetWidth;image.classList.add('reveal')}
-    title.textContent=step.title;desc.textContent=step.desc;count.textContent=(i+1)+' of '+steps.length;
-    buttons.forEach((b,j)=>{if(j===i)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
+    title.textContent=step.title;desc.textContent=step.desc;count.textContent=(step.rail+1)+' of '+buttons.length;
+    buttons.forEach((b,j)=>{if(j===step.rail)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
   }
   function sample(points,t){
     let a=points[0],b=points[points.length-1];
@@ -200,7 +219,11 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     const width=viewport.clientWidth, scale=width/900, height=viewport.clientHeight;
     const point=reduce.matches?step.points[0].slice(1):sample(step.points,local);
     const pan=Math.max(0,Math.min(point[2]*scale,width*step.height/1366-height));
-    image.style.transform='translate3d(0,'+(-pan)+'px,0)';
+    const translate='translate3d(0,'+(-pan)+'px,0)';
+    image.style.transform=translate;hoverImage.style.transform=translate;
+    const hovered=!!step.hoverWindow&&local>=step.hoverWindow[0]&&local<step.hoverWindow[1];
+    hoverImage.style.opacity=hovered?'1':'0';
+    hoverImage.setAttribute('aria-hidden',hovered?'false':'true');
     const x=point[0]*scale,y=point[1]*scale-pan;
     cursor.style.opacity=reduce.matches?'0':'1';
     cursor.style.transform='translate3d('+x+'px,'+y+'px,0)';
@@ -215,7 +238,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   }
   function tick(now){
     if(!playing)return;
-    if(last)elapsed=(elapsed+ Math.min(100,now-last))%total;
+    if(last)elapsed=(elapsed+now-last)%total;
     last=now;render();frame=requestAnimationFrame(tick);
   }
   function begin(){
@@ -227,7 +250,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   }
   function seek(i,manual=true){
     if(manual){manualPaused=true;pause()}
-    i=(i+steps.length)%steps.length;elapsed=steps[i].offset;
+    i=(i+buttons.length)%buttons.length;elapsed=steps.find(s=>s.rail===i).offset;
     render();
   }
   buttons.forEach((b,i)=>b.addEventListener('click',()=>{seek(i)}));
@@ -237,7 +260,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   });
   replay.addEventListener('click',()=>{seek(0,false);manualPaused=false;begin()});
   root.addEventListener('keydown',e=>{
-    if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seek(index+(e.key==='ArrowRight'?1:-1))}
+    if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seek(steps[index].rail+(e.key==='ArrowRight'?1:-1))}
   });
   function visibility(){
     if(document.hidden||!inView)pause();
