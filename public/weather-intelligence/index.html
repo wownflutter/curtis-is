@@ -132,10 +132,34 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <h2>Weather intelligence - A scalable, flexible service for connected operations</h2>
 <p>Weather has different operational consequences across industries, but a shared architecture can support the same progression from forecast to asset exposure to reviewed action. The agricultural experience remains focused on Semios and growers; a utility needs its own vocabulary, navigation and action thresholds.</p>
 <h3>Extending these workflows to electricity distribution: Enexis Netbeheer</h3>
-<p>Enexis, a Dutch electricity and gas distribution network operator, is a <a href="https://www.casestudies.com/company/cisco-jasper/case-study/enexis-netbeheer-customer-case-study" target="_blank" rel="noopener noreferrer">publicly documented Cisco Jasper Control Center customer</a>. Its connected infrastructure provides a relevant industry example for extending the weather intelligence patterns to distribution grid operations. Below are two representative screens from the independent Grid Weather designs, not Enexis product screens.</p>
-<p>Instead of orchard blocks and frost thresholds, the operator reviews the infrastructure exposed to severe winds and the probability of exceeding the operational action level.</p>
-<figure><img class="media" src="assets/grid-risk.png" width="1366" height="1347" alt="Illustrative utility risk map with substations, severe wind conditions and filtered asset results" loading="lazy"><figcaption>Utility weather risk: visualize the forecast against exposed substations and transmission corridors.</figcaption></figure>
-<figure><img class="media" src="assets/grid-forecast.png" width="1366" height="963" alt="Illustrative utility forecast with ensemble probability, action threshold and proposed storm response" loading="lazy"><figcaption>Utility forecast: keep ensemble uncertainty and the operational threshold visible as the operator considers a storm response.</figcaption></figure>
+<p>Enexis, a Dutch electricity and gas distribution network operator, is a <a href="https://www.casestudies.com/company/cisco-jasper/case-study/enexis-netbeheer-customer-case-study" target="_blank" rel="noopener noreferrer">publicly documented Cisco Jasper Control Center customer</a>. Its connected infrastructure provides a relevant industry example for extending the weather intelligence patterns to distribution grid operations. The walkthrough uses the independent Grid Weather designs, not Enexis product screens.</p>
+<p>Instead of orchard blocks and frost thresholds, the operator reviews the infrastructure exposed to severe winds, the probability of exceeding an action level, and a proposed readiness plan.</p>
+<div class="motion" id="grid-motion" data-demo="grid" tabindex="0" aria-label="Animated Grid Weather severe-wind decision walkthrough. Use left or right arrow keys to change steps.">
+  <div class="tour-theatre">
+    <nav class="motion-steps" aria-label="Grid Weather walkthrough steps">
+      <button type="button" class="tour-step" aria-current="step" data-step="0"><strong>Briefing</strong><span>Recognize the wind threat</span></button>
+      <button type="button" class="tour-step" data-step="1"><strong>Risk map</strong><span>Locate exposed substations</span></button>
+      <button type="button" class="tour-step" data-step="2"><strong>Forecast detail</strong><span>Evaluate the action threshold</span></button>
+      <button type="button" class="tour-step" data-step="3"><strong>Storm readiness</strong><span>Review the proposed response</span></button>
+    </nav>
+    <div class="tour-viewport">
+      <img class="tour-image" src="assets/grid-overview.png" width="1366" height="1000" alt="Grid Weather overview with severe-wind briefing">
+      <img class="tour-hover-image" width="1366" height="1000" alt="" aria-hidden="true">
+      <div class="tour-pulse" aria-hidden="true"></div>
+      <div class="tour-cursor" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="tour-caption">
+    <h3 class="step-title">Recognize the threat.</h3><span class="tour-count">1 of 4</span>
+    <p class="step-description">The morning briefing highlights the forecast severe-wind window and potentially exposed grid assets.</p>
+  </div>
+  <div class="tour-transport tour-controls">
+    <button class="play" type="button" aria-pressed="false"><span class="play-icon" aria-hidden="true"></span><span class="play-label">Play</span></button>
+    <button class="replay" type="button" aria-label="Restart Grid Weather walkthrough">Restart</button>
+    <progress class="tour-progress" value="0" max="25900" aria-label="Grid Weather playback progress"></progress>
+    <span class="tour-time" aria-hidden="true">0:00 / 0:26</span>
+  </div>
+</div>
 <p>The same approach to geospatial context, decision support and explainable forecasts can support distinct operational needs without combining two industries into one interface.</p>
 <h2>Impact</h2>
 <p>Across connected operations, the long-term measures are forecast comprehension, correct task completion, actionable lead time and reliable handoffs. A field pilot would establish whether those improvements translate into better operating outcomes.</p>
@@ -145,14 +169,12 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 </div>
 <p class="note">Illustrative validation targets. No claimed agricultural savings, outage reductions or measured product results.</p>
 </section>
-<footer class="sources"><p>Tools: Figma, AI-assisted prototyping and front-end development.</p><p><a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4277-1155" target="_blank" rel="noopener noreferrer">Semios designs</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4355-1155" target="_blank" rel="noopener noreferrer">Utility design exploration</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4375-184" target="_blank" rel="noopener noreferrer">Walkthrough tooltip states</a></p></footer>
+<footer class="sources"><p>Tools: Figma, AI-assisted prototyping and front-end development.</p><p><a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4277-1155" target="_blank" rel="noopener noreferrer">Semios designs</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4355-1155" target="_blank" rel="noopener noreferrer">Utility design exploration</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4375-184" target="_blank" rel="noopener noreferrer">Semios tooltip states</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4377-197" target="_blank" rel="noopener noreferrer">Grid Weather tooltip states</a></p></footer>
 </article>
 </main>
 <script>
 (() => {
-  const root = document.querySelector('#semios-motion');
-  if (!root) return;
-  const steps = [
+  const semiosSteps = [
     { rail:0,file:'semios-overview',hover:'semios-overview-hover',hoverWindow:[2750,4650],height:1000,duration:6900,title:'Recognize the risk.',
       desc:'The AI briefing highlights the coming hard freeze; check the model run and freshness, then open the risk map.',
       alt:'Semios overview with hard-freeze briefing and model update',
@@ -183,6 +205,27 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
       hoverAlt:'Ensemble confidence tooltip: 43 of 52 members project below 28°F; this is not the probability of crop damage.',
       points:[[0,816,592,0],[350,816,592,0],[1400,752,113,0],[2250,752,113,0],[3250,806,371,0],[3750,806,371,0],[4650,779,538,0],[6500,779,538,0],[7450,753,623,77],[8000,753,623,77]] }
   ];
+  const gridSteps = [
+    { rail:0,file:'grid-overview',height:1000,duration:5200,title:'Recognize the threat.',
+      desc:'The morning briefing highlights the forecast severe-wind window and potentially exposed grid assets. Open the risk map to locate them.',
+      alt:'Grid Weather overview with severe-wind briefing, 38 assets at risk and peak forecast gust of 62 mph',
+      points:[[0,142,73,0],[500,142,73,0],[1550,374,267,0],[2450,374,267,0],[3500,717,311,0],[4050,717,311,0],[4700,230,374,0],[5200,230,374,0]],click:4900 },
+    { rail:1,file:'grid-risk-clean',hover:'grid-risk',height:1347,hoverWindow:[2200,4300],duration:8000,title:'Locate exposed infrastructure.',
+      desc:'The map identifies 14 substations that could see gusts of at least 50 mph. Hover Cedar substation 12 to inspect its local peak, review the wind legend and time window, then open the forecast.',
+      alt:'Grid Weather wind-risk map with selected substation and filtered list of exposed assets',
+      hoverAlt:'Map tooltip: Cedar substation 12, 62 mph peak Thursday 5 AM, high risk, 115 kV.',
+      points:[[0,230,374,0],[450,230,374,0],[1300,257,307,0],[1550,257,307,0],[2200,584,343,0],[4300,584,343,0],[5150,798,650,155],[5900,798,650,155],[6500,442,696,200],[7000,442,696,200],[7650,54,148,0],[8000,54,148,0]],click:7800 },
+    { rail:2,file:'grid-forecast-clean',hover:'grid-forecast',height:963,hoverWindow:[2750,4400],duration:6400,title:'Evaluate the operational threshold.',
+      desc:'Compare the 62% gust-risk probability with the 50% action level. Hover the forecast peak, then review the proposed storm plan.',
+      alt:'Grid Weather ensemble forecast chart with uncertainty range, peak probability and action level',
+      hoverAlt:'Forecast chart tooltip: Peak 62% probability of gusts at least 50 mph, Thursday 5 AM.',
+      points:[[0,54,148,0],[450,54,148,0],[1450,218,280,0],[2050,218,280,0],[2750,516,413,0],[4400,516,413,0],[5500,797,150,0],[6400,797,150,0]],click:5780 },
+    { rail:3,file:'grid-storm',height:1000,duration:6300,title:'Review readiness before the storm.',
+      desc:'The readiness plan brings lead time, crew availability, the action threshold and pending approvals into one view. The dispatcher reviews the proposed response before deployment.',
+      alt:'Grid Weather storm readiness plan with checklist, incident timing and dispatcher approval requirement',
+      points:[[0,797,150,0],[500,797,150,0],[1500,413,164,0],[2300,413,164,0],[3300,592,420,0],[4100,592,420,0],[5050,703,383,0],[6300,703,383,0]] }
+  ];
+  function initTour(root,steps) {
   let total=0;
   const preloads=[];steps.forEach(step=>{step.offset=total;total+=step.duration;for(const file of [step.file,step.hover].filter(Boolean)){const preload=new Image();preload.src='assets/'+file+'.png';preloads.push(preload)}});
   const image=root.querySelector('.tour-image'),hoverImage=root.querySelector('.tour-hover-image'), viewport=root.querySelector('.tour-viewport'), cursor=root.querySelector('.tour-cursor'), pulse=root.querySelector('.tour-pulse');
@@ -277,6 +320,8 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   if('ResizeObserver' in window)new ResizeObserver(render).observe(viewport);
   else window.addEventListener('resize',render);
   seek(0,false);
+  }
+  document.querySelectorAll(".motion[data-demo]").forEach(root=>initTour(root,root.dataset.demo==="semios"?semiosSteps:gridSteps));
 })();
 </script>
 </body>
