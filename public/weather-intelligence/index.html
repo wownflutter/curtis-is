@@ -131,36 +131,36 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 </div>
 <h2>Weather intelligence - A scalable, flexible service for connected operations</h2>
 <p>Weather has different operational consequences across industries, but a shared architecture can support the same progression from forecast to asset exposure to reviewed action. The agricultural experience remains focused on Semios and growers; a utility needs its own vocabulary, navigation and action thresholds.</p>
-<h3>Extending these workflows to electricity distribution: Enexis Netbeheer</h3>
+<h3>From forecast to action: electricity distribution</h3>
 <p>Enexis, a Dutch electricity and gas distribution network operator, is a <a href="https://www.casestudies.com/company/cisco-jasper/case-study/enexis-netbeheer-customer-case-study" target="_blank" rel="noopener noreferrer">publicly documented Cisco Jasper Control Center customer</a>. Its connected infrastructure provides a relevant industry example for extending the weather intelligence patterns to distribution grid operations. The walkthrough uses the independent Grid Weather designs, not Enexis product screens.</p>
-<p>Instead of orchard blocks and frost thresholds, the operator reviews the infrastructure exposed to severe winds, the probability of exceeding an action level, and a proposed readiness plan.</p>
-<div class="motion" id="grid-motion" data-demo="grid" tabindex="0" aria-label="Animated Grid Weather severe-wind decision walkthrough. Use left or right arrow keys to change steps.">
+<p>Where the Semios workflow focuses on interpreting weather intelligence, Grid Weather picks up at the operational decision: the action threshold has been exceeded. The objective is to coordinate a timely, human-reviewed response, from storm readiness to proposed crew staging and dispatcher authorization.</p>
+<div class="motion" id="grid-motion" data-demo="grid" tabindex="0" aria-label="Animated Grid Weather operational response walkthrough. Use left or right arrow keys to change steps.">
   <div class="tour-theatre">
     <nav class="motion-steps" aria-label="Grid Weather walkthrough steps">
-      <button type="button" class="tour-step" aria-current="step" data-step="0"><strong>Briefing</strong><span>Recognize the wind threat</span></button>
-      <button type="button" class="tour-step" data-step="1"><strong>Risk map</strong><span>Locate exposed substations</span></button>
-      <button type="button" class="tour-step" data-step="2"><strong>Forecast detail</strong><span>Evaluate the action threshold</span></button>
-      <button type="button" class="tour-step" data-step="3"><strong>Storm readiness</strong><span>Review the proposed response</span></button>
+      <button type="button" class="tour-step" aria-current="step" data-step="0"><strong>Action threshold</strong><span>Identify the response trigger</span></button>
+      <button type="button" class="tour-step" data-step="1"><strong>Storm readiness</strong><span>Review the plan and pending tasks</span></button>
+      <button type="button" class="tour-step" data-step="2"><strong>Crew staging</strong><span>Coordinate teams before impact</span></button>
+      <button type="button" class="tour-step" data-step="3"><strong>Dispatcher review</strong><span>Confirm readiness before approval</span></button>
     </nav>
     <div class="tour-viewport">
-      <img class="tour-image" src="assets/grid-overview.png" width="1366" height="1000" alt="Grid Weather overview with severe-wind briefing">
+      <img class="tour-image" src="assets/grid-forecast-clean.png" width="1366" height="963" alt="Grid Weather action threshold exceeded and proposed storm plan">
       <img class="tour-hover-image" width="1366" height="1000" alt="" aria-hidden="true">
       <div class="tour-pulse" aria-hidden="true"></div>
       <div class="tour-cursor" aria-hidden="true"></div>
     </div>
   </div>
   <div class="tour-caption">
-    <h3 class="step-title">Recognize the threat.</h3><span class="tour-count">1 of 4</span>
-    <p class="step-description">The morning briefing highlights the forecast severe-wind window and potentially exposed grid assets.</p>
+    <h3 class="step-title">Recognize the response trigger.</h3><span class="tour-count">1 of 4</span>
+    <p class="step-description">The forecast exceeds the operational action level. The operator opens the proposed storm plan to review the response.</p>
   </div>
   <div class="tour-transport tour-controls">
     <button class="play" type="button" aria-pressed="false"><span class="play-icon" aria-hidden="true"></span><span class="play-label">Play</span></button>
     <button class="replay" type="button" aria-label="Restart Grid Weather walkthrough">Restart</button>
-    <progress class="tour-progress" value="0" max="25900" aria-label="Grid Weather playback progress"></progress>
-    <span class="tour-time" aria-hidden="true">0:00 / 0:26</span>
+    <progress class="tour-progress" value="0" max="28700" aria-label="Grid Weather playback progress"></progress>
+    <span class="tour-time" aria-hidden="true">0:00 / 0:29</span>
   </div>
 </div>
-<p>The same approach to geospatial context, decision support and explainable forecasts can support distinct operational needs without combining two industries into one interface.</p>
+<p>The design distinguishes a weather-driven recommendation, a proposed assignment and an authorized deployment. The plan remains a draft until a dispatcher verifies safe routes, staging areas and crew availability. This extends the same weather intelligence architecture into a distinct operational workflow without combining two industries into one interface.</p>
 <h2>Impact</h2>
 <p>Across connected operations, the long-term measures are forecast comprehension, correct task completion, actionable lead time and reliable handoffs. A field pilot would establish whether those improvements translate into better operating outcomes.</p>
 <div class="metrics metrics-two">
@@ -206,24 +206,25 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
       points:[[0,816,592,0],[350,816,592,0],[1400,752,113,0],[2250,752,113,0],[3250,806,371,0],[3750,806,371,0],[4650,779,538,0],[6500,779,538,0],[7450,753,623,77],[8000,753,623,77]] }
   ];
   const gridSteps = [
-    { rail:0,file:'grid-overview',height:1000,duration:5200,title:'Recognize the threat.',
-      desc:'The morning briefing highlights the forecast severe-wind window and potentially exposed grid assets. Open the risk map to locate them.',
-      alt:'Grid Weather overview with severe-wind briefing, 38 assets at risk and peak forecast gust of 62 mph',
-      points:[[0,142,73,0],[500,142,73,0],[1550,374,267,0],[2450,374,267,0],[3500,717,311,0],[4050,717,311,0],[4700,230,374,0],[5200,230,374,0]],click:4900 },
-    { rail:1,file:'grid-risk-clean',hover:'grid-risk',height:1347,hoverWindow:[2200,4300],duration:8000,title:'Locate exposed infrastructure.',
-      desc:'The map identifies 14 substations that could see gusts of at least 50 mph. Hover Cedar substation 12 to inspect its local peak, review the wind legend and time window, then open the forecast.',
-      alt:'Grid Weather wind-risk map with selected substation and filtered list of exposed assets',
-      hoverAlt:'Map tooltip: Cedar substation 12, 62 mph peak Thursday 5 AM, high risk, 115 kV.',
-      points:[[0,230,374,0],[450,230,374,0],[1300,257,307,0],[1550,257,307,0],[2200,584,343,0],[4300,584,343,0],[5150,798,650,155],[5900,798,650,155],[6500,442,696,200],[7000,442,696,200],[7650,54,148,0],[8000,54,148,0]],click:7800 },
-    { rail:2,file:'grid-forecast-clean',hover:'grid-forecast',height:963,hoverWindow:[2750,4400],duration:6400,title:'Evaluate the operational threshold.',
-      desc:'Compare the 62% gust-risk probability with the 50% action level. Hover the forecast peak, then review the proposed storm plan.',
-      alt:'Grid Weather ensemble forecast chart with uncertainty range, peak probability and action level',
-      hoverAlt:'Forecast chart tooltip: Peak 62% probability of gusts at least 50 mph, Thursday 5 AM.',
-      points:[[0,54,148,0],[450,54,148,0],[1450,218,280,0],[2050,218,280,0],[2750,516,413,0],[4400,516,413,0],[5500,797,150,0],[6400,797,150,0]],click:5780 },
-    { rail:3,file:'grid-storm',height:1000,duration:6300,title:'Review readiness before the storm.',
-      desc:'The readiness plan brings lead time, crew availability, the action threshold and pending approvals into one view. The dispatcher reviews the proposed response before deployment.',
-      alt:'Grid Weather storm readiness plan with checklist, incident timing and dispatcher approval requirement',
-      points:[[0,797,150,0],[500,797,150,0],[1500,413,164,0],[2300,413,164,0],[3300,592,420,0],[4100,592,420,0],[5050,703,383,0],[6300,703,383,0]] }
+    { rail:0,file:'grid-forecast-clean',hover:'grid-forecast',height:963,hoverWindow:[2300,3550],duration:4900,title:'Recognize the response trigger.',
+      desc:'The gust-risk probability reaches 62%, above the 50% operational action level. With nine assets above the threshold, the operator reviews the proposed storm response.',
+      alt:'Grid Weather high-wind action threshold exceeded with proposed storm plan',
+      hoverAlt:'Forecast peak tooltip: 62% probability of gusts at least 50 mph at Thursday 5 AM.',
+      points:[[0,213,165,0],[400,213,165,0],[1300,221,281,0],[1700,221,281,0],[2300,516,413,0],[3550,516,413,0],[4250,797,150,0],[4900,797,150,0]],click:4520 },
+    { rail:1,file:'grid-storm',height:1000,duration:7600,title:'Review the storm readiness plan.',
+      desc:'The proposed plan shows 38 hours to first impact, three of five readiness tasks complete and four crews available. Review the pending staging and approval tasks, then open crew coordination.',
+      alt:'Grid Weather storm readiness plan with readiness checklist, lead time, crew availability and incident timing',
+      points:[[0,797,150,0],[450,797,150,0],[1450,415,236,0],[2600,415,236,0],[3550,591,420,0],[4700,591,420,0],[5500,688,354,0],[6200,688,354,0],[6950,828,161,0],[7600,828,161,0]],click:7200 },
+    { rail:2,file:'grid-crew',hover:'grid-crew-window-hover',height:1000,hoverWindow:[5250,7300],duration:8500,title:'Coordinate the proposed crew staging.',
+      desc:'Four crews are available, none has been staged. Review the proposed assignments and target arrival times, then inspect the weather window for the staging deadline.',
+      alt:'Grid Weather crew coordination with available line crews, draft staging assignments, arrival times and weather window',
+      hoverAlt:'Staging window: target arrival Wednesday 8 PM Central Time, three hours before forecast impact.',
+      points:[[0,828,161,0],[450,828,161,0],[1500,604,246,0],[2350,604,246,0],[3400,697,343,0],[4300,697,343,0],[5250,298,551,0],[7300,298,551,0],[8050,389,551,0],[8500,389,551,0]] },
+    { rail:3,file:'grid-crew',hover:'grid-crew-review-hover',height:1000,hoverWindow:[2850,5500],duration:7700,title:'Keep authorization with the dispatcher.',
+      desc:'The dispatcher reviews the weather window, safe routes and crew availability. The screen explicitly indicates that no deployment is authorized; the staging plan stays a draft pending human approval.',
+      alt:'Grid Weather crew staging plan with explicit no-deployment-authorized dispatcher review status',
+      hoverAlt:'Dispatcher authorization: available crews are not deployed; confirm routes and assignments before approval.',
+      points:[[0,389,551,0],[750,389,551,0],[1850,504,551,0],[2850,720,535,0],[5500,720,535,0],[6400,700,589,0],[7700,700,589,0]] }
   ];
   function initTour(root,steps) {
   let total=0;
@@ -238,14 +239,15 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   const timeLabel=ms=>{const s=Math.floor(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
   function switchStep(i){
     if(i===index)return;
-    index=i;const step=steps[i];
-    image.classList.remove('reveal');
-    image.src='assets/'+step.file+'.png';image.alt=step.alt;image.height=step.height;
+    index=i;const step=steps[i],nextSrc='assets/'+step.file+'.png';
+    const changed=image.getAttribute('src')!==nextSrc;
+    if(changed){image.classList.remove('reveal');image.src=nextSrc;}
+    image.alt=step.alt;image.height=step.height;
     hoverImage.style.transition='none';hoverImage.style.opacity='0';hoverImage.height=step.height;
     if(step.hover){hoverImage.src='assets/'+step.hover+'.png';hoverImage.alt=step.hoverAlt||''}
     else hoverImage.removeAttribute('src');
     hoverImage.setAttribute('aria-hidden','true');void hoverImage.offsetWidth;hoverImage.style.transition='';
-    if(!reduce.matches){void image.offsetWidth;image.classList.add('reveal')}
+    if(changed&&!reduce.matches){void image.offsetWidth;image.classList.add('reveal')}
     title.textContent=step.title;desc.textContent=step.desc;count.textContent=(step.rail+1)+' of '+buttons.length;
     buttons.forEach((b,j)=>{if(j===step.rail)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
   }
