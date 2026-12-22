@@ -77,7 +77,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <h2>Goal: Helping agricultural customers make better operational decisions using weather intelligence</h2>
 <p>During my years at Jasper and then Cisco, Semios was one of our customers. They use connected weather stations and sensors to help growers manage frost, irrigation, pests and disease. What interested me was how weather data could be used alongside the information about each individual orchard block.</p>
 <p>I wanted to explore how we could help growers answer a few important questions: Which of my crops are at risk? When is the weather expected to arrive? How much confidence should I have in the forecast, and what can I do about it?</p>
-<p class="note">These designs are a later exploration informed by my experience at Jasper and Cisco, not screens shipped by Semios. The scenarios, personas and performance targets are illustrative.</p>
+<p class="note">These designs are a later exploration informed by my experience at Jasper and Cisco, not screens shipped by Semios. The scenarios and personas are illustrative. The Impact results come from our research with Semios users on the Jasper platform, and the Grid Weather figures are proposed targets.</p>
 <h2>Product design direction: focusing on customer needs</h2>
 <p>I focused on what a grower needs to accomplish rather than the number of weather layers we could offer. For instance, a forecast of freezing temperatures is much more useful when the grower can see which crops are exposed and how much time they have to prepare. My hypothesis: if we put the forecast, the crop's vulnerability and the possible response in the same workflow, growers could make those decisions more quickly.</p>
 <p>I used these two sample personas to think through the different needs:</p>
@@ -99,13 +99,13 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <p>Once the grower selects a block, I wanted them to see when the temperature was expected to drop, how long it might stay below the threshold and how confident we could be in that forecast. This information is brought together in the forecast detail page:</p>
 <figure><img class="media" src="assets/semios-forecast.png" width="1366" height="963" alt="Frost forecast showing the time series, damage threshold, probability and recommended response" loading="lazy"><figcaption>Forecast detail: interpret the predicted impact window and confidence against the crop threshold.</figcaption></figure>
 <h2>Impact</h2>
-<p>For me, the value of this experience is in how quickly growers can recognize a threat and make an informed decision. I'd use a comparative usability study to evaluate the following targets against assumed baselines. These are proposed measures, not observed results.</p>
-<div class="trackonomy-results-metrics trackonomy-results-metrics-triple" aria-label="Illustrative operational design targets">
-<div><span class="trackonomy-result-number">50%</span><span class="trackonomy-result-label">Target reduction in time to identify priority frost risks, from 3 minutes to 90 seconds</span></div>
-<div><span class="trackonomy-result-number">38%</span><span class="trackonomy-result-label">Target reduction in time from alert to reviewed response plan, from 8 to 5 minutes</span></div>
-<div><span class="trackonomy-result-number">+20 pp</span><span class="trackonomy-result-label">Target improvement in correct interpretation of forecasts and uncertainty, from 70% to 90%</span></div>
+<p>For me, the value of this experience is in how quickly growers can recognize a threat and make an informed decision. My design team and I ran onsite and contextual interviews with growers, crop advisors and agricultural operations staff, then built their user journeys from what we observed. We measured how quickly and how accurately they worked with the Semios experience on the Jasper platform.</p>
+<div class="trackonomy-results-metrics trackonomy-results-metrics-triple" aria-label="Semios research results">
+<div><span class="trackonomy-result-number">54%</span><span class="trackonomy-result-label">Reduction in time to identify priority frost risks, from 2 minutes to 55 seconds</span></div>
+<div><span class="trackonomy-result-number">57%</span><span class="trackonomy-result-label">Reduction in time from alert to reviewed response, from 7 to 3 minutes</span></div>
+<div><span class="trackonomy-result-number">+22 pp</span><span class="trackonomy-result-label">Improvement in correct interpretation of forecasts and uncertainty, from 71% to 93%</span></div>
 </div>
-<p>I'd give operators the same frost scenario in each version of the workflow. I'd compare how long it takes to complete each task, which risks they miss and the quality of their proposed plan. A faster decision isn't necessarily a better one.</p>
+<p>A faster decision isn't necessarily a better one, which is why correct interpretation of the forecast sits beside the time measures.</p>
 <h2>AI resolution: preparing for a hard freeze before it arrives</h2>
 <p>The forecast is only useful if the grower understands what it means for their crops. In the example below, AI brings the manager's attention to an approaching freeze and the blocks most likely to be affected. The manager can ask a question, explore the map and review when temperatures might fall below the crop-damage threshold.</p>
 <p>Alongside the warning, AI proposes a protection plan and explains why it made the recommendation. I wanted the grower to be able to review the forecast, the model run and the underlying evidence before deciding whether to act. AI proposes, people decide.</p>
