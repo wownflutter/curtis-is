@@ -16,7 +16,18 @@ h1,h2,h3,h4{font-family:var(--heading);color:var(--ink);font-weight:600;line-hei
 .glance{margin:0 0 64px;padding:8px 0 0}.glance h2{font-size:22px;margin:0 0 14px}.glance .intro{max-width:48ch;font-size:22px;line-height:1.5;font-weight:500;color:var(--ink);margin:0 0 36px}.glance dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin:0}.glance dt{font:700 15px/1.35 var(--heading);margin:0 0 10px}.glance dd{margin:0;color:var(--body);font-size:15px;line-height:1.65}
 .note{font-size:13px;color:#526269;line-height:1.65;margin:15px 0 25px}.subjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin:24px 0 32px}.subjects article{border-top:1px solid var(--rule);padding:18px 0 0}.subjects p{font-size:15px}.persona-label{font-size:13px;color:var(--teal);font-weight:600;margin:0 0 8px}.subjects h3{margin:0 0 8px;font-size:19px}
 figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size:14px;line-height:1.6;color:#526269;margin-top:12px}.media{border:1px solid #e2e5e6}
-.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:30px 0 32px}.metrics-two{grid-template-columns:repeat(2,minmax(0,1fr))}.metric strong{display:block;font-size:52px;font-weight:400;letter-spacing:-.035em;line-height:1.15;color:#34464d}.metric span{display:block;font-size:14px;line-height:1.55;color:#526269;margin-top:8px}.metric small{display:block;color:#526269;font-size:13px;margin-top:8px}
+/* Marketplace impact metrics — same component structure and typography. */
+.case .trackonomy-results-metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; margin:32px 0; text-align:left; }
+.case .trackonomy-results-metrics > div { display:flex; flex-direction:column; gap:10px; }
+.case .trackonomy-results-metrics-triple { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.case .trackonomy-result-number { color:#34464d; font-family:Inter,sans-serif; font-size:clamp(36px,5vw,52px); font-weight:400; letter-spacing:-.05em; line-height:1.05; }
+.case .trackonomy-result-label { color:#526269; font-size:14px; line-height:1.5; max-width:250px; }
+@media(max-width:560px) {
+  .case .trackonomy-results-metrics-triple { grid-template-columns:minmax(0,1fr); }
+  .case .trackonomy-results-metrics { gap:15px; }
+  .case .trackonomy-result-number { font-size:35px; }
+  .case .trackonomy-result-label { font-size:12px; }
+}
 .motion{margin:27px 0 36px}
 .tour-theatre{display:grid;grid-template-columns:minmax(145px,20%) minmax(0,1fr);align-items:start;gap:18px;padding:24px 22px 25px;background:#f0f1f4}
 .motion-steps{display:flex;flex-direction:column;gap:13px;margin:0;padding:0;min-width:0}
@@ -50,7 +61,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 @media(max-width:740px){.tour-theatre{grid-template-columns:1fr;gap:13px;padding:14px}.motion-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}.tour-step{padding:2px 5px 3px 8px}.tour-step strong{font-size:15px;margin-bottom:2px}.tour-step span{font-size:12px}.tour-caption p{font-size:14px}.tour-cursor{width:17px;height:22px}.tour-transport{gap:8px}.tour-transport button{min-width:104px;padding:8px 10px}.tour-transport .replay{min-width:0}}
 @media(prefers-reduced-motion:reduce){.tour-image.reveal{animation:none}.tour-step,.tour-hover-image{transition:none}}
 .sources{border-top:1px solid var(--rule);padding-top:20px;margin-top:36px;font-size:13px;line-height:1.65;color:#526269}.sources p{font-size:13px}.sources a{font-weight:500}
-@media(max-width:700px){.case{width:calc(100% - 40px);padding:42px 0 56px}h1{font-size:28px}.tags{margin-bottom:42px}.glance{padding:0;margin-bottom:44px}.glance .intro{font-size:19px;margin-bottom:28px}.glance dl,.subjects{grid-template-columns:1fr;gap:26px}.metrics{grid-template-columns:1fr;gap:22px}.metric strong{font-size:46px}.hero img{min-height:150px;object-fit:cover;object-position:56% center}}
+@media(max-width:700px){.case{width:calc(100% - 40px);padding:42px 0 56px}h1{font-size:28px}.tags{margin-bottom:42px}.glance{padding:0;margin-bottom:44px}.glance .intro{font-size:19px;margin-bottom:28px}.glance dl,.subjects{grid-template-columns:1fr;gap:26px}.hero img{min-height:150px;object-fit:cover;object-position:56% center}}
 
 </style>
 </head>
@@ -92,10 +103,10 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <figure><img class="media" src="assets/semios-forecast.png" width="1366" height="963" alt="Frost forecast showing the time series, damage threshold, probability and recommended response" loading="lazy"><figcaption>Forecast detail: interpret the predicted impact window and confidence against the crop threshold.</figcaption></figure>
 <h2>Impact</h2>
 <p>Operational success is measured by the speed and accuracy of decision-making, rather than a purchase funnel. The following are illustrative design targets for a comparative usability study, using assumed baselines; they are not measured production results.</p>
-<div class="metrics" aria-label="Illustrative operational design targets">
-<div class="metric"><strong>50%</strong><span>Less time to identify priority frost risks</span><small>3 minutes → 90 seconds</small></div>
-<div class="metric"><strong>38%</strong><span>Less time from alert to reviewed response plan</span><small>8 minutes → 5 minutes</small></div>
-<div class="metric"><strong>+20 pp</strong><span>Correct interpretation of forecast and uncertainty</span><small>70% → 90%</small></div>
+<div class="trackonomy-results-metrics trackonomy-results-metrics-triple" aria-label="Illustrative operational design targets">
+<div><span class="trackonomy-result-number">50%</span><span class="trackonomy-result-label">Estimated reduction in time to identify priority frost risks, from 3 minutes to 90 seconds</span></div>
+<div><span class="trackonomy-result-number">38%</span><span class="trackonomy-result-label">Estimated reduction in time from alert to reviewed response plan, from 8 to 5 minutes</span></div>
+<div><span class="trackonomy-result-number">+20 pp</span><span class="trackonomy-result-label">Improvement in correct interpretation of forecasts and uncertainty, from 70% to 90%</span></div>
 </div>
 <p>Validate the targets with representative operators using the same frost scenario and compare median time, task accuracy, missed risks and quality of the resulting plan. Faster decisions should not come at the cost of accuracy or safety.</p>
 <h2>AI resolution: preparing for a hard freeze before it arrives</h2>
@@ -163,9 +174,9 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <p>The design distinguishes a weather-driven recommendation, a proposed assignment and an authorized deployment. The plan remains a draft until a dispatcher verifies safe routes, staging areas and crew availability. This extends the same weather intelligence architecture into a distinct operational workflow without combining two industries into one interface.</p>
 <h2>Impact</h2>
 <p>Across connected operations, the long-term measures are forecast comprehension, correct task completion, actionable lead time and reliable handoffs. A field pilot would establish whether those improvements translate into better operating outcomes.</p>
-<div class="metrics metrics-two">
-<div class="metric"><strong>90%</strong><span>Target correct forecast interpretation</span></div>
-<div class="metric"><strong>90%</strong><span>Target unassisted completion of core workflows (assumed 75% baseline)</span></div>
+<div class="trackonomy-results-metrics" aria-label="Illustrative validation targets">
+<div><span class="trackonomy-result-number">90%</span><span class="trackonomy-result-label">Target for correct forecast interpretation</span></div>
+<div><span class="trackonomy-result-number">90%</span><span class="trackonomy-result-label">Target for unassisted completion of core workflows, up from an assumed baseline of 75%</span></div>
 </div>
 <p class="note">Illustrative validation targets. No claimed agricultural savings, outage reductions or measured product results.</p>
 </section>
