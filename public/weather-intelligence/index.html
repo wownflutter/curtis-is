@@ -70,45 +70,45 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <ul class="tags" aria-label="Design disciplines"><li>Discovery &amp; Framing</li><li>Geospatial Intelligence</li><li>Weather Forecasting</li><li>AI Resolution</li></ul>
 <section class="glance" aria-labelledby="glance">
 <h2 id="glance">At a glance</h2>
-<p class="intro">Helping agricultural operations teams translate weather forecasts into timely, informed decisions about the assets they protect.</p>
-<dl><div><dt>Role</dt><dd>Product design leadership, information architecture, interaction design, data visualization and rapid prototyping.</dd></div><div><dt>Challenge</dt><dd>Make weather data, forecasts, sensor readings and uncertainty understandable in a time-sensitive operational workflow.</dd></div><div><dt>Outcome</dt><dd>A connected experience from geospatial risk discovery to forecast interpretation and a human-reviewed response plan.</dd></div></dl>
+<p class="intro">Helping growers use weather forecasts to make better decisions about the crops they manage.</p>
+<dl><div><dt>Role</dt><dd>Product design leadership, information architecture, interaction design, data visualization and rapid prototyping.</dd></div><div><dt>Challenge</dt><dd>Help users make sense of forecasts and sensor data when they have limited time to act.</dd></div><div><dt>Outcome</dt><dd>A design that takes the user from a weather alert to an understanding of the risk and a proposed response.</dd></div></dl>
 </section>
 <section>
 <h2>Goal: Helping agricultural customers make better operational decisions using weather intelligence</h2>
-<p>Semios was a customer during my time at Jasper and Cisco. Its agricultural technology brings weather stations, in-field sensors and crop-management tools together to help growers manage frost, irrigation, pests and disease. The weather data becomes far more valuable when it is connected to the conditions at a specific orchard block.</p>
-<p>The goal of this design exploration was to make complex weather and asset data actionable: where is the risk, when will it arrive, how certain is the forecast, and what should the operator consider doing next?</p>
-<p class="note">The designs presented here are a contemporary exploration informed by that customer context, rather than previously shipped Semios screens. Scenario data, personas and performance targets are illustrative.</p>
-<h2>Our product design direction focused on customer needs</h2>
-<p>For a grower, the central problem is not discovering every available weather layer. It is understanding how changing conditions affect the crop and the work that needs to happen in the field. The design hypothesis: by bringing the forecast, the crop threshold and the response into a single workflow, an operator can recognize risks sooner and act with more confidence.</p>
-<p>Here are two sample personas that frame the design:</p>
+<p>During my years at Jasper and then Cisco, Semios was one of our customers. They use connected weather stations and sensors to help growers manage frost, irrigation, pests and disease. What interested me was how weather data could be used alongside the information about each individual orchard block.</p>
+<p>I wanted to explore how we could help growers answer a few important questions: Which of my crops are at risk? When is the weather expected to arrive? How much confidence should I have in the forecast, and what can I do about it?</p>
+<p class="note">These designs are a later exploration informed by my experience at Jasper and Cisco, not screens shipped by Semios. The scenarios, personas and performance targets are illustrative.</p>
+<h2>Product design direction: focusing on customer needs</h2>
+<p>I focused on what a grower needs to accomplish rather than the number of weather layers we could offer. For instance, a forecast of freezing temperatures is much more useful when the grower can see which crops are exposed and how much time they have to prepare. My hypothesis: if we put the forecast, the crop's vulnerability and the possible response in the same workflow, growers could make those decisions more quickly.</p>
+<p>I used these two sample personas to think through the different needs:</p>
 <div class="subjects">
-<article><p class="persona-label">Agriculture · Operations</p><h3>Orchard operations manager</h3><p>Oversees multiple blocks and coordinates people and equipment during a hard freeze. Needs to identify the most vulnerable blocks, compare timing and communicate a protection plan.</p><h4>Key decision</h4><p>Which blocks require action, and how much lead time is available?</p></article>
-<article><p class="persona-label">Agriculture · Crop advisory</p><h3>Crop adviser</h3><p>Interprets crop-specific risks against local observations and forecast conditions. Needs to understand the evidence, uncertainty and limits of a recommendation before advising the operator.</p><h4>Key decision</h4><p>Is the forecast consistent with the crop threshold and conditions on the ground?</p></article>
+<article><p class="persona-label">Agriculture · Operations</p><h3>Orchard operations manager</h3><p>Manages several orchard blocks and is responsible for coordinating people and equipment during a freeze. Needs to know which blocks to prioritize and when to begin protecting them.</p><h4>Key decision</h4><p>Which blocks require action, and how much lead time is available?</p></article>
+<article><p class="persona-label">Agriculture · Crop advisory</p><h3>Crop adviser</h3><p>Advises growers on how weather will affect particular crops. Needs to understand the local conditions and confidence in a forecast before recommending a response.</p><h4>Key decision</h4><p>Is the forecast consistent with the crop threshold and conditions on the ground?</p></article>
 </div>
 <h2>Synthesis</h2>
-<p>The weather intelligence experience is organized around three decisions: understanding the territory, identifying the affected orchard blocks, and determining whether a forecast justifies a response. The map and the time series share the same context so the operator can move from the overview into the detail without losing their place.</p>
-<p>Rather than treating weather, sensors, frost protection and irrigation as disconnected dashboards, we can use a consistent asset-oriented navigation with domain-specific workflows. The same design principles support additional conditions, from rain arrival to pest and disease risk.</p>
+<p>I organized the experience around three tasks: finding the areas of concern, identifying the affected orchard blocks and deciding whether a forecast warrants a response. I kept the selected orchard block and forecast together so the operator wouldn't lose their place when moving from the map to a more detailed view.</p>
+<p>Rather than creating a separate dashboard for weather, sensors, frost protection and irrigation, I used the orchard blocks as the common thread. This gave me a way to introduce other weather-related workflows, such as rain arrival or pest and disease risk, without reinventing the navigation.</p>
 <h2>Simplifying the interpretation of weather risk</h2>
-<p>Forecast layers become a decision surface when they are combined with orchard boundaries, thresholds and timing. A natural-language query can narrow a map to the blocks that need attention. The results remain next to the map, preserving geographic context instead of hiding it in a separate report.</p>
+<p>I wanted growers to see how changing weather conditions would affect their individual orchard blocks without having to interpret several different sources of weather data. Using a question in plain language, the grower can narrow the map to the blocks that need attention. I put the results beside the map so the grower can see where those blocks are relative to one another.</p>
 <figure><img class="media" src="assets/semios-radar.png" width="1366" height="1347" alt="Semios rain-arrival map: orchard locations, weather overlays, time slider and docked query results" loading="lazy"><figcaption>Geospatial intelligence: rain arrival, affected orchard blocks and timeline in a shared view.</figcaption></figure>
-<p>The trade-off: show fewer, more relevant overlays by default, while maintaining direct access to the underlying weather layers, legends, observation times and model details.</p>
+<p>The trade-off: fewer weather layers by default, in exchange for a clearer view of the risk. The underlying data, legends and forecast details are still available when needed.</p>
 <h2>Weather intelligence MVP</h2>
-<p>The first workflow focuses on frost protection. An orchard operations manager starts with a briefing about the overnight freeze, reviews the vulnerable blocks and inspects the projected exposure against the illustrative 28°F damage threshold. The crop, geography and response plan stay connected throughout the workflow.</p>
-<p>The overview serves as the starting point for the day's operations:</p>
+<p>I began with frost protection because a grower has a limited window of time to prepare before the temperature drops. In this example, an orchard operations manager reviews a warning about an overnight freeze, locates the vulnerable blocks and checks the forecast against an example crop-damage threshold of 28°F.</p>
+<p>Here is the overview, where the operations manager begins their day:</p>
 <figure><img class="media" src="assets/semios-overview.png" width="1366" height="1000" alt="Semios overview dashboard with weather briefing, active alerts, frost-risk and connected orchard operations" loading="lazy"></figure>
-<p>A focused forecast view provides the operator with the timing, duration, threshold, and evidence behind the risk, rather than requiring them to interpret raw model output.</p>
+<p>Once the grower selects a block, I wanted them to see when the temperature was expected to drop, how long it might stay below the threshold and how confident we could be in that forecast. This information is brought together in the forecast detail page:</p>
 <figure><img class="media" src="assets/semios-forecast.png" width="1366" height="963" alt="Frost forecast showing the time series, damage threshold, probability and recommended response" loading="lazy"><figcaption>Forecast detail: interpret the predicted impact window and confidence against the crop threshold.</figcaption></figure>
 <h2>Impact</h2>
-<p>Operational success is measured by the speed and accuracy of decision-making, rather than a purchase funnel. The following are illustrative design targets for a comparative usability study, using assumed baselines; they are not measured production results.</p>
+<p>For me, the value of this experience is in how quickly growers can recognize a threat and make an informed decision. I'd use a comparative usability study to evaluate the following targets against assumed baselines. These are proposed measures, not observed results.</p>
 <div class="trackonomy-results-metrics trackonomy-results-metrics-triple" aria-label="Illustrative operational design targets">
-<div><span class="trackonomy-result-number">50%</span><span class="trackonomy-result-label">Estimated reduction in time to identify priority frost risks, from 3 minutes to 90 seconds</span></div>
-<div><span class="trackonomy-result-number">38%</span><span class="trackonomy-result-label">Estimated reduction in time from alert to reviewed response plan, from 8 to 5 minutes</span></div>
-<div><span class="trackonomy-result-number">+20 pp</span><span class="trackonomy-result-label">Improvement in correct interpretation of forecasts and uncertainty, from 70% to 90%</span></div>
+<div><span class="trackonomy-result-number">50%</span><span class="trackonomy-result-label">Target reduction in time to identify priority frost risks, from 3 minutes to 90 seconds</span></div>
+<div><span class="trackonomy-result-number">38%</span><span class="trackonomy-result-label">Target reduction in time from alert to reviewed response plan, from 8 to 5 minutes</span></div>
+<div><span class="trackonomy-result-number">+20 pp</span><span class="trackonomy-result-label">Target improvement in correct interpretation of forecasts and uncertainty, from 70% to 90%</span></div>
 </div>
-<p>Validate the targets with representative operators using the same frost scenario and compare median time, task accuracy, missed risks and quality of the resulting plan. Faster decisions should not come at the cost of accuracy or safety.</p>
+<p>I'd give operators the same frost scenario in each version of the workflow. I'd compare how long it takes to complete each task, which risks they miss and the quality of their proposed plan. A faster decision isn't necessarily a better one.</p>
 <h2>AI resolution: preparing for a hard freeze before it arrives</h2>
-<p>The briefing brings the upcoming conditions to the operator's attention and explains which blocks are most vulnerable. The operator can ask a specific question, examine the resulting map and review the forecast, including the expected time below the threshold and uncertainty.</p>
-<p>AI synthesizes the evidence and drafts a proposed protection plan. The operator reviews the recommendation, checks the supporting weather data and decides what to do. The design keeps the source, model run, threshold and rationale visible; AI proposes, people decide.</p>
+<p>The forecast is only useful if the grower understands what it means for their crops. In the example below, AI brings the manager's attention to an approaching freeze and the blocks most likely to be affected. The manager can ask a question, explore the map and review when temperatures might fall below the crop-damage threshold.</p>
+<p>Alongside the warning, AI proposes a protection plan and explains why it made the recommendation. I wanted the grower to be able to review the forecast, the model run and the underlying evidence before deciding whether to act. AI proposes, people decide.</p>
 <p>Here is the sequence, from the first frost warning to the evidence behind the recommendation:</p>
 <div class="motion" id="semios-motion" data-demo="semios" tabindex="0" aria-label="Animated Semios frost decision walkthrough. Use left or right arrow keys to change steps.">
   <div class="tour-theatre">
@@ -134,10 +134,10 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   </div>
 </div>
 <h2>Weather intelligence - A scalable, flexible service for connected operations</h2>
-<p>Weather has different operational consequences across industries, but a shared architecture can support the same progression from forecast to asset exposure to reviewed action. The agricultural experience remains focused on Semios and growers; a utility needs its own vocabulary, navigation and action thresholds.</p>
+<p>Having spent much of my career designing for connected devices across industries, I was interested in how much of this experience could be applied to another use case. The map, forecasts and alerts could be familiar to both users, but the actions a grower takes are quite different from those of someone working for an electric utility. I gave each experience its own navigation and language.</p>
 <h3>From forecast to action: electricity distribution</h3>
-<p>Enexis, a Dutch electricity and gas distribution network operator, is a <a href="https://www.casestudies.com/company/cisco-jasper/case-study/enexis-netbeheer-customer-case-study" target="_blank" rel="noopener noreferrer">publicly documented Cisco Jasper Control Center customer</a>. Its connected infrastructure provides a relevant industry example for extending the weather intelligence patterns to distribution grid operations. The walkthrough uses the independent Grid Weather designs, not Enexis product screens.</p>
-<p>Where the Semios workflow focuses on interpreting weather intelligence, Grid Weather picks up at the operational decision: the action threshold has been exceeded. The objective is to coordinate a timely, human-reviewed response, from storm readiness to proposed crew staging and dispatcher authorization.</p>
+<p>Enexis, an electricity and gas distribution network operator in the Netherlands, was also a <a href="https://www.casestudies.com/company/cisco-jasper/case-study/enexis-netbeheer-customer-case-study" target="_blank" rel="noopener noreferrer">Cisco Jasper Control Center customer</a>. I used that kind of connected infrastructure as a starting point for the utility example. These Grid Weather designs explore a utility workflow, rather than depicting Enexis's product.</p>
+<p>For the second workflow, I wanted to focus less on interpreting the forecast and more on what happens when it calls for action. A utility operations manager needs to review the storm plan, coordinate crews and have a dispatcher review those assignments before the storm arrives.</p>
 <div class="motion" id="grid-motion" data-demo="grid" tabindex="0" aria-label="Animated Grid Weather operational response walkthrough. Use left or right arrow keys to change steps.">
   <div class="tour-theatre">
     <nav class="motion-steps" aria-label="Grid Weather walkthrough steps">
@@ -160,14 +160,14 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     <span class="tour-time" aria-hidden="true">0:00 / 0:29</span>
   </div>
 </div>
-<p>The design distinguishes a weather-driven recommendation, a proposed assignment and an authorized deployment. The plan remains a draft until a dispatcher verifies safe routes, staging areas and crew availability. This extends the same weather intelligence architecture into a distinct operational workflow without combining two industries into one interface.</p>
+<p>An important distinction here is that a crew can be available without being authorized to deploy. I kept the proposed assignments in draft until the dispatcher has checked the routes, staging areas and crew availability. That is a very different decision from the one a grower makes, even though both workflows begin with a weather forecast.</p>
 <h2>Impact</h2>
-<p>For electricity distribution, the priority is to coordinate crews before the storm arrives and complete the dispatcher review without unnecessary handoffs. These illustrative usability targets use assumed baselines and would be evaluated in a comparative field pilot.</p>
+<p>For the utility workflow, I'd measure how much time we could give operations teams back before a storm and how easily they could complete the required review. These are the targets I'd evaluate in a field pilot, using assumed baselines.</p>
 <div class="trackonomy-results-metrics" aria-label="Illustrative validation targets">
 <div><span class="trackonomy-result-number">33%</span><span class="trackonomy-result-label">Target reduction in crew-staging coordination time, from 15 to 10 minutes</span></div>
 <div><span class="trackonomy-result-number">+15 pp</span><span class="trackonomy-result-label">Target improvement in unassisted completion of staging and dispatcher-review tasks, from 75% to 90%</span></div>
 </div>
-<p class="note">Illustrative validation targets. No claimed agricultural savings, outage reductions or measured product results.</p>
+<p class="note">The next step would be to establish whether the proposed improvements give crews more time to prepare and reduce missed handoffs in the field.</p>
 </section>
 <footer class="sources"><p>Tools: Figma, AI-assisted prototyping and front-end development.</p><p><a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4277-1155" target="_blank" rel="noopener noreferrer">Semios designs</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4355-1155" target="_blank" rel="noopener noreferrer">Utility design exploration</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4375-184" target="_blank" rel="noopener noreferrer">Semios tooltip states</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4377-197" target="_blank" rel="noopener noreferrer">Grid Weather tooltip states</a></p></footer>
 </article>
