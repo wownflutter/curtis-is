@@ -48,9 +48,6 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 .tour-cursor:before{background:#fff}
 .tour-cursor:after{inset:2px 3px 3px 2px;background:#0a0b0e}
 .tour-pulse{width:32px;height:32px;border:2px solid #2368d6;border-radius:50%;background:#367afb15;transform-origin:center}
-.tour-caption{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 18px;align-items:baseline;margin:16px 0}
-.tour-caption h3{margin:0;font-size:17px}.tour-caption p{grid-column:1/-1;font-size:15px;margin:0;color:var(--body)}
-.tour-count{font-size:13px;color:#526269;white-space:nowrap}
 .tour-transport{display:flex;align-items:center;gap:12px;margin-top:10px}
 .tour-transport button{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:white;color:var(--teal);border:1px solid #b5cdce;border-radius:3px;padding:8px 14px;font-size:13px;line-height:1.4;font-weight:600;white-space:nowrap;min-width:121px}
 .tour-transport button:hover{background:#f4f8f8}.tour-transport .replay{min-width:0}
@@ -58,7 +55,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 .tour-controls .tour-time{font-variant-numeric:tabular-nums;font-size:12px;color:#526269;white-space:nowrap}
 .tour-transport .play[aria-pressed=true] .play-icon{width:9px;height:11px;background:linear-gradient(to right,currentColor 0 33%,transparent 33% 66%,currentColor 66% 100%);clip-path:none}
 .play-icon{width:9px;height:11px;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
-@media(max-width:740px){.tour-theatre{grid-template-columns:1fr;gap:13px;padding:14px}.motion-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}.tour-step{padding:2px 5px 3px 8px}.tour-step strong{font-size:15px;margin-bottom:2px}.tour-step span{font-size:12px}.tour-caption p{font-size:14px}.tour-cursor{width:17px;height:22px}.tour-transport{gap:8px}.tour-transport button{min-width:104px;padding:8px 10px}.tour-transport .replay{min-width:0}}
+@media(max-width:740px){.tour-theatre{grid-template-columns:1fr;gap:13px;padding:14px}.motion-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}.tour-step{padding:2px 5px 3px 8px}.tour-step strong{font-size:15px;margin-bottom:2px}.tour-step span{font-size:12px}.tour-cursor{width:17px;height:22px}.tour-transport{gap:8px}.tour-transport button{min-width:104px;padding:8px 10px}.tour-transport .replay{min-width:0}}
 @media(prefers-reduced-motion:reduce){.tour-image.reveal{animation:none}.tour-step,.tour-hover-image{transition:none}}
 .sources{border-top:1px solid var(--rule);padding-top:20px;margin-top:36px;font-size:13px;line-height:1.65;color:#526269}.sources p{font-size:13px}.sources a{font-weight:500}
 @media(max-width:700px){.case{width:calc(100% - 40px);padding:42px 0 56px}h1{font-size:28px}.tags{margin-bottom:42px}.glance{padding:0;margin-bottom:44px}.glance .intro{font-size:19px;margin-bottom:28px}.glance dl,.subjects{grid-template-columns:1fr;gap:26px}.hero img{min-height:150px;object-fit:cover;object-position:56% center}}
@@ -129,10 +126,6 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
       <div class="tour-cursor" aria-hidden="true"></div>
     </div>
   </div>
-  <div class="tour-caption">
-    <h3 class="step-title">Recognize the risk.</h3><span class="tour-count">1 of 5</span>
-    <p class="step-description">The AI briefing brings the upcoming hard-freeze window and vulnerable orchard blocks into focus.</p>
-  </div>
   <div class="tour-transport tour-controls">
     <button class="play" type="button" aria-pressed="false"><span class="play-icon" aria-hidden="true"></span><span class="play-label">Play</span></button>
     <button class="replay" type="button" aria-label="Restart walkthrough">Restart</button>
@@ -159,10 +152,6 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
       <div class="tour-pulse" aria-hidden="true"></div>
       <div class="tour-cursor" aria-hidden="true"></div>
     </div>
-  </div>
-  <div class="tour-caption">
-    <h3 class="step-title">Recognize the response trigger.</h3><span class="tour-count">1 of 4</span>
-    <p class="step-description">The forecast exceeds the operational action level. The operator opens the proposed storm plan to review the response.</p>
   </div>
   <div class="tour-transport tour-controls">
     <button class="play" type="button" aria-pressed="false"><span class="play-icon" aria-hidden="true"></span><span class="play-label">Play</span></button>
@@ -241,7 +230,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   let total=0;
   const preloads=[];steps.forEach(step=>{step.offset=total;total+=step.duration;for(const file of [step.file,step.hover].filter(Boolean)){const preload=new Image();preload.src='assets/'+file+'.png';preloads.push(preload)}});
   const image=root.querySelector('.tour-image'),hoverImage=root.querySelector('.tour-hover-image'), viewport=root.querySelector('.tour-viewport'), cursor=root.querySelector('.tour-cursor'), pulse=root.querySelector('.tour-pulse');
-  const buttons=[...root.querySelectorAll('.tour-step')], title=root.querySelector('.step-title'), desc=root.querySelector('.step-description'), count=root.querySelector('.tour-count');
+  const buttons=[...root.querySelectorAll('.tour-step')];
   const play=root.querySelector('.play'), replay=root.querySelector('.replay'), label=root.querySelector('.play-label'), progress=root.querySelector('.tour-progress'), clock=root.querySelector('.tour-time');
   const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
   let elapsed=0,index=-1,playing=false,frame=0,last=0,inView=false,manualPaused=reduce.matches;
@@ -253,13 +242,12 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     index=i;const step=steps[i],nextSrc='assets/'+step.file+'.png';
     const changed=image.getAttribute('src')!==nextSrc;
     if(changed){image.classList.remove('reveal');image.src=nextSrc;}
-    image.alt=step.alt;image.height=step.height;
+    image.alt=step.alt;image.setAttribute('aria-description',step.desc);image.height=step.height;
     hoverImage.style.transition='none';hoverImage.style.opacity='0';hoverImage.height=step.height;
     if(step.hover){hoverImage.src='assets/'+step.hover+'.png';hoverImage.alt=step.hoverAlt||''}
     else hoverImage.removeAttribute('src');
     hoverImage.setAttribute('aria-hidden','true');void hoverImage.offsetWidth;hoverImage.style.transition='';
     if(changed&&!reduce.matches){void image.offsetWidth;image.classList.add('reveal')}
-    title.textContent=step.title;desc.textContent=step.desc;count.textContent=(step.rail+1)+' of '+buttons.length;
     buttons.forEach((b,j)=>{if(j===step.rail)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
   }
   function sample(points,t){
