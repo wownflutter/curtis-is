@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Geospatial weather intelligence, operational decisions, and AI-assisted resolution for connected assets.">
+<title>Weather Intelligence - Geospatial Forecasting and AI Resolution | Curtis Hall</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root{--ink:#1a1a1a;--body:#4a4a4a;--teal:#185f63;--orange:#ff8c00;--rule:#e5e5e5;--heading:Manrope,Arial,sans-serif;--text:Inter,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.6 var(--text)}img{display:block;width:100%;height:auto}p{color:var(--body);margin:0 0 10px}a{color:var(--teal);text-underline-offset:3px}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--teal);outline-offset:4px}
+.hero{margin:0;overflow:hidden}.hero img{width:100%;height:auto}.case{max-width:920px;width:calc(100% - 48px);margin:auto;padding:70px 0 80px}
+h1,h2,h3,h4{font-family:var(--heading);color:var(--ink);font-weight:600;line-height:1.3}h1{color:var(--orange);font-size:32px;line-height:1.2;letter-spacing:-.025em;margin:0;text-wrap:balance}h2{font-size:24px;margin:30px 0 10px}h3{font-size:19px;margin:24px 0 8px}h4{font-size:15px;font-weight:700;margin:0 0 8px}
+.tags{list-style:none;padding:0;margin:16px 0 56px;display:flex;gap:12px 17px;flex-wrap:wrap;color:var(--teal);font-size:12px;font-weight:600;line-height:1.4;letter-spacing:.14em;text-transform:uppercase}
+.glance{margin:0 0 64px;padding:8px 0 0}.glance h2{font-size:22px;margin:0 0 14px}.glance .intro{max-width:48ch;font-size:22px;line-height:1.5;font-weight:500;color:var(--ink);margin:0 0 36px}.glance dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin:0}.glance dt{font:700 15px/1.35 var(--heading);margin:0 0 10px}.glance dd{margin:0;color:var(--body);font-size:15px;line-height:1.65}
+.note{font-size:13px;color:#526269;line-height:1.65;margin:15px 0 25px}.subjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin:24px 0 32px}.subjects article{border-top:1px solid var(--rule);padding:18px 0 0}.subjects p{font-size:15px}.persona-label{font-size:13px;color:var(--teal);font-weight:600;margin:0 0 8px}.subjects h3{margin:0 0 8px;font-size:19px}
+figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size:14px;line-height:1.6;color:#526269;margin-top:12px}.media{border:1px solid #e2e5e6}
+/* Marketplace impact metrics — same component structure and typography. */
+.case .trackonomy-results-metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; margin:32px 0; text-align:left; }
+.case .trackonomy-results-metrics > div { display:flex; flex-direction:column; gap:10px; }
+.case .trackonomy-results-metrics-triple { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.case .trackonomy-result-number { color:#34464d; font-family:Inter,sans-serif; font-size:clamp(36px,5vw,52px); font-weight:400; letter-spacing:-.05em; line-height:1.05; }
+.case .trackonomy-result-label { color:#526269; font-size:14px; line-height:1.5; max-width:250px; }
+@media(max-width:560px) {
+  .case .trackonomy-results-metrics-triple { grid-template-columns:minmax(0,1fr); }
+  .case .trackonomy-results-metrics { gap:15px; }
+  .case .trackonomy-result-number { font-size:35px; }
+  .case .trackonomy-result-label { font-size:12px; }
+}
+.motion{margin:27px 0 36px}
+.tour-theatre{display:grid;grid-template-columns:minmax(145px,20%) minmax(0,1fr);align-items:start;gap:18px;padding:24px 22px 25px;background:#f0f1f4}
+.motion-steps{display:flex;flex-direction:column;gap:13px;margin:0;padding:0;min-width:0}
+.tour-step{position:relative;display:block;width:100%;text-align:left;background:transparent;border:0;border-left:2px solid transparent;border-radius:0;padding:2px 7px 4px 11px;font:400 13px/1.36 var(--text);color:#555963;cursor:pointer;transition:border-color .22s ease-out,color .22s ease-out}
+.tour-step strong{display:block;color:#1d222b;font-size:17px;line-height:1.2;letter-spacing:-.02em;font-weight:600;margin-bottom:4px}
+.tour-step span{display:block;line-height:1.4}
+.tour-step[aria-current=step]{border-left-color:#2368d6;color:#303640}
+.tour-step[aria-current=step] strong{color:#0c111b;font-weight:700}
+.tour-step:hover{color:#202630;border-left-color:#9db9e6}
+.tour-step[aria-current=step]:hover{border-left-color:#2368d6}
+.tour-viewport{position:relative;min-width:0;overflow:hidden;aspect-ratio:1366/1000;background:#fff;box-shadow:0 5px 17px #1b28301e;isolation:isolate}
+.tour-image{position:absolute;inset:0 0 auto;width:100%;height:auto;max-width:none;display:block;will-change:transform;user-select:none;pointer-events:none}
+.tour-hover-image{position:absolute;inset:0 0 auto;width:100%;height:auto;max-width:none;opacity:0;transition:opacity .18s ease-out;pointer-events:none;user-select:none;will-change:opacity,transform;z-index:2}.tour-image.reveal{animation:tour-screen-in .22s ease-out both}
+@keyframes tour-screen-in{from{opacity:.6}to{opacity:1}}
+.tour-cursor,.tour-pulse{position:absolute;top:0;left:0;pointer-events:none;z-index:3;will-change:transform;opacity:0}
+.tour-cursor{width:20px;height:26px;filter:drop-shadow(0px 1px 1px #0005);transform-origin:2px 2px}
+.tour-cursor:before,.tour-cursor:after{content:"";position:absolute;inset:0;clip-path:polygon(0 0,0 89%,27% 66%,48% 98%,68% 86%,47% 59%,81% 57%)}
+.tour-cursor:before{background:#fff}
+.tour-cursor:after{inset:2px 3px 3px 2px;background:#0a0b0e}
+.tour-pulse{width:32px;height:32px;border:2px solid #2368d6;border-radius:50%;background:#367afb15;transform-origin:center}
+.tour-transport{display:flex;align-items:center;gap:12px;margin-top:10px}
+.tour-transport button{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:white;color:var(--teal);border:1px solid #b5cdce;border-radius:3px;padding:8px 14px;font-size:13px;line-height:1.4;font-weight:600;white-space:nowrap;min-width:121px}
+.tour-transport button:hover{background:#f4f8f8}.tour-transport .replay{min-width:0}
+.tour-progress{height:3px;width:100%;appearance:none;display:block;border:0;background:#e0e7e7;min-width:24px}.tour-progress::-webkit-progress-bar{background:#e0e7e7}.tour-progress::-webkit-progress-value{background:var(--teal)}.tour-progress::-moz-progress-bar{background:var(--teal)}
+.tour-controls .tour-time{font-variant-numeric:tabular-nums;font-size:12px;color:#526269;white-space:nowrap}
+.tour-transport .play[aria-pressed=true] .play-icon{width:9px;height:11px;background:linear-gradient(to right,currentColor 0 33%,transparent 33% 66%,currentColor 66% 100%);clip-path:none}
+.play-icon{width:9px;height:11px;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
+@media(max-width:740px){.tour-theatre{grid-template-columns:1fr;gap:13px;padding:14px}.motion-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}.tour-step{padding:2px 5px 3px 8px}.tour-step strong{font-size:15px;margin-bottom:2px}.tour-step span{font-size:12px}.tour-cursor{width:17px;height:22px}.tour-transport{gap:8px}.tour-transport button{min-width:104px;padding:8px 10px}.tour-transport .replay{min-width:0}}
+@media(prefers-reduced-motion:reduce){.tour-image.reveal{animation:none}.tour-step,.tour-hover-image{transition:none}}
+.sources{border-top:1px solid var(--rule);padding-top:20px;margin-top:36px;font-size:13px;line-height:1.65;color:#526269}.sources p{font-size:13px}.sources a{font-weight:500}
+@media(max-width:700px){.case{width:calc(100% - 40px);padding:42px 0 56px}h1{font-size:28px}.tags{margin-bottom:42px}.glance{padding:0;margin-bottom:44px}.glance .intro{font-size:19px;margin-bottom:28px}.glance dl,.subjects{grid-template-columns:1fr;gap:26px}.hero img{min-height:150px;object-fit:cover;object-position:56% center}}
+
+</style>
+</head>
+<body>
+<main>
+<figure class="hero"><img src="assets/climate-hero.webp" width="2370" height="712" alt="Aerial orchard landscape, transmission lines and approaching storm with an illustrative radar overlay" fetchpriority="high" decoding="async"></figure>
+<article class="case">
+<h1>Weather Intelligence - Geospatial Forecasting and AI Resolution</h1>
+<ul class="tags" aria-label="Design disciplines"><li>Discovery &amp; Framing</li><li>Geospatial Intelligence</li><li>Weather Forecasting</li><li>AI Resolution</li></ul>
+<section class="glance" aria-labelledby="glance">
+<h2 id="glance">At a glance</h2>
+<p class="intro">Helping growers use weather forecasts to make better decisions about the crops they manage.</p>
+<dl><div><dt>Role</dt><dd>Product design leadership, information architecture, interaction design, data visualization and rapid prototyping.</dd></div><div><dt>Challenge</dt><dd>Help users make sense of forecasts and sensor data when they have limited time to act.</dd></div><div><dt>Outcome</dt><dd>A design that takes the user from a weather alert to an understanding of the risk and a proposed response.</dd></div></dl>
+</section>
+<section>
+<h2>Goal: Helping agricultural customers make better operational decisions using weather intelligence</h2>
+<p>During my years at Jasper and then Cisco, Semios was one of our customers. They use connected weather stations and sensors to help growers manage frost, irrigation, pests and disease. What interested me was how weather data could be used alongside the information about each individual orchard block.</p>
+<p>I wanted to explore how we could help growers answer a few important questions: Which of my crops are at risk? When is the weather expected to arrive? How much confidence should I have in the forecast, and what can I do about it?</p>
+<p class="note">Semios was a Jasper and Cisco customer, and the Semios experience went live on our multi-tenant platform. The scenarios and personas shown here are illustrative. The Impact results come from our research with Semios users, and the Grid Weather figures are proposed targets.</p>
+<h2>Product design direction: focusing on customer needs</h2>
+<p>I focused on what a grower needs to accomplish rather than the number of weather layers we could offer. For instance, a forecast of freezing temperatures is much more useful when the grower can see which crops are exposed and how much time they have to prepare. My hypothesis: if we put the forecast, the crop's vulnerability and the possible response in the same workflow, growers could make those decisions more quickly.</p>
+<p>I used these two sample personas to think through the different needs:</p>
+<div class="subjects">
+<article><p class="persona-label">Agriculture · Operations</p><h3>Orchard operations manager</h3><p>Manages several orchard blocks and is responsible for coordinating people and equipment during a freeze. Needs to know which blocks to prioritize and when to begin protecting them.</p><h4>Key decision</h4><p>Which blocks require action, and how much lead time is available?</p></article>
+<article><p class="persona-label">Agriculture · Crop advisory</p><h3>Crop adviser</h3><p>Advises growers on how weather will affect particular crops. Needs to understand the local conditions and confidence in a forecast before recommending a response.</p><h4>Key decision</h4><p>Is the forecast consistent with the crop threshold and conditions on the ground?</p></article>
+</div>
+<h2>Synthesis</h2>
+<p>I organized the experience around three tasks: finding the areas of concern, identifying the affected orchard blocks and deciding whether a forecast warrants a response. I kept the selected orchard block and forecast together so the operator wouldn't lose their place when moving from the map to a more detailed view.</p>
+<p>Rather than creating a separate dashboard for weather, sensors, frost protection and irrigation, I used the orchard blocks as the common thread. This gave me a way to introduce other weather-related workflows, such as rain arrival or pest and disease risk, without reinventing the navigation.</p>
+<h2>Simplifying the interpretation of weather risk</h2>
+<p>I wanted growers to see how changing weather conditions would affect their individual orchard blocks without having to interpret several different sources of weather data. Using a question in plain language, the grower can narrow the map to the blocks that need attention. I put the results beside the map so the grower can see where those blocks are relative to one another.</p>
+<figure><img class="media" src="assets/semios-radar.png" width="1366" height="1347" alt="Semios rain-arrival map: orchard locations, weather overlays, time slider and docked query results" loading="lazy"><figcaption>Geospatial intelligence: rain arrival, affected orchard blocks and timeline in a shared view.</figcaption></figure>
+<p>The trade-off: fewer weather layers by default, in exchange for a clearer view of the risk. The underlying data, legends and forecast details are still available when needed.</p>
+<h2>Weather intelligence MVP</h2>
+<p>I began with frost protection because a grower has a limited window of time to prepare before the temperature drops. In this example, an orchard operations manager reviews a warning about an overnight freeze, locates the vulnerable blocks and checks the forecast against an example crop-damage threshold of 28°F.</p>
+<p>Here is the overview, where the operations manager begins their day:</p>
+<figure><img class="media" src="assets/semios-overview.png" width="1366" height="1000" alt="Semios overview dashboard with weather briefing, active alerts, frost-risk and connected orchard operations" loading="lazy"></figure>
+<p>Once the grower selects a block, I wanted them to see when the temperature was expected to drop, how long it might stay below the threshold and how confident we could be in that forecast. This information is brought together in the forecast detail page:</p>
+<figure><img class="media" src="assets/semios-forecast.png" width="1366" height="963" alt="Frost forecast showing the time series, damage threshold, probability and recommended response" loading="lazy"><figcaption>Forecast detail: interpret the predicted impact window and confidence against the crop threshold.</figcaption></figure>
+<h2>Impact</h2>
+<p>For me, the value of this experience is in how quickly growers can recognize a threat and make an informed decision. My design team and I ran onsite and contextual interviews with growers, crop advisors and agricultural operations staff, then built their user journeys from what we observed. We measured how quickly and how accurately they worked with the Semios experience on the Jasper platform.</p>
+<div class="trackonomy-results-metrics trackonomy-results-metrics-triple" aria-label="Semios research results">
+<div><span class="trackonomy-result-number">54%</span><span class="trackonomy-result-label">Reduction in time to identify priority frost risks, from 2 minutes to 55 seconds</span></div>
+<div><span class="trackonomy-result-number">57%</span><span class="trackonomy-result-label">Reduction in time from alert to reviewed response, from 7 to 3 minutes</span></div>
+<div><span class="trackonomy-result-number">+22 pp</span><span class="trackonomy-result-label">Improvement in correct interpretation of forecasts and uncertainty, from 71% to 93%</span></div>
+</div>
+<p>A faster decision isn't necessarily a better one, which is why correct interpretation of the forecast sits beside the time measures.</p>
+<h2>AI resolution: preparing for a hard freeze before it arrives</h2>
+<p>The forecast is only useful if the grower understands what it means for their crops. In the example below, AI brings the manager's attention to an approaching freeze and the blocks most likely to be affected. The manager can ask a question, explore the map and review when temperatures might fall below the crop-damage threshold.</p>
+<p>Alongside the warning, AI proposes a protection plan and explains why it made the recommendation. I wanted the grower to be able to review the forecast, the model run and the underlying evidence before deciding whether to act. AI proposes, people decide.</p>
+<p>Here is the sequence, from the first frost warning to the evidence behind the recommendation:</p>
+<div class="motion" id="semios-motion" data-demo="semios" tabindex="0" aria-label="Animated Semios frost decision walkthrough. Use left or right arrow keys to change steps.">
+  <div class="tour-theatre">
+    <nav class="motion-steps" aria-label="Walkthrough steps">
+      <button type="button" class="tour-step" aria-current="step" data-step="0"><strong>Briefing</strong><span>Identify the freeze risk</span></button>
+      <button type="button" class="tour-step" data-step="1"><strong>Risk map</strong><span>Find affected blocks</span></button>
+      <button type="button" class="tour-step" data-step="2"><strong>Block detail</strong><span>Inspect the selected orchard</span></button>
+      <button type="button" class="tour-step" data-step="3"><strong>Forecast detail</strong><span>Review the threshold</span></button>
+      <button type="button" class="tour-step" data-step="4"><strong>Forecast evidence</strong><span>Understand the recommendation</span></button>
+    </nav>
+    <div class="tour-viewport">
+      <img class="tour-image" src="assets/semios-overview.png" width="1366" height="1000" alt="Semios overview with severe frost briefing">
+      <img class="tour-hover-image" src="assets/semios-overview-hover.png" width="1366" height="1000" alt="" aria-hidden="true">
+      <div class="tour-pulse" aria-hidden="true"></div>
+      <div class="tour-cursor" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="tour-transport tour-controls">
+    <button class="play" type="button" aria-pressed="false"><span class="play-icon" aria-hidden="true"></span><span class="play-label">Play</span></button>
+    <button class="replay" type="button" aria-label="Restart walkthrough">Restart</button>
+    <progress class="tour-progress" value="0" max="36600" aria-label="Walkthrough playback progress"></progress>
+    <span class="tour-time" aria-hidden="true">0:00 / 0:37</span>
+  </div>
+</div>
+<h2>Weather intelligence - A scalable, flexible service for connected operations</h2>
+<p>Having spent much of my career designing for connected devices across industries, I was interested in how much of this experience could be applied to another use case. The map, forecasts and alerts could be familiar to both users, but the actions a grower takes are quite different from those of someone working for an electric utility. I gave each experience its own navigation and language.</p>
+<h3>From forecast to action: electricity distribution</h3>
+<p>Enexis, an electricity and gas distribution network operator in the Netherlands, was also a <a href="https://www.casestudies.com/company/cisco-jasper/case-study/enexis-netbeheer-customer-case-study" target="_blank" rel="noopener noreferrer">Cisco Jasper Control Center customer</a>. I used that kind of connected infrastructure as a starting point for the utility example. These Grid Weather designs explore a utility workflow, rather than depicting Enexis's product.</p>
+<p>For the second workflow, I wanted to focus less on interpreting the forecast and more on what happens when it calls for action. A utility operations manager needs to review the storm plan, coordinate crews and have a dispatcher review those assignments before the storm arrives.</p>
+<div class="motion" id="grid-motion" data-demo="grid" tabindex="0" aria-label="Animated Grid Weather operational response walkthrough. Use left or right arrow keys to change steps.">
+  <div class="tour-theatre">
+    <nav class="motion-steps" aria-label="Grid Weather walkthrough steps">
+      <button type="button" class="tour-step" aria-current="step" data-step="0"><strong>Action threshold</strong><span>Identify the response trigger</span></button>
+      <button type="button" class="tour-step" data-step="1"><strong>Storm readiness</strong><span>Review the plan and pending tasks</span></button>
+      <button type="button" class="tour-step" data-step="2"><strong>Crew staging</strong><span>Coordinate teams before impact</span></button>
+      <button type="button" class="tour-step" data-step="3"><strong>Dispatcher review</strong><span>Confirm readiness before approval</span></button>
+    </nav>
+    <div class="tour-viewport">
+      <img class="tour-image" src="assets/grid-forecast-clean.png" width="1366" height="963" alt="Grid Weather action threshold exceeded and proposed storm plan">
+      <img class="tour-hover-image" width="1366" height="1000" alt="" aria-hidden="true">
+      <div class="tour-pulse" aria-hidden="true"></div>
+      <div class="tour-cursor" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="tour-transport tour-controls">
+    <button class="play" type="button" aria-pressed="false"><span class="play-icon" aria-hidden="true"></span><span class="play-label">Play</span></button>
+    <button class="replay" type="button" aria-label="Restart Grid Weather walkthrough">Restart</button>
+    <progress class="tour-progress" value="0" max="28700" aria-label="Grid Weather playback progress"></progress>
+    <span class="tour-time" aria-hidden="true">0:00 / 0:29</span>
+  </div>
+</div>
+<p>An important distinction here is that a crew can be available without being authorized to deploy. I kept the proposed assignments in draft until the dispatcher has checked the routes, staging areas and crew availability. That is a very different decision from the one a grower makes, even though both workflows begin with a weather forecast.</p>
+<h2>Impact</h2>
+<p>For the utility workflow, I'd measure how much time we could give operations teams back before a storm and how easily they could complete the required review. These are the targets I'd evaluate in a field pilot, using assumed baselines.</p>
+<div class="trackonomy-results-metrics" aria-label="Illustrative validation targets">
+<div><span class="trackonomy-result-number">33%</span><span class="trackonomy-result-label">Target reduction in crew-staging coordination time, from 15 to 10 minutes</span></div>
+<div><span class="trackonomy-result-number">+15 pp</span><span class="trackonomy-result-label">Target improvement in unassisted completion of staging and dispatcher-review tasks, from 75% to 90%</span></div>
+</div>
+<p class="note">The next step would be to establish whether the proposed improvements give crews more time to prepare and reduce missed handoffs in the field.</p>
+</section>
+<footer class="sources"><p>Tools: Figma, AI-assisted prototyping and front-end development.</p><p><a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4277-1155" target="_blank" rel="noopener noreferrer">Semios designs</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4355-1155" target="_blank" rel="noopener noreferrer">Utility design exploration</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4375-184" target="_blank" rel="noopener noreferrer">Semios tooltip states</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4377-197" target="_blank" rel="noopener noreferrer">Grid Weather tooltip states</a></p></footer>
+</article>
+</main>
+<script>
+(() => {
+  const semiosSteps = [
+    { rail:0,file:'semios-overview',hover:'semios-overview-hover',hoverWindow:[2750,4650],height:1000,duration:6900,title:'Recognize the risk.',
+      desc:'The AI briefing highlights the coming hard freeze; check the model run and freshness, then open the risk map.',
+      alt:'Semios overview with hard-freeze briefing and model update',
+      hoverAlt:'Tooltip: Model run and freshness. 12Z is the UTC model cycle; data was updated six minutes ago.',
+      points:[[0,142,73,0],[450,142,73,0],[1350,340,267,0],[1950,340,267,0],[2750,791,116,0],[4650,791,116,0],[6100,230,394,0],[6900,230,394,0]],click:6380 },
+    { rail:1,file:'semios-risk-dismissed-clean',hover:'semios-risk-dismissed',hoverWindow:[1450,2800],height:1347,duration:4300,title:'Find the affected blocks.',
+      desc:'The full map shows the geographic extent of the freeze. Hover a point to inspect it, then expand the answer to see the matching blocks.',
+      alt:'Freeze-risk map with the query result rail dismissed',
+      hoverAlt:'Map tooltip: Exeter Mandarin Block 12, 24 degrees Fahrenheit low Thursday at 5 AM, high risk, 38 acres.',
+      points:[[0,230,394,0],[350,230,394,0],[1450,583,345,0],[2800,583,345,0],[3600,600,191,0],[4300,600,191,0]],click:3850 },
+    { rail:1,file:'semios-risk-clean',hover:'semios-risk',hoverWindow:[2350,3750],height:1347,duration:5500,title:'Compare the matching blocks.',
+      desc:'The answer rail narrows the territory to 14 vulnerable blocks. Hover the map point, then select Exeter Mandarin Block 12.',
+      alt:'Semios freeze risk map with a docked answer rail and filtered orchard results',
+      hoverAlt:'Map tooltip: Exeter Mandarin Block 12, 24 degrees Fahrenheit low Thursday at 5 AM, high risk, 38 acres.',
+      points:[[0,600,191,0],[350,600,191,0],[1250,256,246,0],[1650,256,246,0],[2350,583,345,0],[3750,583,345,0],[4850,260,321,0],[5500,260,321,0]],click:5050 },
+    { rail:2,file:'semios-risk-detail',height:1347,duration:5400,title:'Inspect the selected orchard block.',
+      desc:'The selected block opens its impact window and local frost forecast in the same rail. Inspect the damage threshold, then choose Open forecast.',
+      alt:'Selected Exeter Mandarin Block 12 with local forecast and impact details in the docked rail',
+      points:[[0,260,321,0],[400,260,321,0],[1500,233,434,0],[2600,233,434,0],[3500,301,548,55],[4100,301,548,55],[4750,325,646,100],[5400,325,646,100]],click:4950 },
+    { rail:3,file:'semios-forecast-clean',hover:'semios-forecast',hoverWindow:[2950,4750],height:963,duration:6500,title:'Inspect the threshold.',
+      desc:'The forecast compares a 62% damage probability with the 50% action threshold. Hover the peak, then choose Why this forecast? to open the evidence sheet.',
+      alt:'Semios forecast detail with ensemble uncertainty and action threshold',
+      hoverAlt:'Chart tooltip: Peak damage probability of 62 percent, Thursday at 5 AM.',
+      points:[[0,325,546,0],[350,325,546,0],[1400,220,278,0],[2050,220,278,0],[2950,516,422,0],[4750,516,422,0],[5700,820,340,0],[6500,820,340,0]],click:6000 },
+    { rail:4,file:'semios-explanation',hover:'semios-explanation-hover',hoverWindow:[4650,6500],height:1122,duration:8000,title:'Understand the recommendation.',
+      desc:'Inspect the drivers and ensemble confidence. The tooltip distinguishes model-member agreement from the probability of crop damage.',
+      alt:'Semios forecast explanation panel with key drivers, model confidence and data sources',
+      hoverAlt:'Ensemble confidence tooltip: 43 of 52 members project below 28°F; this is not the probability of crop damage.',
+      points:[[0,820,340,0],[350,820,340,0],[1400,752,113,0],[2250,752,113,0],[3250,806,371,0],[3750,806,371,0],[4650,779,538,0],[6500,779,538,0],[7450,753,623,77],[8000,753,623,77]] }
+  ];
+  const gridSteps = [
+    { rail:0,file:'grid-forecast-clean',hover:'grid-forecast',height:963,hoverWindow:[2300,3550],duration:4900,title:'Recognize the response trigger.',
+      desc:'The gust-risk probability reaches 62%, above the 50% operational action level. With nine assets above the threshold, the operator reviews the proposed storm response.',
+      alt:'Grid Weather high-wind action threshold exceeded with proposed storm plan',
+      hoverAlt:'Forecast peak tooltip: 62% probability of gusts at least 50 mph at Thursday 5 AM.',
+      points:[[0,213,165,0],[400,213,165,0],[1300,221,281,0],[1700,221,281,0],[2300,516,422,0],[3550,516,422,0],[4250,797,150,0],[4900,797,150,0]],click:4520 },
+    { rail:1,file:'grid-storm',height:1000,duration:7600,title:'Review the storm readiness plan.',
+      desc:'The proposed plan shows 38 hours to first impact, three of five readiness tasks complete and four crews available. Review the pending staging and approval tasks, then open crew coordination.',
+      alt:'Grid Weather storm readiness plan with readiness checklist, lead time, crew availability and incident timing',
+      points:[[0,797,150,0],[450,797,150,0],[1450,415,236,0],[2600,415,236,0],[3550,591,420,0],[4700,591,420,0],[5500,688,354,0],[6200,688,354,0],[6950,828,161,0],[7600,828,161,0]],click:7200 },
+    { rail:2,file:'grid-crew',hover:'grid-crew-window-hover',height:1000,hoverWindow:[5250,7300],duration:8500,title:'Coordinate the proposed crew staging.',
+      desc:'Four crews are available, none has been staged. Review the proposed assignments and target arrival times, then inspect the weather window for the staging deadline.',
+      alt:'Grid Weather crew coordination with available line crews, draft staging assignments, arrival times and weather window',
+      hoverAlt:'Staging window: target arrival Wednesday 8 PM Central Time, three hours before forecast impact.',
+      points:[[0,828,161,0],[450,828,161,0],[1500,604,246,0],[2350,604,246,0],[3400,697,343,0],[4300,697,343,0],[5250,298,551,0],[7300,298,551,0],[8050,389,551,0],[8500,389,551,0]] },
+    { rail:3,file:'grid-crew',hover:'grid-crew-review-hover',height:1000,hoverWindow:[2850,5500],duration:7700,title:'Keep authorization with the dispatcher.',
+      desc:'The dispatcher reviews the weather window, safe routes and crew availability. The screen explicitly indicates that no deployment is authorized; the staging plan stays a draft pending human approval.',
+      alt:'Grid Weather crew staging plan with explicit no-deployment-authorized dispatcher review status',
+      hoverAlt:'Dispatcher authorization: available crews are not deployed; confirm routes and assignments before approval.',
+      points:[[0,389,551,0],[750,389,551,0],[1850,504,551,0],[2850,720,535,0],[5500,720,535,0],[6400,700,589,0],[7700,700,589,0]] }
+  ];
+  function initTour(root,steps) {
+  let total=0;
+  const preloads=[];steps.forEach(step=>{step.offset=total;total+=step.duration;for(const file of [step.file,step.hover].filter(Boolean)){const preload=new Image();preload.src='assets/'+file+'.png';preloads.push(preload)}});
+  const image=root.querySelector('.tour-image'),hoverImage=root.querySelector('.tour-hover-image'), viewport=root.querySelector('.tour-viewport'), cursor=root.querySelector('.tour-cursor'), pulse=root.querySelector('.tour-pulse');
+  const buttons=[...root.querySelectorAll('.tour-step')];
+  const play=root.querySelector('.play'), replay=root.querySelector('.replay'), label=root.querySelector('.play-label'), progress=root.querySelector('.tour-progress'), clock=root.querySelector('.tour-time');
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+  let elapsed=0,index=-1,playing=false,frame=0,last=0,inView=false,manualPaused=reduce.matches;
+  progress.max=total;
+  const ease=t=>1-Math.pow(1-t,3);
+  const timeLabel=ms=>{const s=Math.floor(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+  function switchStep(i){
+    if(i===index)return;
+    index=i;const step=steps[i],nextSrc='assets/'+step.file+'.png';
+    const changed=image.getAttribute('src')!==nextSrc;
+    if(changed){image.classList.remove('reveal');image.src=nextSrc;}
+    image.alt=step.alt;image.setAttribute('aria-description',step.desc);image.height=step.height;
+    hoverImage.style.transition='none';hoverImage.style.opacity='0';hoverImage.height=step.height;
+    if(step.hover){hoverImage.src='assets/'+step.hover+'.png';hoverImage.alt=step.hoverAlt||''}
+    else hoverImage.removeAttribute('src');
+    hoverImage.setAttribute('aria-hidden','true');void hoverImage.offsetWidth;hoverImage.style.transition='';
+    if(changed&&!reduce.matches){void image.offsetWidth;image.classList.add('reveal')}
+    buttons.forEach((b,j)=>{if(j===step.rail)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
+  }
+  function sample(points,t){
+    let a=points[0],b=points[points.length-1];
+    for(let i=1;i<points.length;i++){if(t<=points[i][0]){a=points[i-1];b=points[i];break}}
+    const f=ease(Math.max(0,Math.min(1,(t-a[0])/Math.max(1,b[0]-a[0]))));
+    return [1,2,3].map(k=>a[k]+(b[k]-a[k])*f);
+  }
+  function render(){
+    const t=Math.max(0,Math.min(total-.01,elapsed));
+    const i=steps.findIndex(s=>t<s.offset+s.duration);
+    switchStep(i);const step=steps[i],local=t-step.offset;
+    const width=viewport.clientWidth, scale=width/900, height=viewport.clientHeight;
+    const point=reduce.matches?step.points[0].slice(1):sample(step.points,local);
+    const pan=Math.max(0,Math.min(point[2]*scale,width*step.height/1366-height));
+    const translate='translate3d(0,'+(-pan)+'px,0)';
+    image.style.transform=translate;hoverImage.style.transform=translate;
+    const hovered=!!step.hoverWindow&&local>=step.hoverWindow[0]&&local<step.hoverWindow[1];
+    hoverImage.style.opacity=hovered?'1':'0';
+    hoverImage.setAttribute('aria-hidden',hovered?'false':'true');
+    const x=point[0]*scale,y=point[1]*scale-pan;
+    cursor.style.opacity=reduce.matches?'0':'1';
+    cursor.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    const delta=local-(step.click??-10000);
+    if(!reduce.matches&&delta>=0&&delta<580){
+      const k=delta/580, size=.28+ease(k)*1.12;
+      pulse.style.opacity=String((1-k)*.88);
+      pulse.style.transform='translate3d('+(x-16)+'px,'+(y-16)+'px,0) scale('+size+')';
+      if(delta<150)cursor.style.transform+=' scale(.88)';
+    }else pulse.style.opacity='0';
+    progress.value=elapsed;clock.textContent=timeLabel(elapsed)+' / '+timeLabel(total+500);
+  }
+  function tick(now){
+    if(!playing)return;
+    if(last)elapsed=(elapsed+now-last)%total;
+    last=now;render();frame=requestAnimationFrame(tick);
+  }
+  function begin(){
+    if(playing||document.hidden)return;
+    playing=true;last=0;play.setAttribute('aria-pressed','true');label.textContent='Pause';frame=requestAnimationFrame(tick);
+  }
+  function pause(){
+    playing=false;cancelAnimationFrame(frame);last=0;play.setAttribute('aria-pressed','false');label.textContent='Play';
+  }
+  function seek(i,manual=true){
+    if(manual){manualPaused=true;pause()}
+    i=(i+buttons.length)%buttons.length;elapsed=steps.find(s=>s.rail===i).offset;
+    render();
+  }
+  buttons.forEach((b,i)=>b.addEventListener('click',()=>{seek(i)}));
+  play.addEventListener('click',()=>{
+    if(playing){manualPaused=true;pause()}
+    else {manualPaused=false;begin()}
+  });
+  replay.addEventListener('click',()=>{seek(0,false);manualPaused=false;begin()});
+  root.addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seek(steps[index].rail+(e.key==='ArrowRight'?1:-1))}
+  });
+  function visibility(){
+    if(document.hidden||!inView)pause();
+    else if(!manualPaused&&!reduce.matches)begin();
+  }
+  document.addEventListener('visibilitychange',visibility);
+  reduce.addEventListener('change',()=>{if(reduce.matches){manualPaused=true;pause();render()}});
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(entries=>{
+      inView=entries.some(e=>e.isIntersecting&&e.intersectionRatio>=.35);
+      visibility();
+    },{threshold:[0,.35]}).observe(root);
+  }else inView=true;
+  if('ResizeObserver' in window)new ResizeObserver(render).observe(viewport);
+  else window.addEventListener('resize',render);
+  seek(0,false);
+  }
+  document.querySelectorAll(".motion[data-demo]").forEach(root=>initTour(root,root.dataset.demo==="semios"?semiosSteps:gridSteps));
+})();
+</script>
+</body>
+</html>
