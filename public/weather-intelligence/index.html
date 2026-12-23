@@ -51,7 +51,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 .tour-transport{display:flex;align-items:center;gap:12px;margin-top:10px}
 .tour-transport button{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:white;color:var(--teal);border:1px solid #b5cdce;border-radius:3px;padding:8px 14px;font-size:13px;line-height:1.4;font-weight:600;white-space:nowrap;min-width:121px}
 .tour-transport button:hover{background:#f4f8f8}.tour-transport .replay{min-width:0}
-.tour-progress{height:3px;width:100%;appearance:none;display:block;border:0;background:#e0e7e7;min-width:24px}.tour-progress::-webkit-progress-bar{background:#e0e7e7}.tour-progress::-webkit-progress-value{background:var(--teal)}.tour-progress::-moz-progress-bar{background:var(--teal)}
+.tour-progress{-webkit-appearance:none;appearance:none;display:block;width:100%;min-width:24px;height:18px;margin:0;padding:0;border:0;background:transparent;cursor:pointer;touch-action:none;--p:0%}.tour-progress::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:linear-gradient(to right,var(--teal) var(--p),#e0e7e7 var(--p))}.tour-progress::-moz-range-track{height:3px;border-radius:2px;background:#e0e7e7}.tour-progress::-moz-range-progress{height:3px;border-radius:2px;background:var(--teal)}.tour-progress::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:12px;height:12px;margin-top:-4.5px;border-radius:50%;background:var(--teal);border:2px solid #fff;box-shadow:0 0 0 1px var(--teal)}.tour-progress::-moz-range-thumb{width:8px;height:8px;border-radius:50%;background:var(--teal);border:2px solid #fff;box-shadow:0 0 0 1px var(--teal)}.tour-progress:focus-visible{outline:2px solid #2368d6;outline-offset:3px}
 .tour-controls .tour-time{font-variant-numeric:tabular-nums;font-size:12px;color:#526269;white-space:nowrap}
 .tour-transport .play[aria-pressed=true] .play-icon{width:9px;height:11px;background:linear-gradient(to right,currentColor 0 33%,transparent 33% 66%,currentColor 66% 100%);clip-path:none}
 .play-icon{width:9px;height:11px;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
@@ -129,7 +129,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   <div class="tour-transport tour-controls">
     <button class="play" type="button" aria-pressed="false"><span class="play-icon" aria-hidden="true"></span><span class="play-label">Play</span></button>
     <button class="replay" type="button" aria-label="Restart walkthrough">Restart</button>
-    <progress class="tour-progress" value="0" max="36600" aria-label="Walkthrough playback progress"></progress>
+    <input class="tour-progress" type="range" min="0" max="36600" step="10" value="0" aria-label="Walkthrough playback progress" aria-valuetext="0:00">
     <span class="tour-time" aria-hidden="true">0:00 / 0:37</span>
   </div>
 </div>
@@ -156,7 +156,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   <div class="tour-transport tour-controls">
     <button class="play" type="button" aria-pressed="false"><span class="play-icon" aria-hidden="true"></span><span class="play-label">Play</span></button>
     <button class="replay" type="button" aria-label="Restart Enexis Netbeheer walkthrough">Restart</button>
-    <progress class="tour-progress" value="0" max="28700" aria-label="Enexis Netbeheer playback progress"></progress>
+    <input class="tour-progress" type="range" min="0" max="28700" step="10" value="0" aria-label="Enexis Netbeheer playback progress" aria-valuetext="0:00">
     <span class="tour-time" aria-hidden="true">0:00 / 0:29</span>
   </div>
 </div>
@@ -278,7 +278,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
       pulse.style.transform='translate3d('+(x-16)+'px,'+(y-16)+'px,0) scale('+size+')';
       if(delta<150)cursor.style.transform+=' scale(.88)';
     }else pulse.style.opacity='0';
-    progress.value=elapsed;clock.textContent=timeLabel(elapsed)+' / '+timeLabel(total+500);
+    progress.value=elapsed;progress.style.setProperty('--p',(elapsed/total*100)+'%');progress.setAttribute('aria-valuetext',timeLabel(elapsed)+' of '+timeLabel(total));clock.textContent=timeLabel(elapsed)+' / '+timeLabel(total+500);
   }
   function tick(now){
     if(!playing)return;
@@ -297,6 +297,11 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     i=(i+buttons.length)%buttons.length;elapsed=steps.find(s=>s.rail===i).offset;
     render();
   }
+  let scrubResume=false;
+  progress.addEventListener('pointerdown',()=>{scrubResume=playing;if(playing)pause()});
+  const endScrub=()=>{if(scrubResume){scrubResume=false;if(!document.hidden)begin()}};
+  progress.addEventListener('pointerup',endScrub);progress.addEventListener('pointercancel',endScrub);
+  progress.addEventListener('input',()=>{elapsed=Math.min(total-1,+progress.value);last=0;render()});
   buttons.forEach((b,i)=>b.addEventListener('click',()=>{seek(i)}));
   play.addEventListener('click',()=>{
     if(playing){manualPaused=true;pause()}
@@ -304,6 +309,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   });
   replay.addEventListener('click',()=>{seek(0,false);manualPaused=false;begin()});
   root.addEventListener('keydown',e=>{
+    if(e.target===progress)return;
     if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seek(steps[index].rail+(e.key==='ArrowRight'?1:-1))}
   });
   function visibility(){
