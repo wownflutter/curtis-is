@@ -90,7 +90,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <p>Rather than creating a separate dashboard for weather, sensors, frost protection and irrigation, I used the orchard blocks as the common thread. This gave me a way to introduce other weather-related workflows, such as rain arrival or pest and disease risk, without reinventing the navigation.</p>
 <h2>Simplifying the interpretation of weather risk</h2>
 <p>I wanted growers to see how changing weather conditions would affect their individual orchard blocks without having to interpret several different sources of weather data. Using a question in plain language, the grower can narrow the map to the blocks that need attention. I put the results beside the map so the grower can see where those blocks are relative to one another.</p>
-<figure><img class="media" src="assets/semios-radar.png" width="1366" height="1347" alt="Semios rain-arrival map: orchard locations, weather overlays, time slider and docked query results" loading="lazy"><figcaption>Geospatial intelligence: rain arrival, affected orchard blocks and timeline in a shared view.</figcaption></figure>
+<figure><img class="media" src="assets/semios-radar.png" width="1366" height="1347" alt="Semios rain-arrival map: orchard locations, weather overlays, time slider and docked results rail" loading="lazy"><figcaption>Geospatial intelligence: rain arrival, affected orchard blocks and timeline in a shared view.</figcaption></figure>
 <p>The trade-off: fewer weather layers by default, in exchange for a clearer view of the risk. The underlying data, legends and forecast details are still available when needed.</p>
 <h2>Weather intelligence MVP</h2>
 <p>I began with frost protection because a grower has a limited window of time to prepare before the temperature drops. In this example, an orchard operations manager reviews a warning about an overnight freeze, locates the vulnerable blocks and checks the forecast against an example crop-damage threshold of 28°F.</p>
@@ -182,13 +182,13 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
       hoverAlt:'Tooltip: Model run and freshness. 12Z is the UTC model cycle; data was updated six minutes ago.',
       points:[[0,142,73,0],[450,142,73,0],[1350,340,267,0],[1950,340,267,0],[2750,791,116,0],[4650,791,116,0],[6100,230,394,0],[6900,230,394,0]],click:6380 },
     { rail:1,file:'semios-risk-dismissed-clean',hover:'semios-risk-dismissed',hoverWindow:[1450,2800],height:1347,duration:4300,title:'Find the affected blocks.',
-      desc:'The full map shows the geographic extent of the freeze. Hover a point to inspect it, then expand the answer to see the matching blocks.',
-      alt:'Freeze-risk map with the query result rail dismissed',
+      desc:'The full map shows the geographic extent of the freeze. Hover a point to inspect it, then expand the briefing detail to see the matching blocks.',
+      alt:'Freeze-risk map with the briefing rail dismissed',
       hoverAlt:'Map tooltip: Exeter Mandarin Block 12, 24 degrees Fahrenheit low Thursday at 5 AM, high risk, 38 acres.',
       points:[[0,230,394,0],[350,230,394,0],[1450,583,345,0],[2800,583,345,0],[3600,600,191,0],[4300,600,191,0]],click:3850 },
     { rail:1,file:'semios-risk-clean',hover:'semios-risk',hoverWindow:[2350,3750],height:1347,duration:5500,title:'Compare the matching blocks.',
-      desc:'The answer rail narrows the territory to 14 vulnerable blocks. Hover the map point, then select Exeter Mandarin Block 12.',
-      alt:'Semios freeze risk map with a docked answer rail and filtered orchard results',
+      desc:'The briefing rail narrows the territory to 14 vulnerable blocks. Hover the map point, then select Exeter Mandarin Block 12.',
+      alt:'Semios freeze risk map with a docked briefing rail and filtered orchard results',
       hoverAlt:'Map tooltip: Exeter Mandarin Block 12, 24 degrees Fahrenheit low Thursday at 5 AM, high risk, 38 acres.',
       points:[[0,600,191,0],[350,600,191,0],[1250,256,246,0],[1650,256,246,0],[2350,583,345,0],[3750,583,345,0],[4850,260,321,0],[5500,260,321,0]],click:5050 },
     { rail:2,file:'semios-risk-detail',height:1347,duration:5400,title:'Inspect the selected orchard block.',
