@@ -67,17 +67,17 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <figure class="hero"><img src="assets/climate-hero.webp" width="2370" height="712" alt="Aerial orchard landscape, transmission lines and approaching storm with an illustrative radar overlay" fetchpriority="high" decoding="async"></figure>
 <article class="case">
 <h1>Weather Intelligence - Geospatial Forecasting and AI Resolution</h1>
-<ul class="tags" aria-label="Design disciplines"><li>Discovery &amp; Framing</li><li>Geospatial Intelligence</li><li>Weather Forecasting</li><li>AI Resolution</li></ul>
+<ul class="tags" aria-label="Design disciplines"><li>Discovery &amp; Framing</li><li>Geospatial Intelligence</li><li>Weather Forecasting</li><li>Energy Utilities</li><li>AI Resolution</li></ul>
 <section class="glance" aria-labelledby="glance">
 <h2 id="glance">At a glance</h2>
-<p class="intro">Helping growers use weather forecasts to make better decisions about the crops they manage.</p>
+<p class="intro">One weather intelligence service, two workflows: growers interpreting a forecast, and a utility acting on one.</p>
 <dl><div><dt>Role</dt><dd>Product design leadership, information architecture, interaction design, data visualization and rapid prototyping.</dd></div><div><dt>Challenge</dt><dd>Help users make sense of forecasts and sensor data when they have limited time to act.</dd></div><div><dt>Outcome</dt><dd>A design that takes the user from a weather alert to an understanding of the risk and a proposed response.</dd></div></dl>
 </section>
 <section>
 <h2>Goal: Helping agricultural customers make better operational decisions using weather intelligence</h2>
 <p>At Jasper and then Cisco, Semios was one of our customers. They use connected weather stations and sensors to help growers manage frost, irrigation, pests and disease. What interested me was how weather data could be used alongside the information about each individual orchard block.</p>
 <p>I wanted to explore how we could help growers answer a few important questions: Which of my crops are at risk? When is the weather expected to arrive? How much confidence should I have in the forecast, and what can I do about it?</p>
-<p class="note">Semios was a Jasper and Cisco customer, and the Semios experience went live on our multi-tenant platform. The scenarios and personas shown here are illustrative. The Impact results for both workflows are measured results.</p>
+<p class="note">Semios was a Jasper and Cisco customer, and the Semios experience went live on our multi-tenant platform. The scenarios and personas shown here are illustrative. The Impact results for the Semios and Enexis Netbeheer workflows are measured results.</p>
 <h2>Product design direction: focusing on customer needs</h2>
 <p>I focused on what a grower needs to accomplish rather than the number of weather layers we could offer. For instance, a forecast of freezing temperatures is much more useful when the grower can see which crops are exposed and how much time they have to prepare. My hypothesis is that if we put the forecast, the crop's vulnerability and the possible response in the same workflow, growers could make those decisions more quickly.</p>
 <p>I used these two sample personas to think through the different needs:</p>
@@ -98,7 +98,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <figure><img class="media" src="assets/semios-overview.png" width="1366" height="1000" alt="Semios overview dashboard with weather briefing, active alerts, frost-risk and connected orchard operations" loading="lazy"></figure>
 <p>Once the grower selects a block, I wanted them to see when the temperature was expected to drop, how long it might stay below the threshold and how confident we could be in that forecast. This information is brought together in the forecast detail page:</p>
 <figure><img class="media" src="assets/semios-forecast.png" width="1366" height="963" alt="Frost forecast showing the time series, damage threshold, probability and recommended response" loading="lazy"><figcaption>Forecast detail: interpret the predicted impact window and confidence against the crop threshold.</figcaption></figure>
-<h2>Impact</h2>
+<h2>Impact: Semios</h2>
 <p>For me, the value of this experience is in how quickly growers can recognize a threat and make an informed decision. My design team and I ran onsite and contextual interviews with growers, crop advisors and agricultural operations staff, then built their user journeys from what we observed. We measured how quickly and how accurately they worked with the Semios experience on the Jasper platform.</p>
 <div class="trackonomy-results-metrics trackonomy-results-metrics-triple" aria-label="Semios research results">
 <div><span class="trackonomy-result-number">54%</span><span class="trackonomy-result-label">Reduction in time to identify priority frost risks, from 2 minutes to 55 seconds</span></div>
@@ -137,7 +137,8 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <p>I have designed for connected devices across industries, so I was interested in how much of this experience could be applied to another use case. The map, forecasts and alerts could be familiar to both users, but the actions a grower takes are quite different from those of someone working for an electric utility. I gave each experience its own navigation and language.</p>
 <h3>From forecast to action: electricity distribution</h3>
 <p>Enexis Netbeheer, an electricity and gas distribution network operator in the Netherlands, was also a <a href="https://www.casestudies.com/company/cisco-jasper/case-study/enexis-netbeheer-customer-case-study" target="_blank" rel="noopener noreferrer">Cisco Jasper Control Center customer</a>. The same weather intelligence service went live for its operations teams, and the utility workflow below comes from that work.</p>
-<p>For the second workflow, I wanted to focus less on interpreting the forecast and more on what happens when it calls for action. A utility operations manager needs to review the storm plan, coordinate crews and have a dispatcher review those assignments before the storm arrives. The same approach works for any site, such as a substation or a wind farm, which becomes an asset with its own thresholds and its own next action.</p>
+<p>A grower interprets a forecast, while a utility acts on one. For this second workflow, I focused less on interpreting the forecast and more on what happens when it calls for action. A utility operations manager needs to review the storm plan, coordinate crews and have a dispatcher review those assignments before the storm arrives. The same approach works for any site, such as a substation or a wind farm, which becomes an asset with its own thresholds and its own next action.</p>
+<div class="subjects" style="grid-template-columns:minmax(0,1fr)"><article><p class="persona-label">Energy utilities · Operations</p><h3>Utility operations manager</h3><p>Reviews the storm plan and coordinates crews ahead of severe weather. Needs to know where crews should be staged before impact, and which assignments are ready for approval.</p><h4>Key decision</h4><p>Which crews to stage, and where, before impact?</p></article></div>
 <div class="motion" id="grid-motion" data-demo="grid" tabindex="0" aria-label="Animated Enexis Netbeheer operational response walkthrough. Use left or right arrow keys to change steps.">
   <div class="tour-theatre">
     <nav class="motion-steps" aria-label="Enexis Netbeheer walkthrough steps">
@@ -160,8 +161,8 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     <span class="tour-time" aria-hidden="true">0:00 / 0:29</span>
   </div>
 </div>
-<p>An important distinction here is that a crew can be available without being authorized to deploy. I kept the proposed assignments in draft until the dispatcher has checked the routes, staging areas and crew availability. That is a very different decision from the one a grower makes, even though both workflows begin with a weather forecast.</p>
-<h2>Impact</h2>
+<p>An important distinction here is that a crew can be available without being authorized to deploy. I kept the proposed assignments in draft until the dispatcher has checked the routes, staging areas and crew availability. As with the freeze plan, the system proposes and a person decides.</p>
+<h2>Impact: Enexis Netbeheer</h2>
 <p>For the utility workflow, we measured how much time operations teams got back before a storm and how easily they completed the required review.</p>
 <div class="trackonomy-results-metrics" aria-label="Enexis Netbeheer results">
 <div><span class="trackonomy-result-number">33%</span><span class="trackonomy-result-label">Reduction in crew-staging coordination time, from 15 to 10 minutes</span></div>
@@ -169,7 +170,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 </div>
 
 </section>
-<footer class="sources"><p>Tools: Figma, AI-assisted prototyping and front-end development.</p><p><a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4277-1155" target="_blank" rel="noopener noreferrer">Semios designs</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4355-1155" target="_blank" rel="noopener noreferrer">Utility design exploration</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4375-184" target="_blank" rel="noopener noreferrer">Semios tooltip states</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4377-197" target="_blank" rel="noopener noreferrer">Enexis Netbeheer tooltip states</a></p></footer>
+<footer class="sources"><p>Tools: Figma, AI-assisted prototyping and front-end development.</p><p><a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4277-1155" target="_blank" rel="noopener noreferrer">Semios designs</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4355-1155" target="_blank" rel="noopener noreferrer">Enexis Netbeheer designs</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4375-184" target="_blank" rel="noopener noreferrer">Semios tooltip states</a> · <a href="https://www.figma.com/design/MwYrC1aZPuNjmwTEf89C1Q/cj-semios?node-id=4377-197" target="_blank" rel="noopener noreferrer">Enexis Netbeheer tooltip states</a></p></footer>
 </article>
 </main>
 <script>
