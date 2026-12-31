@@ -38,7 +38,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 .tour-step[aria-current=step] strong{color:#0c111b;font-weight:700}
 .tour-step:hover{color:#202630;border-left-color:#9db9e6}
 .tour-step[aria-current=step]:hover{border-left-color:#2368d6}
-.tour-viewport{position:relative;min-width:0;overflow:hidden;aspect-ratio:1366/1000;background:#fff;box-shadow:0 5px 17px #1b28301e;isolation:isolate}
+.tour-viewport{position:relative;min-width:0;overflow:hidden;aspect-ratio:1366/1000;background:#fafafa;transition:aspect-ratio .45s ease;box-shadow:0 5px 17px #1b28301e;isolation:isolate}
 .tour-image{position:absolute;inset:0 0 auto;width:100%;height:auto;max-width:none;display:block;will-change:transform;user-select:none;pointer-events:none}
 .tour-hover-image{position:absolute;inset:0 0 auto;width:100%;height:auto;max-width:none;opacity:0;transition:opacity .18s ease-out;pointer-events:none;user-select:none;will-change:opacity,transform;z-index:2}.tour-image.reveal{animation:tour-screen-in .22s ease-out both}
 @keyframes tour-screen-in{from{opacity:.6}to{opacity:1}}
@@ -191,7 +191,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     { rail:0,file:'semios-overview',height:1116,duration:6900,title:'Recognize the risk.',
       desc:'The AI briefing highlights the coming hard freeze. Open the risk map to see which blocks are exposed.',
       alt:'Semios overview with hard-freeze briefing',
-      points:[[0,784,92,0],[800,784,92,0],[1700,165,389,0],[2400,165,389,0],[3500,235,470,40],[4300,235,470,40],[5300,235,470,76],[6900,235,470,76]],click:6380 },
+      points:[[0,784,92,0],[900,784,92,0],[1900,165,389,0],[2700,165,389,0],[3700,230,425,0],[6900,230,425,0]],click:6380 },
     { rail:1,file:'semios-risk-dismissed-clean',hover:'semios-risk-dismissed',hoverWindow:[1450,2800],height:1347,duration:4300,title:'Find the affected blocks.',
       desc:'The full map shows the geographic extent of the freeze. Hover a point to inspect it, then expand the briefing detail to see the matching blocks.',
       alt:'Freeze-risk map with the briefing rail dismissed',
@@ -254,7 +254,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     index=i;const step=steps[i],nextSrc='assets/'+step.file+'.png';
     const changed=image.getAttribute('src')!==nextSrc;
     if(changed){image.classList.remove('reveal');image.src=nextSrc;}
-    image.alt=step.alt;image.setAttribute('aria-description',step.desc);image.height=step.height;
+    image.alt=step.alt;image.setAttribute('aria-description',step.desc);image.height=step.height;viewport.style.aspectRatio='1366/'+step.height;
     hoverImage.style.transition='none';hoverImage.style.opacity='0';hoverImage.height=step.height;
     if(step.hover){hoverImage.src='assets/'+step.hover+'.png';hoverImage.alt=step.hoverAlt||''}
     else hoverImage.removeAttribute('src');
@@ -274,7 +274,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     switchStep(i);const step=steps[i],local=t-step.offset;
     const width=viewport.clientWidth, scale=width/900, height=viewport.clientHeight;
     const point=reduce.matches?step.points[0].slice(1):sample(step.points,local);
-    const pan=Math.max(0,Math.min(point[2]*scale,width*step.height/1366-height));
+    const pan=0;
     const translate='translate3d(0,'+(-pan)+'px,0)';
     image.style.transform=translate;hoverImage.style.transform=translate;
     const hovered=!!step.hoverWindow&&local>=step.hoverWindow[0]&&local<step.hoverWindow[1];
