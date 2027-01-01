@@ -32,24 +32,22 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 .tour-theatre{display:grid;grid-template-columns:minmax(145px,20%) minmax(0,1fr);align-items:start;gap:18px;padding:24px 22px 25px;background:#f0f1f4}
 .motion-steps{display:flex;flex-direction:column;gap:13px;margin:0;padding:0;min-width:0}
 .tour-step{position:relative;display:block;width:100%;text-align:left;background:transparent;border:0;border-left:2px solid transparent;border-radius:0;padding:2px 7px 4px 11px;font:400 13px/1.36 var(--text);color:#555963;cursor:pointer;transition:border-color .22s ease-out,color .22s ease-out}
-.tour-step strong{display:block;color:#1d222b;font-size:17px;line-height:1.2;letter-spacing:-.02em;font-weight:600;margin-bottom:4px}
-.tour-step span{display:block;line-height:1.4}
+.tour-step strong{display:block;color:#2a2f38;font-size:15px;line-height:1.3;letter-spacing:-.01em;font-weight:500}
 .tour-step[aria-current=step],.tour-step[aria-selected=true]{border-left-color:#2368d6;color:#303640}
-.tour-step[aria-current=step] strong,.tour-step[aria-selected=true] strong{color:#0c111b;font-weight:700}
+.tour-step[aria-current=step] strong,.tour-step[aria-selected=true] strong{color:#0c111b;font-weight:600}
 .tour-step:hover{color:#202630;border-left-color:#9db9e6}
 .tour-step[aria-current=step]:hover,.tour-step[aria-selected=true]:hover{border-left-color:#2368d6}
-@media(max-width:740px){.tour-theatre{grid-template-columns:1fr;gap:13px;padding:14px}.motion-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}.tour-step{padding:2px 5px 3px 8px}.tour-step strong{font-size:15px;margin-bottom:2px}.tour-step span{font-size:12px}}
+@media(max-width:740px){.tour-theatre{grid-template-columns:1fr;gap:13px;padding:14px}.motion-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}.tour-step{padding:2px 5px 3px 8px}.tour-step strong{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.tour-step{transition:none}}
 .screens{margin:27px 0 36px}
 .screen-stage{margin:0;min-width:0}
-.screen-frame{overflow:hidden;background:#fafafa;border-radius:2px;box-shadow:0 5px 17px #1b28301e}
-.screen-img{display:block;width:100%;height:auto;max-width:none}
-.screen-in{animation:screen-in .24s ease-out both}
-@keyframes screen-in{from{opacity:.5}to{opacity:1}}
-.screen-caption{margin:12px 2px 0;font:400 13.5px/1.5 var(--text);color:#51606a}
+.screen-frame{position:relative;overflow:hidden;background:#fafafa;border-radius:2px;box-shadow:0 5px 17px #1b28301e;aspect-ratio:1366/1116;transition:aspect-ratio .4s ease}
+.screen-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.screen-in{animation:screen-in .3s ease-out both}
+@keyframes screen-in{from{opacity:.35}to{opacity:1}}
 .persona-note{border-left:2px solid #c9d3d0;padding:1px 0 1px 16px;margin:22px 0 26px}
 .persona-note .persona-label{margin-top:0}
-@media(max-width:740px){.screen-caption{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.screen-in{animation:none}.screen-frame{transition:none}}
 @media(prefers-reduced-motion:reduce){.screen-in{animation:none}}
 .sources{border-top:1px solid var(--rule);padding-top:20px;margin-top:36px;font-size:13px;line-height:1.65;color:#526269}.sources p{font-size:13px}.sources a{font-weight:500}
 @media(max-width:700px){.case{width:calc(100% - 40px);padding:42px 0 56px}h1{font-size:28px}.tags{margin-bottom:42px}.glance{padding:0;margin-bottom:44px}.glance .intro{font-size:19px;margin-bottom:28px}.glance dl,.subjects{grid-template-columns:1fr;gap:26px}.hero img{min-height:150px;object-fit:cover;object-position:56% center}}
@@ -102,15 +100,14 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <div class="motion screens" id="semios-motion" data-demo="semios">
   <div class="tour-theatre">
     <nav class="motion-steps" role="tablist" aria-label="Semios frost decision screens">
-      <button type="button" class="tour-step" role="tab" aria-selected="true" data-file="semios-overview" data-h="1116" data-alt="Semios overview with the hard-freeze briefing, blocks at risk and first impact time" data-cap="The AI briefing flags a coming hard freeze, with the blocks at risk and the first impact time."><strong>Briefing</strong><span>Identify the freeze risk</span></button>
-      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="semios-risk-clean" data-h="1347" data-alt="Semios freeze-risk map narrowed to the 14 vulnerable orchard blocks beside a docked briefing rail" data-cap="The map narrows to the 14 vulnerable blocks so the manager can see where the risk is."><strong>Risk map</strong><span>Find the affected blocks</span></button>
-      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="semios-risk-detail" data-h="1347" data-alt="Selected Exeter Mandarin Block 12 with its impact window and local frost forecast" data-cap="The selected block opens its impact window and local frost forecast in the same view."><strong>Block detail</strong><span>Inspect the orchard</span></button>
-      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="semios-forecast-clean" data-h="963" data-alt="Semios forecast detail with a 62 percent damage probability against the 50 percent action threshold" data-cap="The forecast sets a 62% damage probability against the 50% action threshold."><strong>Forecast detail</strong><span>Review the threshold</span></button>
-      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="semios-explanation" data-h="1122" data-alt="Semios forecast explanation with key drivers, model confidence and data sources" data-cap="The evidence panel shows the drivers and model confidence behind the recommendation."><strong>Forecast evidence</strong><span>Understand the recommendation</span></button>
+      <button type="button" class="tour-step" role="tab" aria-selected="true" data-file="semios-overview" data-h="1116" data-alt="Semios overview with the hard-freeze briefing, blocks at risk and first impact time"><strong>Briefing</strong></button>
+      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="semios-risk-clean" data-h="1347" data-alt="Semios freeze-risk map narrowed to the 14 vulnerable orchard blocks beside a docked briefing rail"><strong>Risk map</strong></button>
+      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="semios-risk-detail" data-h="1347" data-alt="Selected Exeter Mandarin Block 12 with its impact window and local frost forecast"><strong>Block detail</strong></button>
+      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="semios-forecast-clean" data-h="963" data-alt="Semios forecast detail with a 62 percent damage probability against the 50 percent action threshold"><strong>Forecast detail</strong></button>
+      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="semios-explanation" data-h="1122" data-alt="Semios forecast explanation with key drivers, model confidence and data sources"><strong>Forecast evidence</strong></button>
     </nav>
     <figure class="screen-stage">
-      <div class="screen-frame"><img class="screen-img" src="assets/semios-overview.png" width="1366" height="1116" alt="Semios overview with the hard-freeze briefing, blocks at risk and first impact time"></div>
-      <figcaption class="screen-caption">The AI briefing flags a coming hard freeze, with the blocks at risk and the first impact time.</figcaption>
+      <div class="screen-frame" style="aspect-ratio:1366/1116"><img class="screen-img" src="assets/semios-overview.png" width="1366" height="1116" alt="Semios overview with the hard-freeze briefing, blocks at risk and first impact time"></div>
     </figure>
   </div>
 </div>
@@ -133,14 +130,13 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <div class="motion screens" id="grid-motion" data-demo="grid">
   <div class="tour-theatre">
     <nav class="motion-steps" role="tablist" aria-label="Enexis Netbeheer response screens">
-      <button type="button" class="tour-step" role="tab" aria-selected="true" data-file="grid-forecast-clean" data-h="963" data-alt="Enexis Netbeheer forecast with gust-risk probability above the 50 percent action level" data-cap="Gust-risk probability passes the 50% action level, with nine assets above the threshold."><strong>Action threshold</strong><span>Identify the response trigger</span></button>
-      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="grid-storm" data-h="1000" data-alt="Enexis Netbeheer storm readiness plan with lead time, readiness checklist and crew availability" data-cap="The plan shows lead time to first impact, readiness tasks and crews available."><strong>Storm readiness</strong><span>Review the plan and tasks</span></button>
-      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="grid-crew" data-h="1000" data-alt="Enexis Netbeheer crew coordination with available crews, draft assignments and target arrival times" data-cap="Four crews, with draft assignments and target arrival times before the weather window."><strong>Crew staging</strong><span>Coordinate teams before impact</span></button>
-      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="grid-crew-review-hover" data-h="1000" data-alt="Enexis Netbeheer crew staging with an explicit no-deployment-authorized dispatcher review status" data-cap="Assignments stay a draft: no deployment is authorized until the dispatcher confirms routes and crews."><strong>Dispatcher review</strong><span>Confirm readiness before approval</span></button>
+      <button type="button" class="tour-step" role="tab" aria-selected="true" data-file="grid-forecast-clean" data-h="963" data-alt="Enexis Netbeheer forecast with gust-risk probability above the 50 percent action level"><strong>Action threshold</strong></button>
+      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="grid-storm" data-h="1000" data-alt="Enexis Netbeheer storm readiness plan with lead time, readiness checklist and crew availability"><strong>Storm readiness</strong></button>
+      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="grid-crew" data-h="1000" data-alt="Enexis Netbeheer crew coordination with available crews, draft assignments and target arrival times"><strong>Crew staging</strong></button>
+      <button type="button" class="tour-step" role="tab" aria-selected="false" tabindex="-1" data-file="grid-crew-review-hover" data-h="1000" data-alt="Enexis Netbeheer crew staging with an explicit no-deployment-authorized dispatcher review status"><strong>Dispatcher review</strong></button>
     </nav>
     <figure class="screen-stage">
-      <div class="screen-frame"><img class="screen-img" src="assets/grid-forecast-clean.png" width="1366" height="963" alt="Enexis Netbeheer forecast with gust-risk probability above the 50 percent action level"></div>
-      <figcaption class="screen-caption">Gust-risk probability passes the 50% action level, with nine assets above the threshold.</figcaption>
+      <div class="screen-frame" style="aspect-ratio:1366/963"><img class="screen-img" src="assets/grid-forecast-clean.png" width="1366" height="963" alt="Enexis Netbeheer forecast with gust-risk probability above the 50 percent action level"></div>
     </figure>
   </div>
 </div>
@@ -161,16 +157,15 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   function initScreens(root){
     const tabs=[...root.querySelectorAll('.tour-step')];
     const img=root.querySelector('.screen-img');
-    const cap=root.querySelector('.screen-caption');
-    if(!tabs.length||!img||!cap)return;
+    const frame=root.querySelector('.screen-frame');
+    if(!tabs.length||!img||!frame)return;
     tabs.forEach(t=>{const pre=new Image();pre.src='assets/'+t.dataset.file+'.png';});
     function show(tab,focus){
       tabs.forEach(t=>{const on=t===tab;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;});
+      frame.style.aspectRatio='1366/'+tab.dataset.h;
       img.classList.remove('screen-in');void img.offsetWidth;
       img.src='assets/'+tab.dataset.file+'.png';
-      img.width=1366;img.height=+tab.dataset.h;
       img.alt=tab.dataset.alt||'';
-      cap.textContent=tab.dataset.cap||'';
       img.classList.add('screen-in');
       if(focus)tab.focus();
     }
