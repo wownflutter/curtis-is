@@ -191,7 +191,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     { rail:0,file:'semios-overview',height:1116,duration:6900,title:'Recognize the risk.',
       desc:'The AI briefing highlights the coming hard freeze. Open the risk map to see which blocks are exposed.',
       alt:'Semios overview with hard-freeze briefing',
-      points:[[0,784,92,0],[900,784,92,0],[1900,165,389,0],[2700,165,389,0],[3700,230,425,0],[6900,230,425,0]],click:6380 },
+      points:[[0,784,92,0],[900,784,92,0],[1900,165,389,0],[2700,165,389,0],[3700,227,454,0],[6900,227,454,0]],click:6380 },
     { rail:1,file:'semios-risk-dismissed-clean',hover:'semios-risk-dismissed',hoverWindow:[1450,2800],height:1347,duration:4300,title:'Find the affected blocks.',
       desc:'The full map shows the geographic extent of the freeze. Hover a point to inspect it, then expand the briefing detail to see the matching blocks.',
       alt:'Freeze-risk map with the briefing rail dismissed',
@@ -280,14 +280,14 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     const hovered=!!step.hoverWindow&&local>=step.hoverWindow[0]&&local<step.hoverWindow[1];
     hoverImage.style.opacity=hovered?'1':'0';
     hoverImage.setAttribute('aria-hidden',hovered?'false':'true');
-    const x=point[0]*scale,y=point[1]*scale-pan;
+    const x=point[0]*scale,y=point[1]*scale-pan,cs=width/1366;
     cursor.style.opacity=reduce.matches?'0':'1';
-    cursor.style.transform='translate3d('+x+'px,'+y+'px,0)';
+    cursor.style.transform='translate3d('+x+'px,'+y+'px,0) scale('+cs+')';
     const delta=local-(step.click??-10000);
     if(!reduce.matches&&delta>=0&&delta<580){
       const k=delta/580, size=.28+ease(k)*1.12;
       pulse.style.opacity=String((1-k)*.88);
-      pulse.style.transform='translate3d('+(x-16)+'px,'+(y-16)+'px,0) scale('+size+')';
+      pulse.style.transform='translate3d('+(x-16*cs)+'px,'+(y-16*cs)+'px,0) scale('+(size*cs)+')';
       if(delta<150)cursor.style.transform+=' scale(.88)';
     }else pulse.style.opacity='0';
     progress.value=elapsed;progress.style.setProperty('--p',(elapsed/total*100)+'%');progress.setAttribute('aria-valuetext',timeLabel(elapsed)+' of '+timeLabel(total));clock.textContent=timeLabel(elapsed)+' / '+timeLabel(total+500);
