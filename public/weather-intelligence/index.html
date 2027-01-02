@@ -16,6 +16,14 @@ h1,h2,h3,h4{font-family:var(--heading);color:var(--ink);font-weight:600;line-hei
 .glance{margin:0 0 64px;padding:8px 0 0}.glance h2{font-size:22px;margin:0 0 14px}.glance .intro{max-width:48ch;font-size:22px;line-height:1.5;font-weight:500;color:var(--ink);margin:0 0 36px}.glance dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin:0}.glance dt{font:700 15px/1.35 var(--heading);margin:0 0 10px}.glance dd{margin:0;color:var(--body);font-size:15px;line-height:1.65}
 .note{font-size:13px;color:#526269;line-height:1.65;margin:15px 0 25px}.subjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin:24px 0 32px}.subjects article{border-top:1px solid var(--rule);padding:18px 0 0}.subjects p{font-size:15px}.persona-label{font-size:13px;color:var(--teal);font-weight:600;margin:0 0 8px}.subjects h3{margin:0 0 8px;font-size:19px}
 figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size:14px;line-height:1.6;color:#526269;margin-top:12px}.media{border:1px solid #e2e5e6}
+.rain-demo{margin:27px 0 32px}
+.rain-stage{position:relative;aspect-ratio:1366/1347;border:1px solid #e2e5e6;border-radius:2px;overflow:hidden;background:#fafafa}
+.rain-img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rain-after{opacity:0;transition:opacity .55s ease}
+.rain-type{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;transition:opacity .45s ease}
+.q-caret{animation:qblink 1.05s step-end infinite}
+@keyframes qblink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.rain-after{transition:none}.q-caret{animation:none}}
 /* Marketplace impact metrics — same component structure and typography. */
 .case .trackonomy-results-metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; margin:32px 0; text-align:left; }
 .case .trackonomy-results-metrics > div { display:flex; flex-direction:column; gap:10px; }
@@ -91,7 +99,14 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <p>Rather than creating a separate dashboard for weather, sensors, frost protection and irrigation, I used the orchard blocks as the common thread. This gave me a way to introduce other weather-related workflows, such as rain arrival or pest and disease risk, without reinventing the navigation.</p>
 <h2>Simplifying the interpretation of weather risk</h2>
 <p>I wanted growers to see how changing weather conditions would affect their individual orchard blocks without having to interpret several different sources of weather data. Using a question in plain language, the grower can narrow the map to the blocks that need attention. I put the results beside the map so the grower can see where those blocks are relative to one another.</p>
-<figure><img class="media" src="assets/semios-radar.png" width="1366" height="1347" alt="Semios rain-arrival map: orchard locations, weather overlays, time slider and docked results rail" loading="lazy"><figcaption>Geospatial intelligence: rain arrival, affected orchard blocks and timeline in a shared view.</figcaption></figure>
+<figure class="rain-demo" aria-label="Semios answering a plain-language rain question, from an empty search to a filtered map">
+<div class="rain-stage">
+<img class="rain-img rain-before" src="assets/semios-radar-empty.png" width="1366" height="1347" alt="" aria-hidden="true">
+<img class="rain-img rain-after" src="assets/semios-radar.png" width="1366" height="1347" alt="Semios rain-arrival map: a plain-language question is answered from live radar and a short-range nowcast, filtering the map to the 14 blocks in the rain path, with arrival times and a spray window.">
+<svg class="rain-type" viewBox="0 0 1366 1347" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><text x="303" y="241" font-family="Inter, Arial, sans-serif" font-size="17" fill="#1a2a28"><tspan class="q-typed"></tspan><tspan class="q-caret">|</tspan></text></svg>
+</div>
+<figcaption>Geospatial intelligence: a plain-language question, answered from live radar and a short-range nowcast, filters the map to the blocks in the rain path.</figcaption>
+</figure>
 <p>The trade-off: fewer weather layers by default, in exchange for a clearer view of the risk. The underlying data, legends and forecast details are still available when needed.</p>
 <h2>AI resolution: preparing for a hard freeze before it arrives</h2>
 <p>The forecast is only useful if the grower understands what it means for their crops. I began with frost protection, where an operations manager has a limited window to prepare before the temperature drops. AI brings the manager's attention to an approaching freeze and the blocks most likely to be affected, checked against an example crop-damage threshold of 28°F.</p>
@@ -182,6 +197,34 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     });
   }
   document.querySelectorAll('.screens').forEach(initScreens);
+})();
+(() => {
+  const demo = document.querySelector('.rain-demo');
+  if(!demo) return;
+  const after = demo.querySelector('.rain-after');
+  const svg = demo.querySelector('.rain-type');
+  const typed = demo.querySelector('.q-typed');
+  const caret = demo.querySelector('.q-caret');
+  const Q = 'When does rain reach the Delano blocks, and is there a spray window before it?';
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let timers = [], running = false, inView = false;
+  const at = (ms, fn) => timers.push(setTimeout(fn, ms));
+  function reset(){ timers.forEach(clearTimeout); timers = []; after.style.opacity = '0'; svg.style.opacity = '1'; typed.textContent = ''; caret.style.display = ''; }
+  function cycle(){
+    reset();
+    let t = 750; const per = 24;
+    for(let i = 1; i <= Q.length; i++){ at(t, () => { typed.textContent = Q.slice(0, i); }); t += per; }
+    t += 550; at(t, () => { after.style.opacity = '1'; svg.style.opacity = '0'; caret.style.display = 'none'; });
+    t += 4200; at(t, () => { if(running && inView && !reduce.matches) cycle(); });
+  }
+  function start(){ if(running) return; running = true; cycle(); }
+  function stop(){ running = false; timers.forEach(clearTimeout); timers = []; }
+  function applyReduce(){ if(reduce.matches){ stop(); after.style.opacity = '1'; svg.style.opacity = '0'; caret.style.display = 'none'; } }
+  if(reduce.matches){ applyReduce(); }
+  else if('IntersectionObserver' in window){
+    new IntersectionObserver(es => { inView = es.some(e => e.isIntersecting && e.intersectionRatio >= .4); if(inView) start(); else stop(); }, {threshold:[0,.4]}).observe(demo);
+  } else { inView = true; start(); }
+  reduce.addEventListener('change', applyReduce);
 })();
 </script>
 </body>
