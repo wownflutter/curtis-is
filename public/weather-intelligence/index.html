@@ -19,7 +19,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 .rain-demo{margin:27px 0 32px}
 .rain-stage{position:relative;aspect-ratio:1366/1347;border:1px solid #e2e5e6;border-radius:2px;overflow:hidden;background:#fafafa}
 .rain-img{position:absolute;inset:0;width:100%;height:100%;display:block}
-.rain-after{opacity:0;transition:opacity .55s ease}
+.rain-after{opacity:0;transition:opacity .8s ease}
 .rain-type{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;transition:opacity .45s ease}
 .q-caret{animation:qblink 1.05s step-end infinite}
 @keyframes qblink{50%{opacity:0}}
@@ -103,7 +103,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
 <div class="rain-stage">
 <img class="rain-img rain-before" src="assets/semios-radar-empty.png" width="1366" height="1347" alt="" aria-hidden="true">
 <img class="rain-img rain-after" src="assets/semios-radar.png" width="1366" height="1347" alt="Semios rain-arrival map: a plain-language question is answered from live radar and a short-range nowcast, filtering the map to the 14 blocks in the rain path, with arrival times and a spray window.">
-<svg class="rain-type" viewBox="0 0 1366 1347" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><text x="303" y="241" font-family="Inter, Arial, sans-serif" font-size="17" fill="#1a2a28"><tspan class="q-typed"></tspan><tspan class="q-caret">|</tspan></text></svg>
+<svg class="rain-type" viewBox="0 0 1366 1347" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><text x="303" y="241" font-family="Inter, Arial, sans-serif" font-size="17" fill="#1a2a28"><tspan class="q-typed"></tspan><tspan class="q-caret">|</tspan></text><circle class="q-pulse" cx="0" cy="0" r="14" fill="rgba(47,111,228,.2)" stroke="#2f6fe4" stroke-width="2" opacity="0"></circle><image class="q-cursor" href="assets/or-cursor.png" width="20" height="23.75" opacity="0"></image></svg>
 </div>
 <figcaption>Geospatial intelligence: a plain-language question, answered from live radar and a short-range nowcast, filters the map to the blocks in the rain path.</figcaption>
 </figure>
@@ -205,21 +205,56 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   const svg = demo.querySelector('.rain-type');
   const typed = demo.querySelector('.q-typed');
   const caret = demo.querySelector('.q-caret');
+  const cursor = demo.querySelector('.q-cursor');
+  const pulse = demo.querySelector('.q-pulse');
   const Q = 'When does rain reach the Delano blocks, and is there a spray window before it?';
+  const FIELD = [300, 232], ASK = [1282, 232], START = [840, 910];
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let timers = [], running = false, inView = false;
+  let timers = [], running = false, inView = false, token = 0, cur = START.slice();
   const at = (ms, fn) => timers.push(setTimeout(fn, ms));
-  function reset(){ timers.forEach(clearTimeout); timers = []; after.style.opacity = '0'; svg.style.opacity = '1'; typed.textContent = ''; caret.style.display = ''; }
+  const ease = t => t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2;
+  function place(x, y){ cur = [x, y]; cursor.setAttribute('transform', 'translate(' + (x - 1.5) + ' ' + (y - 1.5) + ')'); }
+  function tweenCursor(to, dur, tok){
+    const from = cur.slice(), t0 = performance.now();
+    (function step(now){
+      if(tok !== token) return;
+      const k = Math.min(1, (now - t0) / dur), e = ease(k);
+      place(from[0] + (to[0] - from[0]) * e, from[1] + (to[1] - from[1]) * e);
+      if(k < 1) requestAnimationFrame(step);
+    })(performance.now());
+  }
+  function pulseAt(x, y, tok){
+    pulse.setAttribute('cx', x); pulse.setAttribute('cy', y);
+    const t0 = performance.now(), dur = 560;
+    (function step(now){
+      if(tok !== token) return;
+      const k = Math.min(1, (now - t0) / dur);
+      pulse.setAttribute('r', 14 + 32 * k);
+      pulse.setAttribute('opacity', (1 - k) * 0.5);
+      if(k < 1) requestAnimationFrame(step); else pulse.setAttribute('opacity', 0);
+    })(performance.now());
+  }
+  function reset(){
+    token++; timers.forEach(clearTimeout); timers = [];
+    after.style.opacity = '0'; svg.style.opacity = '1'; typed.textContent = '';
+    caret.style.display = 'none'; pulse.setAttribute('opacity', 0);
+    cursor.setAttribute('opacity', '0'); place(START[0], START[1]);
+  }
   function cycle(){
     reset();
-    let t = 750; const per = 24;
+    const tok = token;
+    at(300, () => { cursor.setAttribute('opacity', '1'); tweenCursor(FIELD, 850, tok); });
+    at(1200, () => { pulseAt(FIELD[0], FIELD[1], tok); caret.style.display = ''; });
+    let t = 1500; const per = 30;
     for(let i = 1; i <= Q.length; i++){ at(t, () => { typed.textContent = Q.slice(0, i); }); t += per; }
-    t += 550; at(t, () => { after.style.opacity = '1'; svg.style.opacity = '0'; caret.style.display = 'none'; });
+    t += 350; at(t, () => tweenCursor(ASK, 700, tok));
+    t += 800; at(t, () => pulseAt(ASK[0], ASK[1], tok));
+    t += 320; at(t, () => { after.style.opacity = '1'; svg.style.opacity = '0'; caret.style.display = 'none'; });
     t += 4200; at(t, () => { if(running && inView && !reduce.matches) cycle(); });
   }
   function start(){ if(running) return; running = true; cycle(); }
-  function stop(){ running = false; timers.forEach(clearTimeout); timers = []; }
-  function applyReduce(){ if(reduce.matches){ stop(); after.style.opacity = '1'; svg.style.opacity = '0'; caret.style.display = 'none'; } }
+  function stop(){ running = false; token++; timers.forEach(clearTimeout); timers = []; }
+  function applyReduce(){ if(reduce.matches){ stop(); after.style.opacity = '1'; svg.style.opacity = '0'; caret.style.display = 'none'; cursor.setAttribute('opacity', '0'); } }
   if(reduce.matches){ applyReduce(); }
   else if('IntersectionObserver' in window){
     new IntersectionObserver(es => { inView = es.some(e => e.isIntersecting && e.intersectionRatio >= .4); if(inView) start(); else stop(); }, {threshold:[0,.4]}).observe(demo);
