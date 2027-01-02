@@ -194,28 +194,53 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     const tabs=[...root.querySelectorAll('.tour-step')];
     const img=root.querySelector('.screen-img');
     const frame=root.querySelector('.screen-frame');
-    if(!tabs.length||!img||!frame)return;
+    const theatre=root.querySelector('.tour-theatre');
+    if(!tabs.length||!img||!frame||!theatre)return;
     tabs.forEach(t=>{const pre=new Image();pre.src='assets/'+t.dataset.file+'.png';});
-    function show(tab,focus){
+    const DWELL=2200, N=tabs.length, TOTAL=N*DWELL;
+    const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+    let clock=0, playing=false, scrubbing=false, last=0, raf=null, inView=false, cur=-1;
+    function showStep(i){
+      const tab=tabs[i];
       tabs.forEach(t=>{const on=t===tab;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;});
       frame.style.aspectRatio='1366/'+tab.dataset.h;
       img.classList.remove('screen-in');void img.offsetWidth;
-      img.src='assets/'+tab.dataset.file+'.png';
-      img.alt=tab.dataset.alt||'';
+      img.src='assets/'+tab.dataset.file+'.png'; img.alt=tab.dataset.alt||'';
       img.classList.add('screen-in');
-      if(focus)tab.focus();
     }
+    const player=document.createElement('div'); player.className='rain-player';
+    player.innerHTML='<button class="rp-btn" type="button" aria-label="Play"></button><div class="rp-track"><div class="rp-rail"></div><div class="rp-fill"></div><div class="rp-knob"></div></div><span class="rp-time">0:00 / 0:00</span>';
+    theatre.after(player);
+    const btn=player.querySelector('.rp-btn'), track=player.querySelector('.rp-track'), fillEl=player.querySelector('.rp-fill'), knob=player.querySelector('.rp-knob'), timeEl=player.querySelector('.rp-time');
+    const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+    const fmt=ms=>{const s=Math.round(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};
+    const ICON_PLAY='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3 L13 8 L4 13 Z" fill="currentColor"></path></svg>';
+    const ICON_PAUSE='<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="3" width="3.2" height="10" fill="currentColor"></rect><rect x="8.8" y="3" width="3.2" height="10" fill="currentColor"></rect></svg>';
+    function setBtn(){btn.innerHTML=playing?ICON_PAUSE:ICON_PLAY;btn.setAttribute('aria-label',playing?'Pause':'Play');}
+    function renderClock(){ const i=Math.min(N-1,Math.floor(clock/DWELL)); if(i!==cur){cur=i;showStep(i);} const p=clamp(clock/TOTAL,0,1); fillEl.style.width=(p*100)+'%'; knob.style.left=(p*100)+'%'; timeEl.textContent=fmt(clock)+' / '+fmt(TOTAL); }
+    function frameT(ts){ if(last){const dt=ts-last; if(playing&&!scrubbing){clock+=dt; if(clock>=TOTAL)clock-=TOTAL;}} last=ts; renderClock(); if(playing)raf=requestAnimationFrame(frameT); else raf=null; }
+    function play(){ if(reduce.matches||playing)return; playing=true; setBtn(); last=0; raf=requestAnimationFrame(frameT); }
+    function pause(){ if(!playing)return; playing=false; setBtn(); if(raf){cancelAnimationFrame(raf);raf=null;} renderClock(); }
+    function seek(x){ const r=track.getBoundingClientRect(); clock=clamp((x-r.left)/r.width,0,1)*TOTAL; if(clock>=TOTAL)clock=TOTAL-1; renderClock(); }
+    track.addEventListener('pointerdown',e=>{scrubbing=true;try{track.setPointerCapture(e.pointerId);}catch(_){}seek(e.clientX);});
+    track.addEventListener('pointermove',e=>{if(scrubbing)seek(e.clientX);});
+    const end=()=>{if(scrubbing){scrubbing=false;last=0;}};
+    track.addEventListener('pointerup',end); track.addEventListener('pointercancel',end);
+    btn.addEventListener('click',()=>{playing?pause():play();});
     tabs.forEach((tab,i)=>{
-      tab.addEventListener('click',()=>show(tab,false));
-      tab.addEventListener('keydown',e=>{
-        let n=-1;
-        if(e.key==='ArrowRight'||e.key==='ArrowDown')n=(i+1)%tabs.length;
-        else if(e.key==='ArrowLeft'||e.key==='ArrowUp')n=(i-1+tabs.length)%tabs.length;
-        else if(e.key==='Home')n=0;
-        else if(e.key==='End')n=tabs.length-1;
-        if(n>=0){e.preventDefault();show(tabs[n],true);}
-      });
+      tab.addEventListener('click',()=>{clock=i*DWELL+20;renderClock();});
+      tab.addEventListener('keydown',e=>{ let n=-1;
+        if(e.key==='ArrowRight'||e.key==='ArrowDown')n=(i+1)%N;
+        else if(e.key==='ArrowLeft'||e.key==='ArrowUp')n=(i-1+N)%N;
+        else if(e.key==='Home')n=0; else if(e.key==='End')n=N-1;
+        if(n>=0){e.preventDefault();clock=n*DWELL+20;renderClock();tabs[n].focus();} });
     });
+    function applyReduce(){ if(reduce.matches){ if(raf){cancelAnimationFrame(raf);raf=null;} playing=false; clock=0; renderClock(); setBtn(); } }
+    setBtn(); renderClock();
+    if(reduce.matches){ applyReduce(); }
+    else if('IntersectionObserver' in window){ new IntersectionObserver(es=>{inView=es.some(e=>e.isIntersecting&&e.intersectionRatio>=.3); if(inView)play(); else pause();},{threshold:[0,.3]}).observe(root); }
+    else { play(); }
+    reduce.addEventListener('change',applyReduce);
   }
   document.querySelectorAll('.screens').forEach(initScreens);
 })();
