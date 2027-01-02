@@ -256,6 +256,7 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
   const boxes = demo.querySelector('.rain-boxes');
   const canvas = demo.querySelector('.rain-radar');
   const ctx = canvas ? canvas.getContext('2d') : null;
+  const baseImg = demo.querySelector('.rain-before');
   const btn = demo.querySelector('.rp-btn'), track = demo.querySelector('.rp-track');
   const fillEl = demo.querySelector('.rp-fill'), knob = demo.querySelector('.rp-knob'), timeEl = demo.querySelector('.rp-time');
   const Q = 'When does rain reach the Delano blocks, and is there a spray window before it?';
@@ -286,7 +287,8 @@ figure{margin:27px 0 32px}figure img{width:100%;height:auto}figcaption{font-size
     const img = rctx.getImageData(0,0,RW,RH), d = img.data;
     for(let i=0;i<d.length;i+=4){ const c = colorAt(d[i+3]/255); if(c){ d[i]=c[0]; d[i+1]=c[1]; d[i+2]=c[2]; d[i+3]=c[3]; } else { d[i]=d[i+1]=d[i+2]=d[i+3]=0; } }
     rctx.putImageData(img,0,0);
-    ctx.clearRect(0,0,canvas.width,canvas.height); ctx.save(); const clipL = revealed ? 594 : MAPX; ctx.beginPath(); ctx.rect(clipL, mapY, 1254-clipL, MAPH); ctx.clip(); ctx.imageSmoothingEnabled = true; ctx.drawImage(rc, 0,0,RW,RH, MAPX, mapY, MAPW, MAPH); ctx.restore(); }
+    ctx.clearRect(0,0,canvas.width,canvas.height); ctx.save(); const clipL = revealed ? 594 : MAPX; ctx.beginPath(); ctx.rect(clipL, mapY, 1254-clipL, MAPH); ctx.clip(); ctx.imageSmoothingEnabled = true; ctx.drawImage(rc, 0,0,RW,RH, MAPX, mapY, MAPW, MAPH); ctx.restore();
+    if(baseImg && baseImg.complete && baseImg.naturalWidth){ const shift = mapY - MAPY_BEFORE; ctx.drawImage(baseImg, 614, 294, 342, 90, 614, 294 + shift, 342, 90); } }
   // --- video clock / keyframes ---
   const TOTAL = 10000, PER = 28;
   const ARROW_IN = 300, FIELD_HIT = 1150, TYPE_START = 1350, TYPE_END = TYPE_START + Q.length*PER, TO_ASK = 3900, ASK_HIT = 4600, REVEAL = 4950, REVEAL_DUR = 600;
